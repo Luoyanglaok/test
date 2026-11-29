@@ -1,11 +1,11 @@
 -- 329050's Lua and Manifest Created by Hubcap Manifest
 -- Devil May Cry 4 Special Edition
--- Created: September 18, 2026 at 11:51:40 EDT
+-- Created: November 24, 2026 at 12:37:52 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 24329835 (public branch)
 -- Build Date: July 22, 2026 at 03:58:07 EDT (1784707087)
--- Total Depots: 8
--- Total DLCs: 8 (1 excluded)
+-- Total Depots: 9
+-- Total DLCs: 9
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -31,6 +31,10 @@ setManifestid(228990, "1829726630299308803", 102931551)
 addappid(359496) --Dlcname Lady  Trish Costumes
 addappid(359496, 1, "5eeebd35182e7d89c2849a263992ec597c582ae9ca3b387426064c8981aa8d0f") -- Lady  Trish Costumes - Lady & Trish Costumes (359496) Depot
 setManifestid(359496, "8396830996349325680", 285482995)
+-- Premium Movie (Japan only) (AppID: 359498)
+addappid(359498) --Dlcname Premium Movie (Japan only)
+addappid(359498, 1, "6508f3646e9f16111d03ed8d97d6d92118ad33b043824eaf4e12be19fea8b3e5") -- Premium Movie (Japan only) - Premium Movie (Japan only) (359498) Depot
+setManifestid(359498, "2269869661496916833", 4632148049)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(359490) --Dlcname Unlock All Modes --NoDepot
 addappid(359491) --Dlcname S.NeroDanteVergil --NoDepot
@@ -39,10 +43,6 @@ addappid(359493) --Dlcname 2 Blue Orbs --NoDepot
 addappid(359494) --Dlcname 5 Blue Orbs --NoDepot
 addappid(359495) --Dlcname Proud Souls (200,000) --NoDepot
 addappid(359497) --Dlcname Red Orbs (300,000) --NoDepot
--- EXCLUDED DLCS:
--- DLCS EXCLUDED (MISSING DEPOT KEYS)
--- Premium Movie (Japan only) (AppID: 359498) - missing depot keys
--- addappid(359498)
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(597680) -- Depot 597680 (empty depot)
 -- addappid(597710) -- Depot 597710 (empty depot)
