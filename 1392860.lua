@@ -1,9 +1,9 @@
 -- 1392860's Lua and Manifest Created by Hubcap Manifest
 -- Little Nightmares III
--- Created: September 29, 2026 at 18:02:29 EDT
+-- Created: November 27, 2026 at 07:29:16 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25370921 (public branch)
--- Build Date: September 17, 2026 at 10:36:05 EDT (1789655765)
+-- Build: 26166957 (public branch)
+-- Build Date: October 23, 2026 at 13:43:28 EDT (1792777408)
 -- Total Depots: 7
 -- Total DLCs: 9
 -- Shared Depots: 6
@@ -12,7 +12,7 @@
 addappid(1392860, 1, "8629cb2029941f570bf6fa875b80ed70fb66f92674c8f43d25937825732ae4a2") -- Little Nightmares III
 -- MAIN APP DEPOTS
 addappid(1392863, 1, "2a40e8e4f16a349cec1ad4cdd732e6a88afb1d0676c8de3061c87c7d815343d0") -- Depot 1392863
-setManifestid(1392863, "7278182021016678079", 16913105339)
+setManifestid(1392863, "366344844265466931", 16913355023)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
