@@ -1,11 +1,11 @@
 -- 2483190's Lua and Manifest Created by Hubcap Manifest
 -- Forza Horizon 6
--- Created: November 24, 2026 at 01:38:55 EST
+-- Created: November 30, 2026 at 13:13:26 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26422872 (public branch)
--- Build Date: November 03, 2026 at 22:54:55 EST (1793764495)
+-- Build: 26910878 (public branch)
+-- Build Date: November 24, 2026 at 22:22:32 EST (1795576952)
 -- Total Depots: 3
--- Total DLCs: 41 (2 excluded)
+-- Total DLCs: 42 (2 excluded)
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -13,7 +13,7 @@ addappid(2483190, 1, "bca2f0f9973d929c2c6bae884058b8bf7934e9ecc8ff34d584450dfbb3
 addtoken(2483190, "2264898939686399139")
 -- MAIN APP DEPOTS
 addappid(2483191, 1, "f2a09f0a31b4df681ec0d2d572f368dfa4cd6c37ae67ebdfd591cfbe1334fcd9") -- Depot 2483191
-setManifestid(2483191, "8260642490601717688", 170549508575)
+setManifestid(2483191, "3334381779090923429", 171318968476)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
@@ -67,6 +67,7 @@ addappid(5067180) --Dlcname Forza Horizon 6 2024 Ferrari Purosangue --NoDepot
 addappid(5067200) --Dlcname Forza Horizon 6 2024 Mercedes-AMG GT 63 4MATIC --NoDepot
 addappid(5104170) --Dlcname Forza Horizon 6 2025 Ford Mustang GTD --NoDepot
 addappid(5104180) --Dlcname Forza Horizon 6 1983 Nissan 240RS --NoDepot
+addappid(5104190) --Dlcname Forza Horizon 6 2025 Porsche Macan GTS --NoDepot
 addappid(5104200) --Dlcname Forza Horizon 6 2025 Volkswagen Electric Buzz --NoDepot
 addappid(5134010) --Dlcname Forza Horizon 6 1990 Eunos Cosmo --NoDepot
 -- EXCLUDED DLCS:
