@@ -4,7 +4,7 @@
 addappid(3017310) --Mainappid Soulmask Dedicated Server For Windows
 addtoken(3017310, "8784492147173381837")
 addappid(3017311, 1, "323816052101e88456be5159b54d13d7633c364d10b2d3e59f698a75c0a0184b") --Main Windows Depot Soulmask Dedicated Server For Windows
-setManifestid(3017311, "2670797709594063458", 5377282544)
+setManifestid(3017311, "7743586386181380200", 5332782848)
 --Share Depots
 addappid(1004, 1, "f21faa4f29ecee9d192fc1784d1701376eb87e13521824ceaf0116b10c558a81") --Share Windows Depot Steamworks SDK Redist
 setManifestid(1004, "7604377918839582995", 24251776)
