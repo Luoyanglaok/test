@@ -1,18 +1,18 @@
 -- 1938090's Lua and Manifest Created by Hubcap Manifest
 -- Call of Duty®
--- Created: November 10, 2026 at 11:04:34 EST
+-- Created: November 18, 2026 at 19:06:53 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26447320 (public branch)
--- Build Date: November 04, 2026 at 20:49:01 EST (1793843341)
+-- Build: 26745658 (public branch)
+-- Build Date: November 17, 2026 at 20:02:25 EST (1794963745)
 -- Total Depots: 335
--- Total DLCs: 99
+-- Total DLCs: 100
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
 addappid(1938090, 1, "528c9c096376c028af9c875c9286a3b7fa6915e75459ba7bfdfb59663eb5d56c") -- Call of Duty®
 -- MAIN APP DEPOTS
 addappid(1938091, 1, "f793d14324c44b23e03af1297626dc11756f9d2d8c77d510f3399e468fff5e87") -- Depot 1938091
-setManifestid(1938091, "3374640033192194725", 762385871)
+setManifestid(1938091, "774456846289845032", 762257855)
 addappid(1938092, 1, "94172c4bdb1ed3af957ce904a340f691e4c584b83c9c4eae0ffea087903c8811") -- Depot 1938092
 setManifestid(1938092, "6809763738718003182", 6609711764)
 addappid(1938093, 1, "1a6d275cae735b6211a80c061b9114975c314d9b48d49e1ea59c2f0300e79594") -- Depot 1938093
@@ -356,11 +356,11 @@ setManifestid(5092429, "7413453219067293039", 14895590)
 addappid(5092427, 1, "67b92607866436acddf7fa5d58508aeb12a0e5a5b0aa8b5b21fb3c2a86d9933f") -- Depot 5092427
 setManifestid(5092427, "717118233336890408", 10488721)
 addappid(5092426, 1, "d07fd65c9e8081fa0a9cde393f12e2f432e50841c6687ecfa2acda1d891b8027") -- Depot 5092426
-setManifestid(5092426, "1412001666466053026", 804980567)
+setManifestid(5092426, "7120271825858542813", 804980575)
 addappid(5092425, 1, "5ccba819f8c8aae353def1824580a6a5e4719bc9c3116a6ad96eb4e026206c1a") -- Depot 5092425
-setManifestid(5092425, "1983186135712332411", 804980567)
+setManifestid(5092425, "556434411038354622", 804980575)
 addappid(5092424, 1, "94cbb018b00f2c4c271fc108f51bcf2ee74e41243c02b839971f5fa09a337cc3") -- Depot 5092424
-setManifestid(5092424, "2932604405907782340", 804980567)
+setManifestid(5092424, "9116436758480644166", 804980575)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
@@ -618,47 +618,47 @@ addappid(2134254, 1, "cfa6aefd968781bb5f17de9b959990af1ba2ac85def0668ce9ce6f6fd2
 setManifestid(2134254, "7912606195508228361", 32)
 addappid(3180216, 1, "4cc024250107cc3d88a46e0ffaa0d7f867cfa3a8f283216f0a718547bbf5d1b6") -- Call of Duty Modern Warfare III - Multiplayer - Depot 3180216
 setManifestid(3180216, "2156755571104178169", 32)
--- Call of Duty Warzone 2025 (AppID: 2573900)
-addappid(2573900) --Dlcname Call of Duty Warzone 2025
-addappid(2170979, 1, "53058b2d01c9d2b5e804da7613bcdc7b32760bbb07bdb113503f4d448cc527d4") -- Call of Duty Warzone 2025 - Depot 2170979
+-- Call of Duty Warzone. (AppID: 2573900)
+addappid(2573900) --Dlcname Call of Duty Warzone.
+addappid(2170979, 1, "53058b2d01c9d2b5e804da7613bcdc7b32760bbb07bdb113503f4d448cc527d4") -- Call of Duty Warzone. - Depot 2170979
 setManifestid(2170979, "5054505595126348417", 978600631)
-addappid(2228971, 1, "8d6a5b7558ef323319ed8be8a81debfbae3e65577e191c1c86be9ad7ffe3e900") -- Call of Duty Warzone 2025 - Depot 2228971
+addappid(2228971, 1, "8d6a5b7558ef323319ed8be8a81debfbae3e65577e191c1c86be9ad7ffe3e900") -- Call of Duty Warzone. - Depot 2228971
 setManifestid(2228971, "542062614218150013", 968939427)
-addappid(2228972, 1, "25828e7e3e8a4d2b2b6bed7c8c4a0ee099ff5928a74bf0a40d694696d75181be") -- Call of Duty Warzone 2025 - Depot 2228972
+addappid(2228972, 1, "25828e7e3e8a4d2b2b6bed7c8c4a0ee099ff5928a74bf0a40d694696d75181be") -- Call of Duty Warzone. - Depot 2228972
 setManifestid(2228972, "8087731868891783931", 1111838636)
-addappid(2228973, 1, "ac9d7ab502e6ccbd4c03c5e177b3fa5622add54a262a97c107de73e8669ef188") -- Call of Duty Warzone 2025 - Depot 2228973
+addappid(2228973, 1, "ac9d7ab502e6ccbd4c03c5e177b3fa5622add54a262a97c107de73e8669ef188") -- Call of Duty Warzone. - Depot 2228973
 setManifestid(2228973, "6054670406459540937", 1908789774)
-addappid(2228974, 1, "8d5c90d1f5f3930c35f8d1c1caeed84252cf66362bf2c807062e487473df0a26") -- Call of Duty Warzone 2025 - Depot 2228974
+addappid(2228974, 1, "8d5c90d1f5f3930c35f8d1c1caeed84252cf66362bf2c807062e487473df0a26") -- Call of Duty Warzone. - Depot 2228974
 setManifestid(2228974, "3151371539170785626", 1112935667)
-addappid(2228975, 1, "64bded1983f71ce7f2c1c3a8bbd99c8d80170e6a724bb8f0d35d0e0206dc6bbd") -- Call of Duty Warzone 2025 - Depot 2228975
+addappid(2228975, 1, "64bded1983f71ce7f2c1c3a8bbd99c8d80170e6a724bb8f0d35d0e0206dc6bbd") -- Call of Duty Warzone. - Depot 2228975
 setManifestid(2228975, "6445224863891522616", 2071983839)
-addappid(2228976, 1, "02f0d235f596d64463d7ab60f2d217147e4894c9744f48f055df550f19e1df16") -- Call of Duty Warzone 2025 - Depot 2228976
+addappid(2228976, 1, "02f0d235f596d64463d7ab60f2d217147e4894c9744f48f055df550f19e1df16") -- Call of Duty Warzone. - Depot 2228976
 setManifestid(2228976, "3203503108525733315", 1112186022)
-addappid(2228977, 1, "ff602c9a073705b6cd35b938c6f99503f524976476d9a0f197f8a32a2f233088") -- Call of Duty Warzone 2025 - Depot 2228977
+addappid(2228977, 1, "ff602c9a073705b6cd35b938c6f99503f524976476d9a0f197f8a32a2f233088") -- Call of Duty Warzone. - Depot 2228977
 setManifestid(2228977, "8692812234999389372", 1113255545)
-addappid(2228978, 1, "50823566bc4d4af3d209c04080157f2ea7623c1294472f4438f14e2e7d114cfc") -- Call of Duty Warzone 2025 - Depot 2228978
+addappid(2228978, 1, "50823566bc4d4af3d209c04080157f2ea7623c1294472f4438f14e2e7d114cfc") -- Call of Duty Warzone. - Depot 2228978
 setManifestid(2228978, "8062454118645097374", 579559317)
-addappid(2228979, 1, "30ebd541761d62889404a87c2fa58218b1f8a7c615a6a8fa41ef82420b400f6b") -- Call of Duty Warzone 2025 - Depot 2228979
+addappid(2228979, 1, "30ebd541761d62889404a87c2fa58218b1f8a7c615a6a8fa41ef82420b400f6b") -- Call of Duty Warzone. - Depot 2228979
 setManifestid(2228979, "250431537409238946", 15221540)
-addappid(2278281, 1, "a43e6885218ecfb4d73023e46574f2ee17a5e2bd88dc283487d35c5a310e9ab6") -- Call of Duty Warzone 2025 - Depot 2278281
+addappid(2278281, 1, "a43e6885218ecfb4d73023e46574f2ee17a5e2bd88dc283487d35c5a310e9ab6") -- Call of Duty Warzone. - Depot 2278281
 setManifestid(2278281, "3726606458406751730", 11086972)
-addappid(2278282, 1, "00d8cae1c2656fc5d22eef2cc7adf32e9f57dca19438cf82f2f765a212d0a02b") -- Call of Duty Warzone 2025 - Depot 2278282
+addappid(2278282, 1, "00d8cae1c2656fc5d22eef2cc7adf32e9f57dca19438cf82f2f765a212d0a02b") -- Call of Duty Warzone. - Depot 2278282
 setManifestid(2278282, "8764502768523198665", 10814559)
-addappid(2278284, 1, "131fdb519bc7704e2b9da031026ddf9a91ee051c6d2c13c5c6feedee97cadd09") -- Call of Duty Warzone 2025 - Depot 2278284
+addappid(2278284, 1, "131fdb519bc7704e2b9da031026ddf9a91ee051c6d2c13c5c6feedee97cadd09") -- Call of Duty Warzone. - Depot 2278284
 setManifestid(2278284, "7807568469758839407", 78079709445)
-addappid(2278285, 1, "7fbc7f169a90737c036cbe95f1aa586acf332bf662ef223a4f133d4ca3e831e9") -- Call of Duty Warzone 2025 - Depot 2278285
+addappid(2278285, 1, "7fbc7f169a90737c036cbe95f1aa586acf332bf662ef223a4f133d4ca3e831e9") -- Call of Duty Warzone. - Depot 2278285
 setManifestid(2278285, "412961552701739570", 579559317)
-addappid(2278286, 1, "27317253733813c1a4f4354b1377168fb9c0ee62a3332802458fe2c6ec356fe0") -- Call of Duty Warzone 2025 - Depot 2278286
+addappid(2278286, 1, "27317253733813c1a4f4354b1377168fb9c0ee62a3332802458fe2c6ec356fe0") -- Call of Duty Warzone. - Depot 2278286
 setManifestid(2278286, "1759767252701292614", 933078752)
-addappid(2278287, 1, "0096a7a908c0062230badf549f6ec9bb04384a115aa41ad3597aee4597c7006f") -- Call of Duty Warzone 2025 - Depot 2278287
+addappid(2278287, 1, "0096a7a908c0062230badf549f6ec9bb04384a115aa41ad3597aee4597c7006f") -- Call of Duty Warzone. - Depot 2278287
 setManifestid(2278287, "2873356202123011569", 960685799)
-addappid(2278288, 1, "3267aa8155852570fab668612e8b66226ece52457b7b9132cc12c1d4da5109b0") -- Call of Duty Warzone 2025 - Depot 2278288
+addappid(2278288, 1, "3267aa8155852570fab668612e8b66226ece52457b7b9132cc12c1d4da5109b0") -- Call of Duty Warzone. - Depot 2278288
 setManifestid(2278288, "694525075769397446", 996839514)
-addappid(2278289, 1, "1cd9de16ab9ba14a37b2057030a3d9a54697db0c9a368d6cf54695b2bac22d59") -- Call of Duty Warzone 2025 - Depot 2278289
+addappid(2278289, 1, "1cd9de16ab9ba14a37b2057030a3d9a54697db0c9a368d6cf54695b2bac22d59") -- Call of Duty Warzone. - Depot 2278289
 setManifestid(2278289, "8480672310078206989", 992946276)
-addappid(2316851, 1, "69781d72df71492ad0ddc312c5875c9278e5dc37d67e05d4e91bba4bd14508de") -- Call of Duty Warzone 2025 - Depot 2316851
+addappid(2316851, 1, "69781d72df71492ad0ddc312c5875c9278e5dc37d67e05d4e91bba4bd14508de") -- Call of Duty Warzone. - Depot 2316851
 setManifestid(2316851, "559080082500448012", 1824007781)
-addappid(3180215, 1, "4530bdd8ef2f76f52beede87b8df90ab58beae145f5df64a02b69df45e4a496b") -- Call of Duty Warzone 2025 - Depot 3180215
+addappid(3180215, 1, "4530bdd8ef2f76f52beede87b8df90ab58beae145f5df64a02b69df45e4a496b") -- Call of Duty Warzone. - Depot 3180215
 setManifestid(3180215, "9117093287145650616", 32)
 -- Call of Duty Modern Warfare 4 (AppID: 4435490)
 addappid(4435490) --Dlcname Call of Duty Modern Warfare 4
@@ -700,7 +700,7 @@ setManifestid(5092512, "2721744143387726584", 18087708)
 addappid(5092499, 1, "6c630356172215988f4e8b70c44500170a98ffc27de3345af0137252af9540bc") -- Call of Duty Modern Warfare 4 - Depot 5092499
 setManifestid(5092499, "4305595682157096215", 13967524)
 addappid(5092423, 1, "13b7a859fb4316970bd58aaf8d4d8f91bbad42741b0af24f2af68476ba026d86") -- Call of Duty Modern Warfare 4 - Depot 5092423
-setManifestid(5092423, "393788673453505735", 594674318)
+setManifestid(5092423, "3759116544091226895", 594674318)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2014260) --Dlcname Ghost Legacy Pack --NoDepot
 addappid(2021990) --Dlcname Call of Duty Modern Warfare II - Vault Edition Pack --NoDepot
@@ -793,6 +793,7 @@ addappid(4233760) --Dlcname Call of Duty Black Ops 7 - Command Force Starter-Pac
 addappid(4512480) --Dlcname Call of Duty Endowment (C.O.D.E.) Navigator Tracer Pack --NoDepot
 addappid(5008900) --Dlcname Call of Duty Endowment (C.O.D.E.) Valor Pack --NoDepot
 addappid(5008910) --Dlcname Call of Duty Modern Warfare 4 - BlackCell (Season 1) --NoDepot
+addappid(5358330) --Dlcname Call of Duty Modern Warfare 4 - Emerald Reaper Starter Pack --NoDepot
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(2134255) -- Depot 2134255 (empty depot)
 -- addappid(2134256) -- Depot 2134256 (empty depot)
@@ -816,3 +817,42 @@ addappid(5008910) --Dlcname Call of Duty Modern Warfare 4 - BlackCell (Season 1)
 -- addappid(4435490) -- Depot 4435490 (empty depot)
 -- addappid(4435500) -- Depot 4435500 (empty depot)
 -- addappid(4435510) -- Depot 4435510 (empty depot)
+-- addappid(5358339) -- Depot 5358339 (empty depot)
+-- addappid(5526091) -- Depot 5526091 (empty depot)
+-- addappid(5526092) -- Depot 5526092 (empty depot)
+-- addappid(5526093) -- Depot 5526093 (empty depot)
+-- addappid(5526094) -- Depot 5526094 (empty depot)
+-- addappid(5526095) -- Depot 5526095 (empty depot)
+-- addappid(5526096) -- Depot 5526096 (empty depot)
+-- addappid(5526097) -- Depot 5526097 (empty depot)
+-- addappid(5526098) -- Depot 5526098 (empty depot)
+-- addappid(5526099) -- Depot 5526099 (empty depot)
+-- addappid(5526101) -- Depot 5526101 (empty depot)
+-- addappid(5526102) -- Depot 5526102 (empty depot)
+-- addappid(5526103) -- Depot 5526103 (empty depot)
+-- addappid(5526104) -- Depot 5526104 (empty depot)
+-- addappid(5526105) -- Depot 5526105 (empty depot)
+-- addappid(5526106) -- Depot 5526106 (empty depot)
+-- addappid(5526107) -- Depot 5526107 (empty depot)
+-- addappid(5526108) -- Depot 5526108 (empty depot)
+-- addappid(5526109) -- Depot 5526109 (empty depot)
+-- addappid(5613820) -- Depot 5613820 (empty depot)
+-- addappid(5613821) -- Depot 5613821 (empty depot)
+-- addappid(5613822) -- Depot 5613822 (empty depot)
+-- addappid(5613823) -- Depot 5613823 (empty depot)
+-- addappid(5613824) -- Depot 5613824 (empty depot)
+-- addappid(5613825) -- Depot 5613825 (empty depot)
+-- addappid(5613826) -- Depot 5613826 (empty depot)
+-- addappid(5613827) -- Depot 5613827 (empty depot)
+-- addappid(5613828) -- Depot 5613828 (empty depot)
+-- addappid(5613829) -- Depot 5613829 (empty depot)
+-- addappid(5613830) -- Depot 5613830 (empty depot)
+-- addappid(5613831) -- Depot 5613831 (empty depot)
+-- addappid(5613832) -- Depot 5613832 (empty depot)
+-- addappid(5613833) -- Depot 5613833 (empty depot)
+-- addappid(5613834) -- Depot 5613834 (empty depot)
+-- addappid(5613835) -- Depot 5613835 (empty depot)
+-- addappid(5613836) -- Depot 5613836 (empty depot)
+-- addappid(5613837) -- Depot 5613837 (empty depot)
+-- addappid(5613838) -- Depot 5613838 (empty depot)
+-- addappid(5613839) -- Depot 5613839 (empty depot)
