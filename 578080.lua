@@ -1,9 +1,9 @@
 -- 578080's Lua and Manifest Created by Hubcap Manifest
 -- PUBG: BATTLEGROUNDS
--- Created: November 25, 2026 at 14:02:51 EST
+-- Created: December 02, 2026 at 01:12:22 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26882126 (public branch)
--- Build Date: November 23, 2026 at 20:29:59 EST (1795483799)
+-- Build: 27062004 (public branch)
+-- Build Date: December 01, 2026 at 09:37:21 EST (1796135841)
 -- Total Depots: 8
 -- Total DLCs: 13
 -- Shared Depots: 6
@@ -12,9 +12,9 @@
 addappid(578080, 1, "7dd63ee8b721d625ffed552e34682352a169980bc7cf32941937900d6732c671") -- PUBG: BATTLEGROUNDS
 -- MAIN APP DEPOTS
 addappid(578081, 1, "74eea6f9f5b0c0deea249bea435370fe734f552a55e1aca5b09ff4f3990ad53e") -- PLAYERUNKNOWN'S BATTLEGROUNDS Content
-setManifestid(578081, "2990781051906886654", 55355843266)
+setManifestid(578081, "83763921409706296", 52209036403)
 addappid(578082, 1, "6cbd9e8da0339346aeaafb966fd6a173ee898929b9ba4349550c5489234dbac7") -- PLAYERUNKNOWN'S BATTLEGROUNDS Binaries
-setManifestid(578082, "4326757043242678162", 744754077)
+setManifestid(578082, "8682961908321580915", 757726574)
 -- SHARED DEPOTS (from other apps)
 addappid(228985, 1, "21a2f639584d9bd462c5c4b3e10f881cba8a17ae674c830c4f083551cd356e9c") -- VC 2013 Redist (Shared from App 228980)
 setManifestid(228985, "3966345552745568756", 13699237)
