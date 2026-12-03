@@ -1,9 +1,9 @@
 -- 2104890's Lua and Manifest Created by Hubcap Manifest
 -- RoadCraft
--- Created: November 12, 2026 at 07:02:58 EST
+-- Created: December 03, 2026 at 05:34:04 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26555896 (public branch)
--- Build Date: November 09, 2026 at 21:52:40 EST (1794279160)
+-- Build: 27055285 (public branch)
+-- Build Date: December 01, 2026 at 04:31:53 EST (1796117513)
 -- Total Depots: 2
 -- Total DLCs: 9
 
@@ -11,12 +11,12 @@
 addappid(2104890, 1, "b07e322e1f1bc0a15e4d7abe0e9abd0a04f22ffbf084774a1a252bf455048388") -- RoadCraft
 -- MAIN APP DEPOTS
 addappid(2104891, 1, "7aae8e21e13a76d7d261e23592399805131dbb2dc4678b5c40b335e6f131b3a7") -- Depot 2104891
-setManifestid(2104891, "8211572214250741407", 50114916427)
+setManifestid(2104891, "2865391944659515331", 50081765770)
 -- DLCS WITH DEDICATED DEPOTS
 -- RoadCraft - 4K Texture Pack (AppID: 3510890)
 addappid(3510890) --Dlcname RoadCraft - 4K Texture Pack
 addappid(3510890, 1, "fed6ac5a7ee3d94e10e924fe19f30acfcbcfdb56a5835b080efede124d44b8a0") -- RoadCraft - 4K Texture Pack - Depot 3510890
-setManifestid(3510890, "1441092857726137230", 37128529820)
+setManifestid(3510890, "4605554781955831451", 37128529820)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2806770) --Dlcname RoadCraft  Aramatsu Bowhead 30T --NoDepot
 addappid(3470710) --Dlcname RoadCraft  Invictus Type A Scout --NoDepot
