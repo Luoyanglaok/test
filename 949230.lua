@@ -1,18 +1,18 @@
 -- 949230's Lua and Manifest Created by Hubcap Manifest
 -- Cities: Skylines II
--- Created: November 10, 2026 at 09:12:01 EST
+-- Created: December 02, 2026 at 11:25:41 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26404411 (public branch)
--- Build Date: November 03, 2026 at 06:38:36 EST (1793705916)
--- Total Depots: 23
--- Total DLCs: 31 (6 excluded)
+-- Build: 26983845 (public branch)
+-- Build Date: November 27, 2026 at 16:54:06 EST (1795816446)
+-- Total Depots: 24
+-- Total DLCs: 32 (5 excluded)
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
 addappid(949230, 1, "2a4970e8d95903b25232f2b52969d28e3d67edd6f90b3b8105649ff5175c0322") -- Cities: Skylines II
 -- MAIN APP DEPOTS
 addappid(949231, 1, "eadf0796a624164bd8838fc14a95bd34b9c41e87048bbb4a23b86f0b77c1fb67") -- Depot 949231
-setManifestid(949231, "2354889596596845750", 83145988074)
+setManifestid(949231, "5551867107616082783", 84649703543)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
@@ -30,7 +30,7 @@ setManifestid(2427742, "7552307450690748413", 1531786532)
 -- Cities Skylines II - Bridges  Ports (AppID: 2427743)
 addappid(2427743) --Dlcname Cities Skylines II - Bridges  Ports
 addappid(2427743, 1, "b69c0f20602c6d566bb0b1fc34738968384c495c701d6c514a95eb71d13b0a2b") -- Cities Skylines II - Bridges  Ports - Depot 2427743
-setManifestid(2427743, "6492682286361914639", 7384402843)
+setManifestid(2427743, "5571493939936908535", 7615724804)
 -- Cities Skylines II - Soft Rock Radio (AppID: 2427745)
 addappid(2427745) --Dlcname Cities Skylines II - Soft Rock Radio
 addappid(2427745, 1, "3ab8a19fe1ec5a750b6a807a30203880c99504c321500a7e64e18c361e7cce0f") -- Cities Skylines II - Soft Rock Radio - Depot 2427745
@@ -98,7 +98,11 @@ setManifestid(3579830, "524071386827207299", 62131341)
 -- Cities Skylines II - Downtown Market Set (AppID: 3725980)
 addappid(3725980) --Dlcname Cities Skylines II - Downtown Market Set
 addappid(3725980, 1, "1c1d48ab7734f60ef027e4703280440a746e7a01995512246a66664e26bb29b6") -- Cities Skylines II - Downtown Market Set - Depot 3725980
-setManifestid(3725980, "933722368976876498", 449587246)
+setManifestid(3725980, "8565216977284195441", 449587972)
+-- Cities Skylines II - Park Adventures (AppID: 4544310)
+addappid(4544310) --Dlcname Cities Skylines II - Park Adventures
+addappid(4544310, 1, "7aeacbf1640afd47224532b3f50b57451f864abb5f9d440f9e9f1ed1c4aacaf7") -- Cities Skylines II - Park Adventures - Depot 4544310
+setManifestid(4544310, "6346110610851761644", 5362847688)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2427730) --Dlcname Cities Skylines II - San Francisco Set --NoDepot
 addappid(2427731) --Dlcname Cities Skylines II - Landmark Buildings --NoDepot
@@ -113,9 +117,8 @@ addappid(4156790) --Dlcname Cities Skylines II - Skyscrapers  Supply Chains Bund
 addappid(4331590) --Dlcname Cities Skylines II - Office Evolution  City Stations Bundle --NoDepot
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(4544310) -- DLC 4544310 (unreleased)
--- addappid(4544320) -- DLC 4544320 (unreleased)
--- addappid(4544340) -- DLC 4544340 (unreleased)
--- addappid(4544350) -- DLC 4544350 (unreleased)
--- addappid(4544360) -- DLC 4544360 (unreleased)
--- addappid(4544370) -- DLC 4544370 (unreleased)
+-- addappid(4544320) -- Cities: Skylines II - Creator Pack: First Response (unreleased)
+-- addappid(4544340) -- Cities: Skylines II - Creator Pack: Modern Suburbs (unreleased)
+-- addappid(4544350) -- Cities: Skylines II - Corner Street Beats (unreleased)
+-- addappid(4544360) -- Cities: Skylines II - City Vacations (unreleased)
+-- addappid(4544370) -- Cities: Skylines II - Creator Pack: Map Pack (unreleased)
