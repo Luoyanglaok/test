@@ -1,9 +1,9 @@
 -- 1551360's Lua and Manifest Created by Hubcap Manifest
 -- Forza Horizon 5
--- Created: September 18, 2026 at 14:00:14 EDT
+-- Created: December 02, 2026 at 13:23:32 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 21856128 (public branch)
--- Build Date: February 09, 2026 at 16:59:16 EST (1770674356)
+-- Build: 26593636 (public branch)
+-- Build Date: November 11, 2026 at 09:30:12 EST (1794407412)
 -- Total Depots: 5
 -- Total DLCs: 56
 -- Shared Depots: 2
@@ -13,7 +13,7 @@ addappid(1551360, 1, "c82fbc3ff45a4f2e66ad382e8c749e2e1a227555ad87298708d0d814e9
 addtoken(1551360, "7875698057602846803")
 -- MAIN APP DEPOTS
 addappid(1551361, 1, "13b42353469d4bb26905e2c12e73d4cd63ad89c21f438b3cf5b4b9a9bb659227") -- FH5 Content
-setManifestid(1551361, "7875698057602846803", 159159767186)
+setManifestid(1551361, "3727185978516564539", 159152531882)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
