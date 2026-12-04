@@ -1,9 +1,9 @@
 -- 1868140's Lua and Manifest Created by Hubcap Manifest
 -- DAVE THE DIVER
--- Created: November 30, 2026 at 02:01:20 EST
+-- Created: December 01, 2026 at 05:13:14 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27012386 (public branch)
--- Build Date: November 29, 2026 at 10:43:21 EST (1795967001)
+-- Build: 27054572 (public branch)
+-- Build Date: December 01, 2026 at 03:56:22 EST (1796115382)
 -- Total Depots: 13
 -- Total DLCs: 6 (1 excluded)
 
@@ -11,14 +11,14 @@
 addappid(1868140, 1, "c283d28f5a647e86857c71bbcd79f63db35febefefe20b121df6dc6a8721e673") -- DAVE THE DIVER
 -- MAIN APP DEPOTS
 addappid(1868141, 1, "dec1482ee88e2a62d7fddedf0e75c6abdef55d2884440de6508bef83044198d8") -- Depot 1868141
-setManifestid(1868141, "2722288125731868239", 5829057016)
+setManifestid(1868141, "3410330309292585357", 5829025494)
 addappid(1868142, 1, "f55cec1c353af17ba294e0bc3c1af6766a91b76e97d59d44425873918058d6c5") -- Depot 1868142
-setManifestid(1868142, "1795885250323333492", 5962246972)
+setManifestid(1868142, "1447879151081455493", 5962228438)
 -- DLCS WITH DEDICATED DEPOTS
 -- DAVE THE DIVER Digital Extra (AppID: 2492320)
 addappid(2492320) --Dlcname DAVE THE DIVER Digital Extra
 addappid(2492320, 1, "80467121a86d6b38971889737a91b309bb3aa329fee8e93ac63f2748f43fa063") -- DAVE THE DIVER Digital Extra - Depot 2492320
-setManifestid(2492320, "8296601155922551326", 233287509)
+setManifestid(2492320, "5005321666563333899", 233287510)
 -- DAVE THE DIVER - DREDGE Content Pack (AppID: 2677020)
 addappid(2677020) --Dlcname DAVE THE DIVER - DREDGE Content Pack
 addappid(2677020, 1, "0f12757b1a8cc78265828ba98e12b673ff97e942bbfd3ae07eca6d10f6b8dfcf") -- DAVE THE DIVER - DREDGE Content Pack - Depot 2677020
