@@ -1,9 +1,9 @@
 -- 392160's Lua and Manifest Created by Hubcap Manifest
 -- X4: Foundations
--- Created: September 19, 2026 at 04:07:45 EDT
+-- Created: December 02, 2026 at 14:06:59 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 23660954 (public branch)
--- Build Date: June 10, 2026 at 08:28:26 EDT (1781094506)
+-- Build: 27093066 (public branch)
+-- Build Date: December 02, 2026 at 11:39:00 EST (1796229540)
 -- Total Depots: 29
 -- Total DLCs: 10
 -- Shared Depots: 2
@@ -14,11 +14,11 @@ addappid(392160, 1, "2b68b8d399f52a020a75c63dc7a6d7eb648619dacb6a3129288f084611d
 addappid(392161, 1, "c8131ceae46cf46f672fb94e38a457106e34db6dee389d42f946078724238437") -- X4: Foundations Main Data 1
 setManifestid(392161, "4225550057772253293", 23240958263)
 addappid(392162, 1, "a8a2add38ed407cce9b7803b1f5fefb51020b73aa0698e4d23558a088fe18638") -- X4: Foundations Main Data 2
-setManifestid(392162, "2857524089846017050", 1496202360)
+setManifestid(392162, "5568255750360583814", 1496241628)
 addappid(392163, 1, "963d8ef9c0124cd1083a5b1fdea114149a1080d2bd1c3fb7d2ea72e57e33d3b8") -- X4: Foundations Main Windows
-setManifestid(392163, "7091123868222547143", 131525007)
+setManifestid(392163, "2745579131613755056", 131525519)
 addappid(392164, 1, "1a588a99f996a782acd3a763ac5e18a34dd60c810c0349f91ea710b3c1f13243") -- X4: Foundations Main Linux
-setManifestid(392164, "1414236265846907468", 182675298)
+setManifestid(392164, "162989508476007315", 182675298)
 addappid(392166, 1, "e69f341ad0580a399a93f4bec3945f367889b2971f2f86c13500836cf42b72ca") -- X4: Foundations Main Debug
 setManifestid(392166, "1428443897261327369", 0)
 addappid(392167, 1, "91bf85b0f301d86efece1a3027fdf4ce8fe06a0ddaf987b458469b97d59b8daa") -- X4: Foundations German
