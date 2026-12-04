@@ -1,6 +1,6 @@
 -- 1262240's Lua and Manifest Created by Hubcap Manifest
 -- Plants vs. Zombies: Battle for Neighborville
--- Created: November 19, 2026 at 21:34:23 EST
+-- Created: December 03, 2026 at 16:34:22 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 20325452 (public branch)
 -- Build Date: October 09, 2025 at 14:41:18 EDT (1760035278)
@@ -51,7 +51,7 @@ setManifestid(228990, "1829726630299308803", 102931551)
 addappid(3340991, 1, "023daedb070e5af8704dc88ee0af829f5c11923d2e6a42cca11ba5713b9f4491") -- Depot 3340991 (Shared from App 3340990)
 setManifestid(3340991, "477702137572216299", 270091527)
 addappid(3893181, 1, "7f675c2fe8e758d16f3cf8d3b493956afaee78e96d78cdb668a5edb8ac1580f6") -- Depot 3893181 (Shared from App 3893180)
-setManifestid(3893181, "9141849802281396646", 398804705)
+setManifestid(3893181, "3281640151989659931", 406854881)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(1262292) --Dlcname Plants vs Zombies Battle For Neighborville Deluxe Edition - Key --NoDepot
 addtoken(1262292, "2710406141061830502")
