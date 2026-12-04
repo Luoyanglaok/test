@@ -1,9 +1,9 @@
 -- 2215430's Lua and Manifest Created by Hubcap Manifest
 -- Ghost of Tsushima DIRECTOR'S CUT
--- Created: September 18, 2026 at 14:29:58 EDT
+-- Created: December 03, 2026 at 11:02:49 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 23879181 (public branch)
--- Build Date: June 23, 2026 at 13:08:01 EDT (1782234481)
+-- Build: 26564530 (public branch)
+-- Build Date: November 10, 2026 at 06:47:15 EST (1794311235)
 -- Total Depots: 14
 -- Total DLCs: 2
 -- Shared Depots: 1
@@ -12,9 +12,9 @@
 addappid(2215430, 1, "3d8bf68294a58b019329cd13f8fbd8d0e695a1645ec1d08cc3a3408ffe070853") -- Ghost of Tsushima DIRECTOR'S CUT
 -- MAIN APP DEPOTS
 addappid(2215431, 1, "dfc6d3958470277318949e0773165b9ce5d26f6ae73e2d37b9edfe4b934067a1") -- Depot 2215431
-setManifestid(2215431, "7524577377638837640", 52363996299)
+setManifestid(2215431, "6918791235108960600", 52363799564)
 addappid(2215432, 1, "b218c016d1b02dd7d4722fe5d6bcf3d44d8a8c978f493678df8a98d855e74c8a") -- Depot 2215432
-setManifestid(2215432, "6112308963848125088", 566541880)
+setManifestid(2215432, "7245720878350055031", 466973392)
 addappid(2215434, 1, "d712c2f977a832063ecdee3943236ccfdfc386c19d05a30c85a880273ab6f110") -- Depot 2215434
 setManifestid(2215434, "880597362622556889", 1489009011)
 addappid(2215435, 1, "3b81d2d844c42ba84e7f1148c247462c18b8c866280a04ec7911186bbcc980cb") -- Depot 2215435
