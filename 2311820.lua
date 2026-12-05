@@ -1,0 +1,27 @@
+-- 2311820's Lua and Manifest Created by Hubcap Manifest
+-- Special Operations Unit - SIGNAL FORCES SS
+-- Created: September 18, 2026 at 23:34:29 EDT
+-- Website: https://hubcapmanifest.com/
+-- Build: 14083344 (public branch)
+-- Build Date: April 17, 2024 at 09:23:19 EDT (1713360199)
+-- Total Depots: 6
+-- Total DLCs: 1
+
+-- MAIN APPLICATION
+addappid(2311820, 1, "418e4b0f7320fe62388c14616c9c951466539fadc65a3a3a524b4e4f47a3491e") -- Special Operations Unit - SIGNAL FORCES SS
+-- MAIN APP DEPOTS
+addappid(2311821, 1, "dac0c6f622b7f932482a18f5c8108ca867679c63ed867bc0cfc77e1f47ed4c07") -- Depot 2311821
+setManifestid(2311821, "2920868533384308586", 433254867)
+addappid(2311822, 1, "3b9aecbc89cda01da611442489515c717cee722e88ed29dcd92e9ed04b5f2106") -- Depot 2311822
+setManifestid(2311822, "9008909893597108828", 448678007)
+addappid(2311823, 1, "5d764696bc2b4b5492c341e900d1df5f3ea52f081ba4cc2f86c461a2d49ab21e") -- Depot 2311823
+setManifestid(2311823, "3088553154366125440", 447633702)
+addappid(2311824, 1, "5880848c7c6baea9b3493c35919ad881bc52dcf2eccb3004c3f6d21df41809b4") -- Depot 2311824
+setManifestid(2311824, "8948061486765312303", 439279842)
+addappid(2311825, 1, "13c022316662a70ea07840af6b900ae7c9fd373ce858c7f312f719d4f7ddbc55") -- Depot 2311825
+setManifestid(2311825, "8822567745417881403", 433179816)
+-- DLCS WITH DEDICATED DEPOTS
+-- SIGNAL FORCE - ARTBOOK (AppID: 2844640)
+addappid(2844640) --Dlcname SIGNAL FORCE - ARTBOOK
+addappid(2844640, 1, "63d1ea26cbe949dd050bce4dc27adfdbab44a753c6b5beed044c41e401159e84") -- SIGNAL FORCE - ARTBOOK - Depot 2844640
+setManifestid(2844640, "5507667027832156443", 89541687)
