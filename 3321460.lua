@@ -1,9 +1,9 @@
 -- 3321460's Lua and Manifest Created by Hubcap Manifest
 -- Crimson Desert Enhanced
--- Created: November 26, 2026 at 22:06:24 EST
+-- Created: November 30, 2026 at 08:13:59 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26949954 (public branch)
--- Build Date: November 26, 2026 at 09:23:00 EST (1795702980)
+-- Build: 27031466 (public branch)
+-- Build Date: November 30, 2026 at 07:57:53 EST (1796043473)
 -- Total Depots: 14
 -- Total DLCs: 5
 -- Shared Depots: 1
@@ -12,9 +12,9 @@
 addappid(3321460, 1, "dc014470e47064263f3003feb526a87cc64784292e2a608455d18fa70ec2c1e0") -- Crimson Desert Enhanced
 -- MAIN APP DEPOTS
 addappid(3321461, 1, "e2e570c84eb8b4cfe9c20268cd30b84f8c1c7c076691c92ae8c5ba7b510b8a95") -- Depot 3321461
-setManifestid(3321461, "8961156891558819149", 151833382074)
+setManifestid(3321461, "8949944866300052332", 151842556895)
 addappid(3321462, 1, "6eb3bfe7d16b9eb6441dba4f7d18b341fe83ab2f1e9385d042ce622f38a600cb") -- Depot 3321462
-setManifestid(3321462, "4217907616875784157", 150140341661)
+setManifestid(3321462, "241561291471687771", 150143259572)
 addappid(3321463, 1, "5c5b7a3590b231b68c3c0e9c33b4ced510f2281cc35ab7f552ab782931ce22b3") -- Depot 3321463
 setManifestid(3321463, "9208504998029668836", 3352445691)
 addappid(3321464, 1, "2333a1f0f77d75fa09864aeb71fa6fbafc6ee59bde5f1f13922cba1a0c8aa777") -- Depot 3321464
@@ -42,7 +42,7 @@ setManifestid(228989, "5753583882400741046", 25674515)
 -- Crimson Desert Enhanced Charting the Unknown (AppID: 5001840)
 addappid(5001840) --Dlcname Crimson Desert Enhanced Charting the Unknown
 addappid(5001841, 1, "acdfc98ea33a95a12d41984312bdf40696ff42994fbabb495627f7e660b12def") -- Crimson Desert Enhanced Charting the Unknown - Depot 5001841
-setManifestid(5001841, "4163099740501994881", 29654458571)
+setManifestid(5001841, "5146680353375852442", 29654458923)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(4024620) --Dlcname Crimson Desert - Deluxe Pack --NoDepot
 addappid(4024630) --Dlcname Crimson Desert - Pre Order Pack --NoDepot
