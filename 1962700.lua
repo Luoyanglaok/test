@@ -1,9 +1,9 @@
 -- 1962700's Lua and Manifest Created by Hubcap Manifest
 -- Subnautica 2
--- Created: December 01, 2026 at 11:04:25 EST
+-- Created: December 03, 2026 at 11:25:05 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26494769 (public branch)
--- Build Date: November 06, 2026 at 16:06:25 EST (1793999185)
+-- Build: 26960618 (public branch)
+-- Build Date: November 26, 2026 at 18:47:25 EST (1795736845)
 -- Total Depots: 4
 -- Total DLCs: 0
 -- Shared Depots: 3
@@ -12,7 +12,7 @@
 addappid(1962700, 1, "f1218dc455570758f1829f86bbfab5e00806e8a4063b13c786c37ff641e8053f") -- Subnautica 2
 -- MAIN APP DEPOTS
 addappid(1962701, 1, "96feb03fc707b975cf8271da4659fdb16c14c4b1a5c5bf8f94bd66e39edd4d96") -- Depot 1962701
-setManifestid(1962701, "3818651830503652192", 18130990466)
+setManifestid(1962701, "6471386297337806214", 18132481808)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
