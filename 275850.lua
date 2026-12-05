@@ -1,9 +1,9 @@
 -- 275850's Lua and Manifest Created by Hubcap Manifest
 -- No Man's Sky
--- Created: November 09, 2026 at 09:04:15 EST
+-- Created: December 02, 2026 at 07:27:08 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26540391 (public branch)
--- Build Date: November 09, 2026 at 08:25:55 EST (1794230755)
+-- Build: 27085133 (public branch)
+-- Build Date: December 02, 2026 at 05:47:23 EST (1796208443)
 -- Total Depots: 5
 -- Total DLCs: 1
 -- Shared Depots: 3
@@ -12,9 +12,9 @@
 addappid(275850, 1, "bb6b75fde9bed39524f38b15f4421448e580935048bc0105a7943f893e20974a") -- No Man's Sky
 -- MAIN APP DEPOTS
 addappid(275851, 1, "a5ce5217e5d5d20115ea81209764d4e89f37bed55b84690951d5df23e73852a6") -- No Man's Sky Content
-setManifestid(275851, "80048799343616017", 33646297338)
+setManifestid(275851, "8865570872533031603", 33701025426)
 addappid(275852, 1, "1f8fb10eb2401484d32af8e6c0d3b7e4148e78e4cf8f632afe1ab6600fb7e57d") -- Depot 275852
-setManifestid(275852, "7179152130837898151", 33047497845)
+setManifestid(275852, "3380918086661810762", 33071972580)
 -- SHARED DEPOTS (from other apps)
 addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b") -- VC 2010 Redist (Shared from App 228980)
 setManifestid(228983, "8124929965194586177", 19265607)
