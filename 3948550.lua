@@ -1,9 +1,9 @@
 -- 3948550's Lua and Manifest Created by Hubcap Manifest
 -- 明末：欲火重生
--- Created: November 24, 2026 at 10:09:08 EST
+-- Created: November 27, 2026 at 11:20:44 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26829074 (public branch)
--- Build Date: November 21, 2026 at 01:18:08 EST (1795241888)
+-- Build: 26908648 (public branch)
+-- Build Date: November 24, 2026 at 20:03:25 EST (1795568605)
 -- Total Depots: 3
 -- Total DLCs: 0
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(3948550, 1, "1b7cb2a1fda50934342674142a0f033bb7abc011bb8b7181e4aa443a811db295") -- 明末：欲火重生
 -- MAIN APP DEPOTS
 addappid(3948551, 1, "eb895a846a8c7c7994f348874fb9f061da893a807c5fa6a89b5f2cdc11a8a20b") -- Depot 3948551
-setManifestid(3948551, "4998904724079030431", 6752564899)
+setManifestid(3948551, "1176132547667024410", 6753524062)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
