@@ -1,9 +1,9 @@
 -- 1190970's Lua and Manifest Created by Hubcap Manifest
 -- House Flipper 2
--- Created: November 04, 2026 at 11:01:59 EST
+-- Created: December 01, 2026 at 08:36:14 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26409092 (public branch)
--- Build Date: November 03, 2026 at 10:24:10 EST (1793719450)
+-- Build: 27058359 (public branch)
+-- Build Date: December 01, 2026 at 06:55:55 EST (1796126155)
 -- Total Depots: 2
 -- Total DLCs: 4 (1 excluded)
 
@@ -11,7 +11,7 @@
 addappid(1190970, 1, "f2f1aaf6899f899ad07cb2da7594595d1acc24d732a23f7a4a16cc959e5c697b") -- House Flipper 2
 -- MAIN APP DEPOTS
 addappid(1190971, 1, "a6202777d416dcf4d2f36cc5f7a69f90cca6e1bfbde6e27eaa4e97e86c7d3196") -- Depot 1190971
-setManifestid(1190971, "6362728962627038320", 13383669379)
+setManifestid(1190971, "3654261002195019048", 13391411629)
 -- DLCS WITH DEDICATED DEPOTS
 -- House Flipper 2 - Supporter Pack (AppID: 2649200)
 addappid(2649200) --Dlcname House Flipper 2 - Supporter Pack
