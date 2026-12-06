@@ -1,6 +1,6 @@
 -- 1922560's Lua and Manifest Created by Hubcap Manifest
 -- Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition
--- Created: November 18, 2026 at 23:16:47 EST
+-- Created: December 02, 2026 at 19:53:18 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 18148967 (public branch)
 -- Build Date: April 17, 2025 at 15:49:45 EDT (1744919385)
@@ -39,6 +39,6 @@ setManifestid(228990, "1829726630299308803", 102931551)
 addappid(3340991, 1, "023daedb070e5af8704dc88ee0af829f5c11923d2e6a42cca11ba5713b9f4491") -- Depot 3340991 (Shared from App 3340990)
 setManifestid(3340991, "477702137572216299", 270091527)
 addappid(3893181, 1, "7f675c2fe8e758d16f3cf8d3b493956afaee78e96d78cdb668a5edb8ac1580f6") -- Depot 3893181 (Shared from App 3893180)
-setManifestid(3893181, "9141849802281396646", 398804705)
+setManifestid(3893181, "3281640151989659931", 406854881)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(1922590) --Dlcname Plants vs. Zombies Garden Warfare 2 Deluxe Edition - Key --NoDepot
