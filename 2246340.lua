@@ -1,18 +1,18 @@
 -- 2246340's Lua and Manifest Created by Hubcap Manifest
 -- Monster Hunter Wilds
--- Created: October 27, 2026 at 00:03:55 EDT
+-- Created: December 02, 2026 at 23:05:34 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25921695 (public branch)
--- Build Date: October 13, 2026 at 20:39:25 EDT (1791938365)
+-- Build: 26623353 (public branch)
+-- Build Date: November 12, 2026 at 12:10:26 EST (1794503426)
 -- Total Depots: 4
--- Total DLCs: 199 (1 excluded)
+-- Total DLCs: 194 (1 excluded)
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
 addappid(2246340, 1, "3376b3ba2a4e55044a3116230ebeafcc862380c70ed5329384fcbbeeca7beaf3") -- Monster Hunter Wilds
 -- MAIN APP DEPOTS
 addappid(2246341, 1, "15f418b98b8ade3be07b095f07a9ffc62ab918cf659a2fd7465fcb41c462f0af") -- Depot 2246341
-setManifestid(2246341, "2815140099305334363", 131308343848)
+setManifestid(2246341, "2091113707794177758", 131795225134)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
@@ -22,7 +22,7 @@ setManifestid(228989, "5753583882400741046", 25674515)
 -- Monster Hunter Wilds - High Resolution Texture Pack (AppID: 3308900)
 addappid(3308900) --Dlcname Monster Hunter Wilds - High Resolution Texture Pack
 addappid(3308900, 1, "86e9ff2249c193631e8e04855d9c6154071b06491dced87279c1c72b1662556d") -- Monster Hunter Wilds - High Resolution Texture Pack - Depot 3308900
-setManifestid(3308900, "2311240512518968412", 31921562456)
+setManifestid(3308900, "7424398032863560203", 31285905604)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(3116990) --Dlcname Monster Hunter Wilds - Gesture Set Vol. 1 --NoDepot
 addappid(3117090) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Set Feudal Soldier --NoDepot
@@ -64,8 +64,6 @@ addappid(3117550) --Dlcname Monster Hunter Wilds - Gesture Rearing To Go --NoDep
 addappid(3117560) --Dlcname Monster Hunter Wilds - Gesture Set Vol. 2 --NoDepot
 addappid(3157720) --Dlcname Monster Hunter Wilds - Gesture Battle Cry --NoDepot
 addappid(3157730) --Dlcname Monster Hunter Wilds - Gesture Uchiko --NoDepot
-addappid(3289620) --Dlcname Monster Hunter Wilds - Character Edit Voucher Three-Voucher Pack --NoDepot
-addappid(3289630) --Dlcname Monster Hunter Wilds - Character Edit Voucher Single Voucher (Free Trial Version) --NoDepot
 addappid(3289640) --Dlcname Monster Hunter Wilds - Alma Outfit Spring Blossom Kimono --NoDepot
 addappid(3289650) --Dlcname Monster Hunter Wilds - Seikret Decoration Majestic Dragons Caparison --NoDepot
 addappid(3289660) --Dlcname Monster Hunter Wilds - Pendant Sakura Posy White --NoDepot
@@ -100,9 +98,6 @@ addappid(3289940) --Dlcname Monster Hunter Wilds - Pendant Violet Flamefete Spir
 addappid(3289950) --Dlcname Monster Hunter Wilds - Pendant Green Flamefete Spirit --NoDepot
 addappid(3289960) --Dlcname Monster Hunter Wilds - Gesture Set Vol. 7 --NoDepot
 addappid(3289980) --Dlcname Monster Hunter Wilds - Sticker Set Flamefete --NoDepot
-addappid(3336850) --Dlcname Monster Hunter Wilds - Palico Edit Voucher Three-Voucher Pack --NoDepot
-addappid(3336860) --Dlcname Monster Hunter Wilds - Palico Edit Voucher Single Voucher (Free Trial Version) --NoDepot
-addappid(3336890) --Dlcname Monster Hunter Wilds - Character  Palico Edit Voucher Three-Voucher Pack --NoDepot
 addappid(3336910) --Dlcname Monster Hunter Wilds - Pendant Felyne Mint Chocolate --NoDepot
 addappid(3336920) --Dlcname Monster Hunter Wilds - Pendant Felyne Strawberry --NoDepot
 addappid(3336930) --Dlcname Monster Hunter Wilds - Pendant Felyne Caramel --NoDepot
@@ -196,9 +191,11 @@ addappid(3747830) --Dlcname Monster Hunter Wilds - Pendant Felyne Duna  Bobble -
 addappid(3747840) --Dlcname Monster Hunter Wilds - Pendant Fluttering Myriads --NoDepot
 addappid(3747850) --Dlcname Monster Hunter Wilds - Gesture Resting Seikret --NoDepot
 addappid(3747860) --Dlcname Monster Hunter Wilds - Gesture Tea Time --NoDepot
+addappid(3747870) --Dlcname Monster Hunter Wilds - Pendant ICHIRAN FELYNEBLACK --NoDepot
 addappid(3767510) --Dlcname Monster Hunter Wilds - Pendant Orange Lala Dress Doll --NoDepot
 addappid(3767520) --Dlcname Monster Hunter Wilds - Pendant Violet Lala Dress Doll --NoDepot
 addappid(3767530) --Dlcname Monster Hunter Wilds - Pendant Green Poltercat --NoDepot
+addappid(3767540) --Dlcname Monster Hunter Wilds - Pendant ICHIRAN FELYNERED --NoDepot
 addappid(3767550) --Dlcname Monster Hunter Wilds - Pendant KFC Colonel Felyne --NoDepot
 addappid(3767560) --Dlcname Monster Hunter Wilds - Pendant KFC Bucket Felyne --NoDepot
 addappid(3767570) --Dlcname Monster Hunter Wilds - Pendant Happy-Go-Congakart --NoDepot
@@ -219,8 +216,6 @@ addappid(3959320) --Dlcname Monster Hunter Wilds - Pendant F Arkveld Balloon --N
 addappid(3959330) --Dlcname Monster Hunter Wilds - Pendant F Rompopolo Balloon --NoDepot
 addappid(3959340) --Dlcname Monster Hunter Wilds - Pendant F Barina Balloon --NoDepot
 addappid(3959350) --Dlcname Monster Hunter Wilds - Pendant Athos Balloon --NoDepot
-addappid(3968920) --Dlcname Monster Hunter Wilds - Character  Palico Edit Voucher Single Voucher (Free Gift Version) --NoDepot
-addappid(3968930) --Dlcname Monster Hunter Wilds - Character  Palico Edit Voucher Single Voucher (Free Gift Version 2) --NoDepot
 addappid(4123270) --Dlcname Monster Hunter Wilds - Pendant Rolling Poogie Sakura --NoDepot
 -- FORCE-ADDED DLCS (BYPASSES ALL VALIDATION)
 addappid(3116950) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Set: Guild Knight --NoDepot
@@ -233,4 +228,5 @@ addappid(3117240) --Dlcname Monster Hunter Wilds - Nameplate: Extra Frame — Ru
 -- UNRELEASED DLCS (COMMENTED OUT)
 -- addappid(4829700) -- Monster Hunter Wilds: Ascendance (unreleased)
 -- EMPTY DEPOTS (no content on any branch)
+-- addappid(3116970) -- Depot 3116970 (empty depot)
 -- addappid(3117420) -- Depot 3117420 (empty depot)
