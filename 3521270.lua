@@ -1,9 +1,9 @@
 -- 3521270's Lua and Manifest Created by Hubcap Manifest
 -- 飞儿 (Phoenix's Faye)
--- Created: December 01, 2026 at 20:28:20 EST
+-- Created: December 06, 2026 at 10:21:11 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27065468 (public branch)
--- Build Date: December 01, 2026 at 11:55:40 EST (1796144140)
+-- Build: 27180678 (public branch)
+-- Build Date: December 06, 2026 at 04:14:10 EST (1796548450)
 -- Total Depots: 3
 -- Total DLCs: 0
 -- Shared Depots: 2
@@ -13,7 +13,7 @@ addappid(3521270) -- 飞儿 (Phoenix's Faye)
 addtoken(3521270, "11566024068173828965")
 -- MAIN APP DEPOTS
 addappid(3521271, 1, "e5771a6562a62cb01d42ca73f05eebfe7bb3aaf42a1f79fa13f5496f9bab7011") -- Depot 3521271
-setManifestid(3521271, "7677598444737307683", 15192633384)
+setManifestid(3521271, "861813935839058577", 15194140654)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
