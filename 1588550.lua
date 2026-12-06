@@ -1,9 +1,9 @@
 -- 1588550's Lua and Manifest Created by Hubcap Manifest
 -- Cairn
--- Created: November 19, 2026 at 08:22:27 EST
+-- Created: November 25, 2026 at 08:05:13 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26753169 (public branch)
--- Build Date: November 18, 2026 at 04:03:49 EST (1794992629)
+-- Build: 26891570 (public branch)
+-- Build Date: November 24, 2026 at 06:22:24 EST (1795519344)
 -- Total Depots: 3
 -- Total DLCs: 2
 -- Shared Depots: 1
@@ -12,7 +12,7 @@
 addappid(1588550, 1, "9fdaabf80001d2f849f78555b34c5634ca0aa6ab5c89c74050d230fd44572ea8") -- Cairn
 -- MAIN APP DEPOTS
 addappid(1588551, 1, "4ce5dce22497dfd82c8fc6fc3a6f0c4f9961a811d460ab7ab6a590b717cae583") -- Depot 1588551
-setManifestid(1588551, "8997851794083518549", 12762090076)
+setManifestid(1588551, "7994334711367436871", 12762096851)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
