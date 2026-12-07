@@ -1,9 +1,9 @@
 -- 431960's Lua and Manifest Created by Hubcap Manifest
 -- Wallpaper Engine
--- Created: October 23, 2026 at 18:02:44 EDT
+-- Created: December 02, 2026 at 16:01:23 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26168761 (public branch)
--- Build Date: October 23, 2026 at 15:20:27 EDT (1792783227)
+-- Build: 27098361 (public branch)
+-- Build Date: December 02, 2026 at 15:48:36 EST (1796244516)
 -- Total Depots: 3
 -- Total DLCs: 1
 
@@ -11,7 +11,7 @@
 addappid(431960, 1, "db983bc58a8cb46d89d1d70cc962cc733956e6124c4025a0c932f82b3c37144a") -- Wallpaper Engine
 -- MAIN APP DEPOTS
 addappid(431961, 1, "62ac71786b9fbeecc473fccb8a14da04ea676371addd8820638ee6cddac8c344") -- Wallpaper Engine Content
-setManifestid(431961, "5060075082323178717", 826555680)
+setManifestid(431961, "6849878181814267202", 785698952)
 addappid(431966, 1, "3217352ccc45b8943d6af58c14d359a38f2897bcf4d2f7f7eb117f79f1887fc4") -- Wallpaper Engine Localization SC
 setManifestid(431966, "5369633619945201395", 8190813)
 -- DLCS WITH DEDICATED DEPOTS
