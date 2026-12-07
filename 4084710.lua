@@ -1,9 +1,9 @@
 -- 4084710's Lua and Manifest Created by Hubcap Manifest
 -- Rayman Legends Retold
--- Created: December 03, 2026 at 11:06:54 EST
+-- Created: December 07, 2026 at 05:00:21 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26720422 (public branch)
--- Build Date: November 16, 2026 at 21:51:28 EST (1794883888)
+-- Build: 26941194 (public branch)
+-- Build Date: November 26, 2026 at 02:11:58 EST (1795677118)
 -- Total Depots: 6
 -- Total DLCs: 7
 -- Shared Depots: 5
@@ -12,7 +12,7 @@
 addappid(4084710) -- Rayman Legends Retold
 -- MAIN APP DEPOTS
 addappid(4084711, 1, "9bcc8067ee4959b5fbf0b65ca012d4d06842745228a6ad135970ebbe1bc0ba96") -- Depot 4084711
-setManifestid(4084711, "5278953566545539371", 31258299078)
+setManifestid(4084711, "6830867853436611557", 31293167201)
 -- SHARED DEPOTS (from other apps)
 addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b") -- VC 2010 Redist (Shared from App 228980)
 setManifestid(228983, "8124929965194586177", 19265607)
