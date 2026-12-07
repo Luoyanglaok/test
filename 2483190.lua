@@ -60,6 +60,7 @@ addappid(5104180) --Dlcname Forza Horizon 6 1983 Nissan 240RS
 addappid(5104190) --Dlcname Forza Horizon 6 2025 Porsche Macan GTS
 addappid(5104200) --Dlcname Forza Horizon 6 2025 Volkswagen Electric Buzz
 addappid(5134010) --Dlcname Forza Horizon 6 1990 Eunos Cosmo
+addappid(5333660) --Dlcname Forza Horizon 6 1986 Mazda TRMNL Racing RX-7
 --Missing Dlcs
 --Dlcname Forza Horizon 6 Expansion 1
 --Dlcname Forza Horizon 6 Expansion 2
