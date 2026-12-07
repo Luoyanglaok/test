@@ -1,7 +1,7 @@
 -- Downloaded using DepotBox - https://depotbox.lol/
 -- Original file: 3489700.lua
 --Gamename Stellar Blade™
-addappid(3489700) --Mainappid Stellar Blade™
+addappid(3489700, 1, "8ffda038a0cf6e1f5af8fc2022bc307e2e02a92da4001d7a3b6e93efcbbe6bd8") --Mainappid Stellar Blade™
 addappid(3489701, 1, "2266ca31f6f2666ebe75906201e72f9398694030ff1c8214aacebcf74dc94ee3") --Main Windows Depot Stellar Blade™
 setManifestid(3489701, "7363516667356162020", 61261107856)
 --Dlcname Stellar Blade™ x NieR:Automata
