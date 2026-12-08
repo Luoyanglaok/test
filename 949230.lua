@@ -4,6 +4,8 @@
 addappid(949230, 1, "2a4970e8d95903b25232f2b52969d28e3d67edd6f90b3b8105649ff5175c0322") --Mainappid Cities: Skylines II
 addappid(949231, 1, "eadf0796a624164bd8838fc14a95bd34b9c41e87048bbb4a23b86f0b77c1fb67") --Main Windows Depot Cities: Skylines II
 setManifestid(949231, "5551867107616082783", 76149153104)
+addappid(4544310, 1, "7aeacbf1640afd47224532b3f50b57451f864abb5f9d440f9e9f1ed1c4aacaf7") --Main Windows Depot Cities: Skylines II
+setManifestid(4544310, "6346110610851761644", 4868614864)
 --Dlcname Cities: Skylines II - Creator Pack: Modern Architecture
 addappid(2427741, 1, "d2166f8c2e87ec7b0900a190c9cc19ee010fdd65fd616e23a0f5e7c86ab7f6b4") --Dlcname Cities: Skylines II - Creator Pack: Modern Architecture
 setManifestid(2427741, "438974973343020455", 661469248)
@@ -64,6 +66,7 @@ setManifestid(3579830, "524071386827207299", 61940640)
 --Dlcname Cities: Skylines II - Downtown Market Set
 addappid(3725980, 1, "1c1d48ab7734f60ef027e4703280440a746e7a01995512246a66664e26bb29b6") --Dlcname Cities: Skylines II - Downtown Market Set
 setManifestid(3725980, "8565216977284195441", 437126464)
+--Dlcname Cities: Skylines II - Park Adventures
 --Share Depots
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228988, "6645201662696499616", 22411856)
@@ -81,7 +84,6 @@ addappid(4156790) --Dlcname Cities: Skylines II - Skyscrapers & Supply Chains Bu
 addappid(4331590) --Dlcname Cities: Skylines II - Office Evolution & City Stations Bundle
 --Missing Dlcs
 --Dlcname Cities: Skylines II - Deluxe Relax Station
---Dlcname Cities: Skylines II - Park Adventures
 --Dlcname Cities: Skylines II - Creator Pack: First Response
 --Dlcname Cities: Skylines II - Creator Pack: Modern Suburbs
 --Dlcname Cities: Skylines II - Corner Street Beats
