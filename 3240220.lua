@@ -1,6 +1,6 @@
 -- 3240220's Lua and Manifest Created by Hubcap Manifest
 -- Grand Theft Auto V Enhanced
--- Created: November 05, 2026 at 10:09:16 EST
+-- Created: December 08, 2026 at 05:15:28 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 25971420 (public branch)
 -- Build Date: October 15, 2026 at 17:45:33 EDT (1792100733)
@@ -23,4 +23,4 @@ addappid(3240225, 1, "8951f7eb7724cc2b407c9170e8bf5ce6792f8d6a7ad6a42c460a74abac
 setManifestid(3240225, "862898123192382483", 3883897875)
 -- SHARED DEPOTS (from other apps)
 addappid(1899671, 1, "b7921da5e50d00b2238d0fe870a354cb572bc5d397955fef02a439103f62827b") -- RGL/SC Content (Shared from App 1899670)
-setManifestid(1899671, "4635231945872575760", 285697072)
+setManifestid(1899671, "2664286918078880347", 283508784)
