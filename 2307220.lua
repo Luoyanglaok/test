@@ -1,0 +1,23 @@
+-- 2307220's Lua and Manifest Created by Hubcap Manifest
+-- TSUNDERE MILFIN
+-- Created: September 19, 2026 at 02:36:26 EDT
+-- Website: https://hubcapmanifest.com/
+-- Build: 19305286 (public branch)
+-- Build Date: July 21, 2025 at 17:10:45 EDT (1753132245)
+-- Total Depots: 3
+-- Total DLCs: 2
+
+-- MAIN APPLICATION
+addappid(2307220, 1, "d2877a1f3a69b6d1bf13b3329c8784fb227df97858adc6daa981457234163415") -- TSUNDERE MILFIN
+-- MAIN APP DEPOTS
+addappid(2307221, 1, "66dbbf0ea8e57b629730127b88b67e54cf2ab29e28c4ed26a57d712c998de8f1") -- Depot 2307221
+setManifestid(2307221, "4435833808681046675", 346328845)
+-- DLCS WITH DEDICATED DEPOTS
+-- TSUNDERE MILFIN - Office Haram 18 (AppID: 2389960)
+addappid(2389960) --Dlcname TSUNDERE MILFIN - Office Haram 18
+addappid(2389960, 1, "b73076a824074b86e3abcf7a2d72fa822e0288d9c68b089ffbc741e164451239") -- TSUNDERE MILFIN - Office Haram 18 - Depot 2389960
+setManifestid(2389960, "5893568982281412730", 416358723)
+-- TSUNDERE MILFIN - Artbook (AppID: 2389970)
+addappid(2389970) --Dlcname TSUNDERE MILFIN - Artbook
+addappid(2389970, 1, "2663e28a54d31dcf7592b750f9c3c11ea88f80d6be8f47e8834d207070c0ea91") -- TSUNDERE MILFIN - Artbook - Depot 2389970
+setManifestid(2389970, "5179521277564413624", 2140654)
