@@ -1,18 +1,18 @@
 -- 881020's Lua and Manifest Created by Hubcap Manifest
 -- Granblue Fantasy: Relink
--- Created: September 18, 2026 at 14:46:42 EDT
+-- Created: December 02, 2026 at 21:05:10 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 24955526 (public branch)
--- Build Date: August 26, 2026 at 14:31:48 EDT (1787769108)
+-- Build: 26700131 (public branch)
+-- Build Date: November 16, 2026 at 05:49:59 EST (1794826199)
 -- Total Depots: 2
--- Total DLCs: 36
+-- Total DLCs: 38
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
 addappid(881020, 1, "e2a0cc7ae9b6f90364955f1c48562defddb892aa14c44328482a925d4054ad3a") -- Granblue Fantasy: Relink
 -- MAIN APP DEPOTS
 addappid(881021, 1, "87a89e2a3e05613b1fa823d2a8d3796cb8e38972563f929ba9bee212ece2a40f") -- Depot 881021
-setManifestid(881021, "1149562644110687570", 137813461648)
+setManifestid(881021, "6959275920470622326", 139066218133)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
@@ -53,3 +53,5 @@ addappid(4528200) --Dlcname Granblue Fantasy Relink - Endless Ragnarok Extra Ite
 addappid(4528540) --Dlcname Granblue Fantasy Relink - Endless Ragnarok Special Pack --NoDepot
 addappid(4579010) --Dlcname Granblue Fantasy Relink - Endless Ragnarok Character Expansion Set Fraux --NoDepot
 addappid(4579020) --Dlcname Granblue Fantasy Relink - Endless Ragnarok Character Expansion Set Fediel --NoDepot
+addappid(5241440) --Dlcname Granblue Fantasy Relink - Endless Ragnarok Character Outfit Narmaya --NoDepot
+addappid(5268800) --Dlcname Granblue Fantasy Relink - Endless Ragnarok Character Outfit Seofon --NoDepot
