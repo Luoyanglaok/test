@@ -1,9 +1,9 @@
 -- 2584270's Lua and Manifest Created by Hubcap Manifest
 -- Mortal Shell II
--- Created: November 16, 2026 at 14:50:11 EST
+-- Created: December 08, 2026 at 13:29:39 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26640691 (public branch)
--- Build Date: November 13, 2026 at 04:40:52 EST (1794562852)
+-- Build: 27142411 (public branch)
+-- Build Date: December 04, 2026 at 06:49:36 EST (1796384976)
 -- Total Depots: 2
 -- Total DLCs: 2
 -- Shared Depots: 1
@@ -12,7 +12,7 @@
 addappid(2584270, 1, "2b9f4a2124d5757f3d4f46c81c6d4082f3b1d1ac9b3233acf41ddc6b5c15810a") -- Mortal Shell II
 -- MAIN APP DEPOTS
 addappid(2584271, 1, "bb59e6dc30df8728a4bfcc3129ca9b8284ed3808d42a9a272e65d4904b4bc445") -- Depot 2584271
-setManifestid(2584271, "9099831643914694368", 73129925916)
+setManifestid(2584271, "5837317787177602518", 73142322998)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
