@@ -27,8 +27,9 @@ addappid(533504, 1, "5cfb7c534d8154a04622b21e0fd86b6f43338f9bbf96e42ff7e32d23a21
 setManifestid(533504, "4730013291139588863", 5920)
 addappid(533513, 1, "25c9aa2d1ad239ea2f131216fb0917f5ab8005af6ea35a468a4dfabee16fc1ee") --Dlc Macos Depot Sid Meier's Civilization® VI: Aztec Civilization Pack
 setManifestid(533513, "4883015003824094634", 5920)
+--Dlcname Sid Meier's Civilization® VI: 25th Anniversary Soundtrack
 addtoken(512031, "7126022563837032702")
-addappid(512031, 1, "bf4e034745cadce7e2deadbe49f0295fabda3bb4d53cb81245dedd8b4f864932") --Dlcname AppID 512031
+addappid(512031, 1, "bf4e034745cadce7e2deadbe49f0295fabda3bb4d53cb81245dedd8b4f864932") --Dlcname Sid Meier's Civilization® VI: 25th Anniversary Soundtrack
 setManifestid(512031, "935919882264911440", 1091683616)
 --Dlcname Sid Meier's Civilization® VI: Vikings Scenario Pack
 addappid(512032, 1, "96db6adf9acfd23efac126a1b390566ce3d60c9383c8a12277a3364a0c9825b3") --Dlcname Sid Meier's Civilization® VI: Vikings Scenario Pack
@@ -86,6 +87,32 @@ addappid(947518, 1, "5cc97a451ab6835a9748d42855586c4f83fef8581f0be62d55ab8296382
 setManifestid(947518, "8161718464020064952", 1970813104)
 addappid(947519, 1, "654ac94cedb0a52d9fa38d7231b8f4b4dfd62b821ea78c3a59f7d74242d331ca") --Dlc Linux Depot Sid Meier's Civilization® VI: Gathering Storm
 setManifestid(947519, "5584778302079664846", 2622812560)
+--Dlcname Sid Meier's Civilization® VI: Maya & Gran Colombia Pack
+addappid(1253990) --Dlcname Sid Meier's Civilization® VI: Maya & Gran Colombia Pack
+addappid(1253991, 1, "e902367397b6079f60002946cc17e4d8caea4114f74f60d225be0004e721017d") --Dlc Macos Depot Sid Meier's Civilization® VI: Maya & Gran Colombia Pack
+setManifestid(1253991, "69626392930517475", 0)
+addappid(1253992, 1, "6673a545570835463a5750d1ce4a4cbc7c696b7ab4dae26255c86fdfe91705d9") --Dlc Linux Depot Sid Meier's Civilization® VI: Maya & Gran Colombia Pack
+setManifestid(1253992, "190753679128426469", 0)
+--Dlcname Sid Meier's Civilization® VI: Ethiopia Pack
+addappid(1270540) --Dlcname Sid Meier's Civilization® VI: Ethiopia Pack
+addappid(1270541, 1, "d863b54dcb049ec6e1efe4567b6a9a96c3b0a25d1262d267b9d75e99bb30ffdd") --Dlc Macos Depot Sid Meier's Civilization® VI: Ethiopia Pack
+setManifestid(1270541, "4965920854392412262", 0)
+addappid(1270542, 1, "33500db5f561604706815a311f6c5340d247317b07f3335895163a3d06b97467") --Dlc Linux Depot Sid Meier's Civilization® VI: Ethiopia Pack
+setManifestid(1270542, "740044253414621401", 0)
+--Dlcname Sid Meier's Civilization® VI: Teddy Roosevelt Persona Pack
+addtoken(1281820, "13286021469407624402")
+addappid(1281820) --Dlcname Sid Meier's Civilization® VI: Teddy Roosevelt Persona Pack
+addappid(1281821, 1, "bf4cad76e34f172e797fc09967c5f110d26cf7636bf832f7bc2184a0072b8bc5") --Dlc Macos Depot Sid Meier's Civilization® VI: Teddy Roosevelt Persona Pack
+setManifestid(1281821, "2667616415541059397", 0)
+addappid(1281822, 1, "06a9093294fc2dbd7335093ed9510aa44b3bdb0ba53157b86ba0b38703cc8a2a") --Dlc Linux Depot Sid Meier's Civilization® VI: Teddy Roosevelt Persona Pack
+setManifestid(1281822, "294718810747213782", 0)
+--Dlcname Sid Meier's Civilization® VI: Byzantium & Gaul Pack
+addtoken(1284470, "887974276820259093")
+addappid(1284470) --Dlcname Sid Meier's Civilization® VI: Byzantium & Gaul Pack
+addappid(1284471, 1, "547ec1312d32f232e79c9a5ace35e93b454d517c48128f6d7a4d80355400c67b") --Dlc Macos Depot Sid Meier's Civilization® VI: Byzantium & Gaul Pack
+setManifestid(1284471, "7896478682364606", 0)
+addappid(1284472, 1, "2a429b6c8ea5f7ca2c504765c250ae93114a2adbd711861692a6b2d6fbee0c21") --Dlc Linux Depot Sid Meier's Civilization® VI: Byzantium & Gaul Pack
+setManifestid(1284472, "3367499075511523244", 0)
 --Dlcname Sid Meier's Civilization® VI: Catherine de Medici Persona Pack
 addtoken(1342010, "9041882688234722446")
 addappid(1342010) --Dlcname Sid Meier's Civilization® VI: Catherine de Medici Persona Pack
@@ -93,6 +120,44 @@ addappid(1342011, 1, "ea124a7e31d2d3282d894a902771c1c879f1c3f6fd3d9fe48a6a6bc50d
 setManifestid(1342011, "1414305630544405034", 0)
 addappid(1342012, 1, "70a1293d4491b8f45130bab379017d6d3cccbdfaa892a6ef610ea3762c0ee39b") --Dlc Linux Depot Sid Meier's Civilization® VI: Catherine de Medici Persona Pack
 setManifestid(1342012, "822199356429897707", 0)
+--Dlcname Sid Meier's Civilization® VI: Babylon Pack
+addappid(1388850) --Dlcname Sid Meier's Civilization® VI: Babylon Pack
+addappid(1388851, 1, "9f241cb21ed61c3647868484c0cc309662fa50d0165c6c6b70c6950b1cd45dcf") --Dlc Macos Depot Sid Meier's Civilization® VI: Babylon Pack
+setManifestid(1388851, "2127854356908969923", 0)
+addappid(1388852, 1, "cc7f9df4fc6dbc1a4f17bfa6ba387c9b7f33b1cdf1c1cb59e4f9a7ea235c4812") --Dlc Linux Depot Sid Meier's Civilization® VI: Babylon Pack
+setManifestid(1388852, "308938244455417956", 0)
+--Dlcname Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack
+addappid(1436950) --Dlcname Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack
+addappid(1436951, 1, "60039cec493cb3168ba98eeb94de7f17f164dd0b991590ed284c132b076b2356") --Dlc Macos Depot Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack
+setManifestid(1436951, "1600972111400550396", 0)
+addappid(1436952, 1, "7ca4ca99a22e220b5033af83fef6b2b576dfd6feeeb54ce32c4a3227828be8d2") --Dlc Linux Depot Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack
+setManifestid(1436952, "3599798167341808173", 0)
+--Dlcname Sid Meier's Civilization® VI: Portugal Pack
+addappid(1478300) --Dlcname Sid Meier's Civilization® VI: Portugal Pack
+addappid(1478301, 1, "e5938fc09f846d85f360988efd1d6d1f27ae4fdeafcb9c1afe7106dd72ab5f4b") --Dlc Macos Depot Sid Meier's Civilization® VI: Portugal Pack
+setManifestid(1478301, "3042920571069713939", 0)
+addappid(1478302, 1, "dac6b0d084e2419c74ece517da48803b2ef57aaf7d855d9c39c91dd8106ef1e1") --Dlc Linux Depot Sid Meier's Civilization® VI: Portugal Pack
+setManifestid(1478302, "601989005490512875", 0)
+--Dlcname Great Negotiators
+addappid(2173131) --Dlcname Great Negotiators
+addappid(2173133, 1, "66330ed52cf95ee2ade74db13281d0c1ace4d44fae46be89dee64a565c5c5a1e") --Dlc Macos Depot Great Negotiators
+setManifestid(2173133, "186484919774529386", 0)
+--Dlcname Great Commanders
+addappid(2222600) --Dlcname Great Commanders
+addappid(2222605, 1, "cc93d280f3c6baab550228224611098ca46ecd76d84f5c3fb5511b6f788ce460") --Dlc Macos Depot Great Commanders
+setManifestid(2222605, "1123507097971278864", 0)
+--Dlcname Rulers of China
+addappid(2222601) --Dlcname Rulers of China
+addappid(2222606, 1, "bef2ad041da59d4788214f7a01a3dbf7907819b0f4b591b41ecd1192eb5ffba1") --Dlc Macos Depot Rulers of China
+setManifestid(2222606, "8991379052256751445", 0)
+--Dlcname Rulers of the Sahara
+addappid(2222602) --Dlcname Rulers of the Sahara
+addappid(2222607, 1, "69facab69f9fcda1656500a05d43b6e513b61bf73ea14145fc7aaaf204b94e6e") --Dlc Macos Depot Rulers of the Sahara
+setManifestid(2222607, "3509975586696906669", 0)
+--Dlcname Great Builders
+addappid(2222603) --Dlcname Great Builders
+addappid(2222608, 1, "232bdf85fd33ab840192f727dcdadb3c5cfd84346446611325acaf6197e204ef") --Dlc Macos Depot Great Builders
+setManifestid(2222608, "2315839665544527598", 0)
 --Share Depots
 addappid(228984, 1, "df7df98d3134f5e0009d5ebcaaf3bbb91ea2f7cbad81a37a9d16bc1835f57068") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228984, "2547553897526095397", 13436144)
@@ -105,18 +170,5 @@ setManifestid(1523211, "5488617169383930545", 128)
 addappid(521770) --Dlcname Sid Meier's Civilization® VI: Digital Deluxe Extras
 addappid(1308090) --Dlcname Sid Meier's Civilization® VI: New Frontier Pass
 addappid(2158250) --Dlcname Sid Meier’s Civilization® VI: Leader Pass
---Missing Dlcs
---Dlcname Sid Meier's Civilization® VI: Maya & Gran Colombia Pack
---Dlcname Sid Meier's Civilization® VI: Ethiopia Pack
---Dlcname Sid Meier's Civilization® VI: Teddy Roosevelt Persona Pack
---Dlcname Sid Meier's Civilization® VI: Byzantium & Gaul Pack
---Dlcname Sid Meier's Civilization® VI: Babylon Pack
---Dlcname Sid Meier's Civilization® VI: Vietnam & Kublai Khan Pack
---Dlcname Sid Meier's Civilization® VI: Portugal Pack
---Dlcname Great Negotiators
---Dlcname Great Commanders
---Dlcname Rulers of China
---Dlcname Rulers of the Sahara
---Dlcname Great Builders
---Dlcname Rulers of England
---Dlcname Julius Caesar
+addappid(2222604) --Dlcname Rulers of England
+addappid(2297840) --Dlcname Julius Caesar
