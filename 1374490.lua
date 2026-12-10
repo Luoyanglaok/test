@@ -1,18 +1,18 @@
 -- 1374490's Lua and Manifest Created by Hubcap Manifest
 -- RuneScape: Dragonwilds
--- Created: November 18, 2026 at 07:47:33 EST
+-- Created: December 08, 2026 at 06:11:55 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26658295 (public branch)
--- Build Date: November 13, 2026 at 19:19:21 EST (1794615561)
+-- Build: 27123512 (public branch)
+-- Build Date: December 03, 2026 at 13:11:56 EST (1796321516)
 -- Total Depots: 3
--- Total DLCs: 2
+-- Total DLCs: 3
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
 addappid(1374490, 1, "735dc070f781ea410ecf7ffbdf051b5fdb8d98ea6054aa34aea78625b4a3e594") -- RuneScape: Dragonwilds
 -- MAIN APP DEPOTS
 addappid(1374491, 1, "e1a3b5ad6a0fbda32b1fceadce8be5fe365e6c98dcc654bfdef62b6aa01f48d5") -- Depot 1374491
-setManifestid(1374491, "5087334517300276348", 44235464002)
+setManifestid(1374491, "1319952379763518672", 57300143146)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
@@ -21,3 +21,4 @@ setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(3501790) --Dlcname RuneScape Dragonwilds Early Adopter DLC --NoDepot
 addappid(4908050) --Dlcname RuneScape Dragonwilds - Deluxe Edition Upgrade --NoDepot
+addappid(5515200) --Dlcname RuneScape Dragonwilds - Timeless Treasures Collectors Pack --NoDepot
