@@ -1,17 +1,17 @@
 -- 230410's Lua and Manifest Created by Hubcap Manifest
 -- Warframe
--- Created: October 07, 2026 at 19:43:47 EDT
+-- Created: December 09, 2026 at 12:51:13 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25757057 (public branch)
--- Build Date: October 06, 2026 at 12:34:40 EDT (1791304480)
+-- Build: 27245542 (public branch)
+-- Build Date: December 08, 2026 at 19:09:51 EST (1796774991)
 -- Total Depots: 1
--- Total DLCs: 80
+-- Total DLCs: 79
 
 -- MAIN APPLICATION
 addappid(230410, 1, "69d2569524d335d73d02877e9186b20361aa8be3af29315292a3174bf16bf065") -- Warframe
 -- MAIN APP DEPOTS
 addappid(230411, 1, "4a31d148d70cafd9b9bd15811fab33a188cc5cb39204551984777dae0cb08f33") -- Warframe Content
-setManifestid(230411, "3355344869077358827", 55734858184)
+setManifestid(230411, "8323539751054567337", 59419909477)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(238480) --Dlcname Warframe Gift Pack --NoDepot
 addappid(238481) --Dlcname Warframe Starter Pack --NoDepot
@@ -78,10 +78,6 @@ addappid(945482) --Dlcname Chroma Prime Effigy --NoDepot
 addappid(945483) --Dlcname Chroma Prime Accessories --NoDepot
 addappid(990730) --Dlcname Warframe Pinnacle 4 Equilibrium --NoDepot
 addappid(2803600) --Dlcname Warframe Starter Weapon Pack --NoDepot
-addappid(4157970) --Dlcname Warframe The Old Peace Uriel Bundle --NoDepot
-addappid(4157980) --Dlcname Warframe The Old Peace Gemini Collection --NoDepot
-addappid(4157990) --Dlcname Warframe The Old Peace Complete Collection --NoDepot
-addappid(4447640) --Dlcname Warframe The Shadowgrapher Bundle --NoDepot
 addappid(4447650) --Dlcname Warframe Eat and Run Collection --NoDepot
 addappid(4735380) --Dlcname Warframe Constellations Sirius  Orion Bundle --NoDepot
 addappid(4735390) --Dlcname Warframe Constellations Complete Collection --NoDepot
@@ -89,7 +85,10 @@ addappid(4735400) --Dlcname Warframe Constellations Gemini Collection --NoDepot
 addappid(4735410) --Dlcname Warframe Mesa Heirloom Collection --NoDepot
 addappid(5126960) --Dlcname Warframe Narin Bundle --NoDepot
 addappid(5127010) --Dlcname Warframe Glaxion Battlekit --NoDepot
-addappid(5131880) --Dlcname Warframe Citrine Prime Access - Complete Pack --NoDepot
-addappid(5131890) --Dlcname Warframe Citrine Prime Access - Prime Pack --NoDepot
-addappid(5131900) --Dlcname Warframe Citrine Prime Access - Weapons Pack --NoDepot
-addappid(5131910) --Dlcname Warframe Citrine Prime Access - Accessories Pack --NoDepot
+addappid(5487220) --Dlcname Warframe Kullervo Prime Access - Accessories Pack --NoDepot
+addappid(5487230) --Dlcname Warframe Kullervo Prime Access - Weapons Pack --NoDepot
+addappid(5487240) --Dlcname Warframe Kullervo Prime Access - Prime Pack --NoDepot
+addappid(5487250) --Dlcname Warframe Kullervo Prime Access - Complete Pack --NoDepot
+addappid(5487320) --Dlcname Warframe Tau Brysko Bundle --NoDepot
+addappid(5487330) --Dlcname Warframe Tau Arsenal Bundle --NoDepot
+addappid(5487340) --Dlcname Warframe Tau Complete Collection --NoDepot
