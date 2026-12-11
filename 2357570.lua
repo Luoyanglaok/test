@@ -1,49 +1,49 @@
 -- 2357570's Lua and Manifest Created by Hubcap Manifest
 -- Overwatch®
--- Created: November 06, 2026 at 10:47:21 EST
+-- Created: December 08, 2026 at 16:10:53 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26464179 (public branch)
--- Build Date: November 05, 2026 at 12:09:48 EST (1793898588)
+-- Build: 26959007 (public branch)
+-- Build Date: November 26, 2026 at 17:05:22 EST (1795730722)
 -- Total Depots: 17
--- Total DLCs: 72
+-- Total DLCs: 71
 
 -- MAIN APPLICATION
 addappid(2357570, 1, "baa66da75a894da3328c6e2a1fe5d01a980e016001bffe2753e04ec81ae4e8ba") -- Overwatch®
 -- MAIN APP DEPOTS
 addappid(2357571, 1, "9aceefd997458ce3f273f21e60d2859c34098efaab9650f9a2496ba845284dfc") -- Depot 2357571
-setManifestid(2357571, "4728147701676272867", 82212394473)
+setManifestid(2357571, "8579855647974374636", 85761940379)
 addappid(2357572, 1, "027d6fdfe9cfcf0517776f8eaef6daa4456b7736492196a9413dc92b0f3dd3b5") -- Depot 2357572
-setManifestid(2357572, "1134575117105822351", 1386286645)
+setManifestid(2357572, "3768709771916711912", 1415316909)
 addappid(2357573, 1, "dcb477c8eb68b6a67f5f165f64d15359098c232a02da45fd33d31f131134edd9") -- Depot 2357573
-setManifestid(2357573, "4134628466714163130", 1594245787)
+setManifestid(2357573, "5892297150645272246", 1626850794)
 addappid(2357574, 1, "2913db079c91572b2647d9d35e0411af7d7e24c5fb3d2a9fded9d5bd42aaa22a") -- Depot 2357574
-setManifestid(2357574, "5622508400488656482", 1579610042)
+setManifestid(2357574, "8107773564947943657", 1610357753)
 addappid(2357575, 1, "ab9543bae056a3b1fcb6f4084862d3f34d67e4926853044c7e6d978ff521cff1") -- Depot 2357575
-setManifestid(2357575, "6380009387963148701", 1523252904)
+setManifestid(2357575, "3408647546158407745", 1554435453)
 addappid(2357576, 1, "9eb3f725cc4212fe268441ae4feebf992a75de060eede3811d41308d4002b6c2") -- Depot 2357576
-setManifestid(2357576, "7350266814291863885", 1554686494)
+setManifestid(2357576, "4443890380603150383", 1586284025)
 addappid(2357577, 1, "f4a960b56fa1ce855e8997d364386b9de85af9a4fff0259995cd1010457af544") -- Depot 2357577
-setManifestid(2357577, "776577269564781545", 1576933688)
+setManifestid(2357577, "6550402475127554059", 1606903067)
 addappid(2357578, 1, "6e141c49f494006f38c3c884adf40a3d4bb6205045ebf1f2c96f94918610a86f") -- Depot 2357578
-setManifestid(2357578, "8828854588503028209", 1446914154)
+setManifestid(2357578, "5013234673127172534", 1475368872)
 addappid(2357579, 1, "9466914bed29f6ef13c9305f2fb084b82b60db755d9aff0909264b5523a8eda1") -- Depot 2357579
-setManifestid(2357579, "4293715429515858154", 1573429781)
+setManifestid(2357579, "1303294807320474012", 1606386283)
 addappid(2437281, 1, "84ab2cf7a51aa7d4841d0caadd0bfcc1771ae0dc8d3c8a2bacfe5b5b7c7bbc72") -- Depot 2437281
-setManifestid(2437281, "5257064407785409481", 1510262266)
+setManifestid(2437281, "701207889833569107", 1542203717)
 addappid(2437282, 1, "f59297fec578e7da993328cc73a343393f0b401024b1c80b0749b80006cc6496") -- Depot 2437282
-setManifestid(2437282, "1302338242968390063", 1573393098)
+setManifestid(2437282, "277923698534472957", 1607641842)
 addappid(2437283, 1, "e689de82e8f6c9ea07c3b9c07d08a995b3c145b5a067e9b108817b9a79fe302e") -- Depot 2437283
-setManifestid(2437283, "41335653650583176", 1486382929)
+setManifestid(2437283, "4920273099840625693", 1517804746)
 addappid(2437284, 1, "c6f6eec0dcb29cc3c6c27a2d2838fb1b52146884817a177225d73c2d6012c087") -- Depot 2437284
-setManifestid(2437284, "6700702469593304169", 1423131643)
+setManifestid(2437284, "806537386018814095", 1453655716)
 addappid(2437285, 1, "bbf587ccff5fda185651761c457dbbd2768c6a1e6b90522d140723ee113b4c0f") -- Depot 2437285
-setManifestid(2437285, "3491795608801872022", 1442149519)
+setManifestid(2437285, "1154085783398954801", 1471591540)
 addappid(2437286, 1, "46126633906fbd8aa4fdb76e4b1b72a30ebaca33a51604e0b40b2b63773ecf00") -- Depot 2437286
-setManifestid(2437286, "212862600426657872", 1386287134)
+setManifestid(2437286, "8898599063443214684", 1415317397)
 addappid(2437287, 1, "1c868a41bb55eeed2f1d3987bcc0a036d507855aff0c68e0c1e09375d01f1a00") -- Depot 2437287
-setManifestid(2437287, "4231663361307736657", 1386286922)
+setManifestid(2437287, "2623068624580267333", 1415317185)
 addappid(2437288, 1, "f7d2f55ca1724c78a7c8703d21ea4fafa1bdc2bfc7f04a206d1f040536d6b3fa") -- Depot 2437288
-setManifestid(2437288, "8399874960678407682", 623902521)
+setManifestid(2437288, "4183838994828669547", 637031279)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2437280) --Dlcname Overwatch - Invasion Bundle --NoDepot
 addappid(2443730) --Dlcname Overwatch 2 - Invasion Ultimate Bundle --NoDepot
@@ -113,7 +113,6 @@ addappid(4921050) --Dlcname Overwatch Sweet Brigitte Bundle --NoDepot
 addappid(4921060) --Dlcname Overwatch Spooky Winston Bundle --NoDepot
 addappid(4921070) --Dlcname Overwatch Starter Pack Collection --NoDepot
 addappid(4921080) --Dlcname Overwatch Classic Divinity Mega Bundle --NoDepot
-addappid(5026420) --Dlcname Overwatch - Ultimate Battle Pass Bundle 2026 Season 5 --NoDepot
-addappid(5026430) --Dlcname Overwatch Starter Pack 2026 Season 5 --NoDepot
-addappid(5026440) --Dlcname Overwatch Lucio Complete Mythic Weapon Skin Bundle --NoDepot
-addappid(5026450) --Dlcname Overwatch Roadhog Complete Mythic Hero Skin Bundle --NoDepot
+addappid(5296580) --Dlcname Overwatch - Ultimate Battle Pass Bundle 2026 Season 6 --NoDepot
+addappid(5296590) --Dlcname Overwatch Starter Pack 2026 Season 6 --NoDepot
+addappid(5296600) --Dlcname Overwatch Zarya Complete Mythic Weapon Skin Bundle --NoDepot
