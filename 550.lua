@@ -22,4 +22,4 @@ addappid(559, 1, "aa6a7da182c33f764eb15b5f323b9806273e9fed6c8b60b32e4577b0b5e0d3
 setManifestid(559, "1496422773544297255", 2503055472)
 addappid(565) --Dlcname Left 4 Dead 2 Preorder DLC
 addappid(271840) --Dlcname Left 4 Dead 2 - Christmas 2013
-addappid(322070) --Dlcname AppID 322070
+addappid(322070) --Dlcname Left 4 Dead 2 - Uncensored
