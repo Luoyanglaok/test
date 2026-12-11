@@ -1,9 +1,9 @@
 -- 3768760's Lua and Manifest Created by Hubcap Manifest
 -- 007 First Light
--- Created: November 05, 2026 at 04:10:03 EST
+-- Created: December 11, 2026 at 05:14:37 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26430236 (public branch)
--- Build Date: November 04, 2026 at 06:36:28 EST (1793792188)
+-- Build: 27297822 (public branch)
+-- Build Date: December 10, 2026 at 14:46:39 EST (1796931999)
 -- Total Depots: 2
 -- Total DLCs: 21
 -- Shared Depots: 1
@@ -12,10 +12,10 @@
 addappid(3768760, 1, "6f7c66b16f0ee1cfe2e337a85cf54359c812b65f322a21fbd1c9725197e60062") -- 007 First Light
 -- MAIN APP DEPOTS
 addappid(3768761, 1, "8284c5e8921ec5acbe53f4d45af0260905841dc698ca179dd218ce5a2657ef09") -- Depot 3768761
-setManifestid(3768761, "1478322893789026911", 57296773253)
+setManifestid(3768761, "8969663161503039090", 57796265602)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(3950810) --Dlcname 007 First Light - Gleaming Earphones (Gadget Skin) --NoDepot
 addappid(3950820) --Dlcname 007 First Light - Gleaming Lighter (Gadget Skin) --NoDepot
