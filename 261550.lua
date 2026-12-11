@@ -1,7 +1,7 @@
 -- Downloaded using DepotBox - https://depotbox.lol/
 -- Original file: 261550.lua
 --Gamename Mount & Blade II: Bannerlord
-addappid(261550) --Mainappid Mount & Blade II: Bannerlord
+addappid(261550, 1, "979c4a097d819ee61862a7ad898e1a20dea3708a8dcbeaaa00a54c4975c1b107") --Mainappid Mount & Blade II: Bannerlord
 addappid(261551, 1, "16a71c423df683e98af58e40c60a6fc8087dc360f977a73c7d138e8d26b99062") --Main Windows Depot Mount & Blade II: Bannerlord
 setManifestid(261551, "2753104758070879179", 48727029152)
 addappid(261552, 1, "b6cfe4c61b9f19a7399a290c50b3dc18052f63b095401ffb3aa8286277597365") --Main Windows Depot Mount & Blade II: Bannerlord
