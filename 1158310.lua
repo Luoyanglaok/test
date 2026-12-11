@@ -1,9 +1,9 @@
 -- 1158310's Lua and Manifest Created by Hubcap Manifest
 -- Crusader Kings III
--- Created: November 19, 2026 at 09:57:06 EST
+-- Created: December 04, 2026 at 09:37:14 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26785313 (public branch)
--- Build Date: November 19, 2026 at 08:04:21 EST (1795093461)
+-- Build: 27144411 (public branch)
+-- Build Date: December 04, 2026 at 08:19:03 EST (1796390343)
 -- Total Depots: 42
 -- Total DLCs: 36 (1 excluded)
 -- Shared Depots: 3
@@ -12,19 +12,19 @@
 addappid(1158310, 1, "557ad61973b671765b3fa06419cd0aea2fa1690ea60a5cee5baa28525120b818") -- Crusader Kings III
 -- MAIN APP DEPOTS
 addappid(1158311, 1, "d2ead3e2e963a05fbe46ed87bce1375e97e07940fb0b73551acbd416d7d789f7") -- CK3 Game Content
-setManifestid(1158311, "7584914003502786044", 20381203637)
+setManifestid(1158311, "2924143681499863218", 20386101834)
 addappid(1158312, 1, "d178a07d53f6aaef043e6e015c9d656307e459426598b5d568ebb2b3b82b9608") -- CK3 Windows Binaries
-setManifestid(1158312, "8355180353365743382", 222238649)
+setManifestid(1158312, "1372992950360415463", 222699961)
 addappid(1158313, 1, "28cca6706c1df3cb12bb0916470bd295e7955dbf8b58e0289eedd6548ed74fcd") -- CK3 macOS Binaries
-setManifestid(1158313, "7355795765126796276", 1116478151)
+setManifestid(1158313, "8703908187287686857", 1119255495)
 addappid(1158314, 1, "5f74c6004a102908c726784d9666f0b99e0dcf4182f0d6c7f619d1a2d8f448d6") -- CK3 Linux Binaries
-setManifestid(1158314, "5727555429792293134", 358749630)
+setManifestid(1158314, "1936892627212618701", 359397278)
 addappid(1158315, 1, "5ef7e854e3cbd7d65529fcbefeffce4ac0ef29e88b86d27cee52a7690216107e") -- CK3 Launcher Windows
-setManifestid(1158315, "3578199068084097698", 198460575)
+setManifestid(1158315, "5707524480284807269", 201797767)
 addappid(1158316, 1, "2d319308690b3ea4dcf9bddf50556eb622d60c1534b8c0b99635b1411c4b7c38") -- CK3 Launcher macOS
-setManifestid(1158316, "6986813767372808288", 434730091)
+setManifestid(1158316, "6815914494917429004", 443225195)
 addappid(1158317, 1, "f469b8ff863146cdc8807b811af2798498548e8fa479d8baee48794844fbe69a") -- CK3 Launcher Linux
-setManifestid(1158317, "6615467072944904626", 193641149)
+setManifestid(1158317, "3760100246237454151", 197180093)
 -- SHARED DEPOTS (from other apps)
 addappid(228981, 1, "9afdbd47677424be993f6b516a15ebdb5281aa318114631d14b2b23999ae97ac") -- VC 2005 Redist (Shared from App 228980)
 setManifestid(228981, "7613356809904826842", 5884085)
