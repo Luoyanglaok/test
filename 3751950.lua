@@ -1,9 +1,9 @@
 -- 3751950's Lua and Manifest Created by Hubcap Manifest
 -- Assassin's Creed Black Flag Resynced
--- Created: November 18, 2026 at 07:43:00 EST
+-- Created: December 09, 2026 at 04:32:07 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25795103 (public branch)
--- Build Date: October 08, 2026 at 00:08:44 EDT (1791432524)
+-- Build: 26885216 (public branch)
+-- Build Date: November 23, 2026 at 23:52:47 EST (1795495967)
 -- Total Depots: 10
 -- Total DLCs: 24
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(3751950, 1, "e6d96386c77349411f5be39f2955ee0649a9a80abd22c3d69752bfc6e3302539") -- Assassin's Creed Black Flag Resynced
 -- MAIN APP DEPOTS
 addappid(3751951, 1, "0495628add2f29892c7a7930e1ed5332f68e374d7621e3338f23492fcd8f23db") -- Depot 3751951
-setManifestid(3751951, "2685713943691137149", 71837956731)
+setManifestid(3751951, "1290020214800096563", 71990592568)
 addappid(3751953, 1, "f96dc68fd865006d30d7d804bab42593f8bb6a5250624df45771cbc2a9c7aa45") -- Depot 3751953
 setManifestid(3751953, "3022415893432196011", 258441216)
 addappid(3751954, 1, "b61e5b022604f5f47312b82b8489487c5b1dc57159c8ee09ecac0c7959631762") -- Depot 3751954
@@ -31,7 +31,7 @@ setManifestid(3751959, "6456623308878089663", 261947392)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
 addappid(1716751, 1, "84780b728a23b1dabbe8b064807ccd3dbd40c67139ed569101104a418c581675") -- Ubisoft Connect PC Client Content (Shared from App 1716750)
-setManifestid(1716751, "2472729118411997173", 263174264)
+setManifestid(1716751, "736551797744489506", 263106208)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(4496490) --Dlcname Assassins Creed Black Flag Resynced - Master Assassin Character Pack --NoDepot
 addappid(4496500) --Dlcname Assassins Creed Black Flag Resynced - Master Assassin Character Pack - Ubisoft Activation --NoDepot
