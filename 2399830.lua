@@ -1,9 +1,9 @@
 -- 2399830's Lua and Manifest Created by Hubcap Manifest
 -- ARK: Survival Ascended
--- Created: December 11, 2026 at 02:40:49 EST
+-- Created: December 12, 2026 at 01:05:33 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27309864 (public branch)
--- Build Date: December 11, 2026 at 02:04:03 EST (1796972643)
+-- Build: 27335140 (public branch)
+-- Build Date: December 11, 2026 at 23:46:56 EST (1797050816)
 -- Total Depots: 13
 -- Total DLCs: 20
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(2399830, 1, "b1ea599fef75fb79ad1302210f84313f0e014f3dc079f2af31ae524390ddf59d") -- ARK: Survival Ascended
 -- MAIN APP DEPOTS
 addappid(2399831, 1, "320e0bcc46f1e7d88e18488c73990878eedbc06c3284015e1d0af97abe143e23") -- Depot 2399831
-setManifestid(2399831, "3522008851818221423", 229427359719)
+setManifestid(2399831, "184725100253959641", 229431583606)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "2779919052309208394", 25781643)
@@ -30,35 +30,35 @@ setManifestid(2849450, "43707638717990723", 5931134552)
 -- ARK Aberration Ascended (AppID: 3059650)
 addappid(3059650) --Dlcname ARK Aberration Ascended
 addappid(3059650, 1, "84b1a413568c28ea0226bbd983fbf08741ead907cc7cd9cdd447056405850bd2") -- ARK Aberration Ascended - Depot 3059650
-setManifestid(3059650, "6679363752111867830", 6781798201)
+setManifestid(3059650, "4456882974285141526", 6781798185)
 -- ARK Extinction Ascended (AppID: 3349320)
 addappid(3349320) --Dlcname ARK Extinction Ascended
 addappid(3349320, 1, "e0cbc7f932b6b5ffa7e36b9fe8ccf5b2317d5073f520b8a357a7bb8e32d7a181") -- ARK Extinction Ascended - Depot 3349320
-setManifestid(3349320, "5060297428089795322", 5323179785)
+setManifestid(3349320, "7913079520586398793", 5323179689)
 -- ARK Astraeos (AppID: 3483400)
 addappid(3483400) --Dlcname ARK Astraeos
 addappid(3483400, 1, "8f2706fe64f86426091cbb9a23dedbc3ec0c53a78877abb9b549edded5f436ea") -- ARK Astraeos - Depot 3483400
-setManifestid(3483400, "6425531136843058533", 8479548348)
+setManifestid(3483400, "5988185290054714622", 8479548304)
 -- ARK Lost Colony (AppID: 3583650)
 addappid(3583650) --Dlcname ARK Lost Colony
 addappid(3583650, 1, "e7d5b3c53aabefd8ec1f24038e55c6e614c31d7e5c6237c443e83c4eb1fc5a83") -- ARK Lost Colony - Depot 3583650
-setManifestid(3583650, "8701496203243099399", 38301342209)
+setManifestid(3583650, "7309378349891958750", 38302390361)
 -- ARK Ragnarok Ascended (AppID: 3675020)
 addappid(3675020) --Dlcname ARK Ragnarok Ascended
 addappid(3675020, 1, "5028ee914f2c74aba43cc91d7f2f49fd5ad0ec96dcb76372ed26deec22b0e88c") -- ARK Ragnarok Ascended - Depot 3675020
-setManifestid(3675020, "6835463569150621457", 12026526331)
+setManifestid(3675020, "8526321560194056952", 12026526156)
 -- ARK Valguero Ascended (AppID: 3982310)
 addappid(3982310) --Dlcname ARK Valguero Ascended
 addappid(3982310, 1, "184547e9bf5059e77f7971af6c7a064a5a7eb7a76a3b210fbeed6ebb00df991c") -- ARK Valguero Ascended - Depot 3982310
-setManifestid(3982310, "5371880733841742159", 19104195109)
+setManifestid(3982310, "3565539596065583514", 19103146396)
 -- ARK Genesis Ascended Part 1 (AppID: 4558470)
 addappid(4558470) --Dlcname ARK Genesis Ascended Part 1
 addappid(4558470, 1, "4b8207f4622bf4e9eb35a0da27d875f87b29ea9081d4cf4188ebf38cbbf1fde3") -- ARK Genesis Ascended Part 1 - Depot 4558470
-setManifestid(4558470, "6017851745575801661", 17706335993)
+setManifestid(4558470, "7053871044014514674", 17706335278)
 -- ARK Dragontopia (AppID: 4558490)
 addappid(4558490) --Dlcname ARK Dragontopia
 addappid(4558490, 1, "d20fe0649f9a014dbb0feb29ecd21514ec3b7743f4d49d3cb8885afb1b22e020") -- ARK Dragontopia - Depot 4558490
-setManifestid(4558490, "8188456806413437791", 25439076165)
+setManifestid(4558490, "4528022724293183519", 25435840314)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2881150) --Dlcname ARK Bobs Tall Tales --NoDepot
 addappid(2972680) --Dlcname ARK Fantastic Tames - Pyromane --NoDepot
