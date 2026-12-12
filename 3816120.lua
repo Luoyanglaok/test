@@ -3,7 +3,7 @@
 --Gamename 重生2我独自逆袭 Re2 I Rise Alone
 addappid(3816120) --Mainappid 重生2我独自逆袭 Re2 I Rise Alone
 addappid(3816121, 1, "df2be544e7b8b4a91edfab77c8a43c9994472b7c8308dbee51143b05fd6512dc") --Main Windows Depot 重生2我独自逆袭 Re2 I Rise Alone
-setManifestid(3816121, "3442542646437929745", 103692932160)
+setManifestid(3816121, "1015550104536043772", 103692207168)
 --Share Depots
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228988, "6645201662696499616", 22411856)
