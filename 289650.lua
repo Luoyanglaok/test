@@ -1,6 +1,6 @@
 -- 289650's Lua and Manifest Created by Hubcap Manifest
 -- Assassin's Creed Unity
--- Created: November 05, 2026 at 08:12:45 EST
+-- Created: December 09, 2026 at 08:11:28 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 21970519 (public branch)
 -- Build Date: February 17, 2026 at 11:16:05 EST (1771344965)
@@ -23,7 +23,7 @@ setManifestid(228983, "8124929965194586177", 19265607)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 addappid(1716751, 1, "84780b728a23b1dabbe8b064807ccd3dbd40c67139ed569101104a418c581675") -- Ubisoft Connect PC Client Content (Shared from App 1716750)
-setManifestid(1716751, "6945505966615327303", 263096496)
+setManifestid(1716751, "736551797744489506", 263106208)
 -- DLCS WITH DEDICATED DEPOTS
 -- Assassins Creed Unity - Dead Kings (AppID: 324333)
 addappid(324333) --Dlcname Assassins Creed Unity - Dead Kings
