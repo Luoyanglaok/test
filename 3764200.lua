@@ -17,7 +17,7 @@ setManifestid(3764205, "4436866528626191669", 154125248)
 setManifestid(3990800, "9181787779883827112", 154125168)
 --Share Depots
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
-setManifestid(228989, "2779919052309208394", 25230608)
+setManifestid(228989, "5753583882400741046", 25108528)
 --Missing Dlcs
 --Dlcname Resident Evil Requiem - Deluxe Kit
 --Dlcname Resident Evil Requiem Original Soundtrack
