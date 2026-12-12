@@ -1,9 +1,9 @@
 -- 2567870's Lua and Manifest Created by Hubcap Manifest
 -- Chained Together
--- Created: November 02, 2026 at 07:43:25 EST
+-- Created: December 01, 2026 at 12:34:12 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26273336 (public branch)
--- Build Date: October 28, 2026 at 10:43:16 EDT (1793198596)
+-- Build: 26925089 (public branch)
+-- Build Date: November 25, 2026 at 11:00:29 EST (1795622429)
 -- Total Depots: 6
 -- Total DLCs: 2
 -- Shared Depots: 5
@@ -12,7 +12,7 @@
 addappid(2567870, 1, "3eb4ccd36ec5b43258c3051d9614925915db0d976e68e89c79eb4a576ac0bcd9") -- Chained Together
 -- MAIN APP DEPOTS
 addappid(2567871, 1, "84ff26693d69b1f13f653ad7d1a182142a2a5049bf0ce8dc73735d955d3cb186") -- Depot 2567871
-setManifestid(2567871, "6371192557095779975", 8493964009)
+setManifestid(2567871, "261629241168403250", 8505764480)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
@@ -26,4 +26,4 @@ addappid(229007, 1, "eba9fa9ff4f811929c119074450f49f739113bcae9317ded9bea262aa21
 setManifestid(229007, "4477590687906973371", 117381405)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(4948760) --Dlcname Chained Together - Supporter Pack --NoDepot
-addappid(4948770) --Dlcname Chained Together The Restless Souls Pack --NoDepot
+addappid(4948770) --Dlcname Chained Together - The Restless Souls Pack --NoDepot
