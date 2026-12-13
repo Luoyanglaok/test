@@ -1,22 +1,22 @@
 -- 594650's Lua and Manifest Created by Hubcap Manifest
 -- Hunt: Showdown 1896
--- Created: October 07, 2026 at 08:22:19 EDT
+-- Created: December 10, 2026 at 08:36:52 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25749579 (public branch)
--- Build Date: October 06, 2026 at 06:39:10 EDT (1791283150)
+-- Build: 27282982 (public branch)
+-- Build Date: December 10, 2026 at 03:55:09 EST (1796892909)
 -- Total Depots: 8
--- Total DLCs: 70 (1 excluded)
+-- Total DLCs: 70
 -- Shared Depots: 4
 
 -- MAIN APPLICATION
 addappid(594650, 1, "e1cede0a5d90c45ada84d29b7b6e08c4e36ed3d35f44bdf46caa4115db7af563") -- Hunt: Showdown 1896
 -- MAIN APP DEPOTS
 addappid(594651, 1, "2b731d9a42ee11b0f9a51d4aea2c779a2c1943f0ca0027bf38529240e3fd70e4") -- Code
-setManifestid(594651, "1705078758932518609", 1188881115)
+setManifestid(594651, "1156187263780135550", 630680792)
 addappid(594652, 1, "a8a0c9b88ad0802d43ca2c0d3b8dd40d95a480ddec25ddbc6d154f1b268da0b2") -- Assets
-setManifestid(594652, "3437557744095824118", 99138673453)
+setManifestid(594652, "9058972543177247185", 99517053271)
 addappid(594653, 1, "3ff39c9a082647ddfb27213a069c8fb08fd4161798aba12e5dd30cf535b99bb1") -- Localization
-setManifestid(594653, "5417829522130482432", 693897938)
+setManifestid(594653, "4169059464691142566", 690782057)
 addappid(594654, 1, "8b77c5e77de5ce174135da1a533aa4314f18efb1fd5c358665192adddd8b3f92") -- Editor
 setManifestid(594654, "8321245144030376656", 0)
 -- SHARED DEPOTS (from other apps)
@@ -97,8 +97,5 @@ addappid(4261930) --Dlcname Hunt Showdown 1896 - The Heart of Lower DeSalle --No
 addappid(4556010) --Dlcname Hunt Showdown 1896 - It Takes a Rogue --NoDepot
 addappid(4719180) --Dlcname Hunt Showdown 1896 - Twice a Renegade --NoDepot
 addappid(4730770) --Dlcname Hunt Showdown 1896 - Sage of Joseon --NoDepot
-addappid(5036120) --Dlcname Hunt Showdown 1896  Starter Pack Among Crimson Shadows --NoDepot
-addappid(5036130) --Dlcname Hunt Showdown 1896 - Starter Pack The Crows Calling --NoDepot
--- EXCLUDED DLCS:
--- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(4733620) -- Hunt: Showdown 1896 - Bound by Blood (unreleased)
+addappid(4733620) --Dlcname Hunt Showdown 1896 - Bound by Blood --NoDepot
+addappid(5308200) --Dlcname Hunt Showdown 1896  Pearl of the Bayou --NoDepot
