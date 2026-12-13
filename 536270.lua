@@ -1,9 +1,9 @@
 -- 536270's Lua and Manifest Created by Hubcap Manifest
 -- Ancestors: The Humankind Odyssey 
--- Created: September 18, 2026 at 07:39:33 EDT
+-- Created: December 08, 2026 at 13:00:59 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 5495393 (public branch)
--- Build Date: September 02, 2020 at 19:23:36 EDT (1599089016)
+-- Build: 26254607 (public branch)
+-- Build Date: October 27, 2026 at 17:18:34 EDT (1793135914)
 -- Total Depots: 1
 -- Total DLCs: 0
 
@@ -11,4 +11,4 @@
 addappid(536270, 1, "4b212c6c948d3307f6c44ffff76d10375df7564e53cc24f2bbf24cfbabe72440") -- Ancestors: The Humankind Odyssey 
 -- MAIN APP DEPOTS
 addappid(536272, 1, "cca45dc1fc727e49cb5dd237968fd4c65c0ae75f5ae2993fbbdee2d3e625ffdb") -- Ancestors Main
-setManifestid(536272, "8085501622692399519", 9373929711)
+setManifestid(536272, "4518042003124571154", 7096335705)
