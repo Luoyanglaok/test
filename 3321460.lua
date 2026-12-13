@@ -3,9 +3,9 @@
 --Gamename Crimson Desert Enhanced
 addappid(3321460, 1, "dc014470e47064263f3003feb526a87cc64784292e2a608455d18fa70ec2c1e0") --Mainappid Crimson Desert Enhanced
 addappid(3321461, 1, "e2e570c84eb8b4cfe9c20268cd30b84f8c1c7c076691c92ae8c5ba7b510b8a95") --Main Windows Depot Crimson Desert Enhanced
-setManifestid(3321461, "1141552549460636307", 115040350944)
+setManifestid(3321461, "5877524775227622829", 115031949200)
 addappid(3321462, 1, "6eb3bfe7d16b9eb6441dba4f7d18b341fe83ab2f1e9385d042ce622f38a600cb") --Main Macos Depot Crimson Desert Enhanced
-setManifestid(3321462, "7149456295967867110", 114057015840)
+setManifestid(3321462, "8708954692967087653", 114054019424)
 addappid(3321463, 1, "5c5b7a3590b231b68c3c0e9c33b4ced510f2281cc35ab7f552ab782931ce22b3") --Main Windows Language Depot Japanese Crimson Desert Enhanced
 setManifestid(3321463, "5721581772547635917", 2933983232)
 addappid(5555931, 1, "300fc8c8bb48102b4b6b93b9386075fdf894deedfc89d15b2a5af1a70920f198") --Main Windows Depot Crimson Desert Enhanced
@@ -21,7 +21,7 @@ setManifestid(4572872, "1021886354207583209", 5084474448)
 --Dlcname Crimson Desert Enhanced: Charting the Unknown
 addappid(5001840) --Dlcname Crimson Desert Enhanced: Charting the Unknown
 addappid(5001841, 1, "acdfc98ea33a95a12d41984312bdf40696ff42994fbabb495627f7e660b12def") --Dlc Windows Depot Crimson Desert Enhanced: Charting the Unknown
-setManifestid(5001841, "8731189336559486837", 23341926432)
+setManifestid(5001841, "1927951478838502936", 23341926416)
 --Dlcname Crimson Desert Original Soundtrack Volume 2
 addappid(5555930) --Dlcname Crimson Desert Original Soundtrack Volume 2
 --Share Depots
