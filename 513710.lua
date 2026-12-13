@@ -1,9 +1,9 @@
 -- 513710's Lua and Manifest Created by Hubcap Manifest
 -- SCUM
--- Created: November 23, 2026 at 08:56:15 EST
+-- Created: December 08, 2026 at 10:03:32 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26864510 (public branch)
--- Build Date: November 23, 2026 at 04:56:05 EST (1795427765)
+-- Build: 27055356 (public branch)
+-- Build Date: December 01, 2026 at 04:35:06 EST (1796117706)
 -- Total Depots: 6
 -- Total DLCs: 22
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(513710, 1, "490737566db1c843800690df604ab8b78b767a46299e85da9971068c309e5447") -- SCUM
 -- MAIN APP DEPOTS
 addappid(513711, 1, "a4217026617fd23bbc1b544c3160c7c7e5157bc3cfcd825b8dbd1c6d0513c3b4") -- SCUM Content
-setManifestid(513711, "2593560883630445335", 81314704454)
+setManifestid(513711, "3146500337126284989", 81238983775)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
