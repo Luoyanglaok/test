@@ -1,9 +1,9 @@
 -- 1313140's Lua and Manifest Created by Hubcap Manifest
 -- Cult of the Lamb
--- Created: September 18, 2026 at 11:08:39 EDT
+-- Created: December 04, 2026 at 02:41:18 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25223484 (public branch)
--- Build Date: September 10, 2026 at 00:35:16 EDT (1789014916)
+-- Build: 27132732 (public branch)
+-- Build Date: December 03, 2026 at 21:14:13 EST (1796350453)
 -- Total Depots: 2
 -- Total DLCs: 29
 
@@ -11,9 +11,9 @@
 addappid(1313140, 1, "27732d161d8388b7c13dd209b6ae7fca2ea73343ba541da90800c6bf521a50c3") -- Cult of the Lamb
 -- MAIN APP DEPOTS
 addappid(1313141, 1, "e7826851aae21726cd847e809a97378d381ba16449186ce1cdb57c572d703460") -- Depot 1313141
-setManifestid(1313141, "1739902444685608550", 3696370087)
+setManifestid(1313141, "365538312243648330", 3696424712)
 addappid(1313142, 1, "242e4da3afdadce6aa2329f9f1c8c71fe09c06f51a80c105a444734a12c9e3f2") -- Depot 1313142
-setManifestid(1313142, "3064326495220395681", 3709217473)
+setManifestid(1313142, "7563509925531229893", 3709225511)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(1944680) --Dlcname Cult of the Lamb Plush Bonus --NoDepot
 addappid(2013550) --Dlcname Cult of the Lamb Pre-Order Bonus --NoDepot
