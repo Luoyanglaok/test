@@ -1,25 +1,25 @@
 -- 393380's Lua and Manifest Created by Hubcap Manifest
 -- Squad
--- Created: October 29, 2026 at 16:17:58 EDT
+-- Created: December 11, 2026 at 17:04:26 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26234431 (public branch)
--- Build Date: October 26, 2026 at 23:38:03 EDT (1793072283)
+-- Build: 27284589 (public branch)
+-- Build Date: December 10, 2026 at 05:06:29 EST (1796897189)
 -- Total Depots: 6
--- Total DLCs: 35
+-- Total DLCs: 36
 -- Shared Depots: 4
 
 -- MAIN APPLICATION
 addappid(393380, 1, "3c6c9af4f3cd23753dd5943cf581e775d1c8399b3c003a86286388aaf363b514") -- Squad
 -- MAIN APP DEPOTS
 addappid(393381, 1, "d11ff0e6b7d56d9c48173256141f75daf1a14f85f6aac9e09d45d05ef7ef935d") -- Squad Base
-setManifestid(393381, "8194205359734259309", 74391251971)
+setManifestid(393381, "2895514406081565339", 80097737976)
 -- SHARED DEPOTS (from other apps)
 addappid(228984, 1, "df7df98d3134f5e0009d5ebcaaf3bbb91ea2f7cbad81a37a9d16bc1835f57068") -- VC 2012 Redist (Shared from App 228980)
 setManifestid(228984, "2547553897526095397", 13742505)
 addappid(228986, 1, "51dd3611d28621644730736f3bb1fd6b960053a45cd79123f2b9a80c9181dad5") -- VC 2015 Redist (Shared from App 228980)
 setManifestid(228986, "8782296191957114623", 29759921)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITH DEDICATED DEPOTS
@@ -62,5 +62,6 @@ addappid(4326750) --Dlcname Squad Weapon Skins - Dragon Pack --NoDepot
 addappid(4686020) --Dlcname Squad Weapon Skins - Sliva Pack --NoDepot
 addappid(4841320) --Dlcname Squad Weapon Skins - Recon Team Pack --NoDepot
 addappid(5043520) --Dlcname Squad Weapon Skins - Scout Team Pack --NoDepot
+addappid(5182250) --Dlcname Squad Weapon Skins - Bastion Pack --NoDepot
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(393382) -- Depot 393382 (empty depot)
