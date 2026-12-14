@@ -1,9 +1,9 @@
 -- 457140's Lua and Manifest Created by Hubcap Manifest
 -- Oxygen Not Included
--- Created: November 26, 2026 at 22:06:07 EST
+-- Created: December 09, 2026 at 14:26:04 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26935396 (public branch)
--- Build Date: November 25, 2026 at 19:41:20 EST (1795653680)
+-- Build: 27244950 (public branch)
+-- Build Date: December 08, 2026 at 18:34:43 EST (1796772883)
 -- Total Depots: 25
 -- Total DLCs: 7
 -- Shared Depots: 1
@@ -12,11 +12,11 @@
 addappid(457140, 1, "bd3469b4af420f761c8bc3b61e72d81466e5d75b5236e63471909ffc70656d69") -- Oxygen Not Included
 -- MAIN APP DEPOTS
 addappid(457141, 1, "1f77f3d9ef1b69fc77d28031a5ed6d04cc279101faa6ffe5f1e0915b4baab79c") -- NA Depot
-setManifestid(457141, "5153386320445224495", 3576889578)
+setManifestid(457141, "6257084529067404078", 3578034863)
 addappid(457142, 1, "16847f270c721a9adf7256bc88d288af678193f74c533f2cd44bccff1ceccdf4") -- NA Depot - OSX
-setManifestid(457142, "9135236881194341272", 3562143566)
+setManifestid(457142, "6035741505558456187", 3563288786)
 addappid(457143, 1, "3199b2ed10129547be0ba6efa9fbb4aa5c740f09fe158c1cf9b8879fc7aba8e4") -- NA Depot - Linux
-setManifestid(457143, "2228414795151513219", 3538101857)
+setManifestid(457143, "5282840699649656733", 3539247077)
 -- SHARED DEPOTS (from other apps)
 addappid(228986, 1, "51dd3611d28621644730736f3bb1fd6b960053a45cd79123f2b9a80c9181dad5") -- VC 2015 Redist (Shared from App 228980)
 setManifestid(228986, "8782296191957114623", 29759921)
