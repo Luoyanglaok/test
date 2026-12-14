@@ -1,9 +1,9 @@
 -- 1962700's Lua and Manifest Created by Hubcap Manifest
 -- Subnautica 2
--- Created: December 03, 2026 at 11:25:05 EST
+-- Created: December 10, 2026 at 10:59:53 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26960618 (public branch)
--- Build Date: November 26, 2026 at 18:47:25 EST (1795736845)
+-- Build: 27219222 (public branch)
+-- Build Date: December 07, 2026 at 20:21:30 EST (1796692890)
 -- Total Depots: 4
 -- Total DLCs: 0
 -- Shared Depots: 3
@@ -12,11 +12,11 @@
 addappid(1962700, 1, "f1218dc455570758f1829f86bbfab5e00806e8a4063b13c786c37ff641e8053f") -- Subnautica 2
 -- MAIN APP DEPOTS
 addappid(1962701, 1, "96feb03fc707b975cf8271da4659fdb16c14c4b1a5c5bf8f94bd66e39edd4d96") -- Depot 1962701
-setManifestid(1962701, "6471386297337806214", 18132481808)
+setManifestid(1962701, "2896635594008003607", 18136647237)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
