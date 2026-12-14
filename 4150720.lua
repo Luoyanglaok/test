@@ -1,9 +1,9 @@
 -- 4150720's Lua and Manifest Created by Hubcap Manifest
 -- PUKEY GODDESS SHOT TRICK
--- Created: December 09, 2026 at 04:27:49 EST
+-- Created: December 11, 2026 at 08:21:44 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27229662 (public branch)
--- Build Date: December 08, 2026 at 06:23:26 EST (1796729006)
+-- Build: 27263398 (public branch)
+-- Build Date: December 09, 2026 at 10:42:24 EST (1796830944)
 -- Total Depots: 4
 -- Total DLCs: 1
 -- Shared Depots: 2
@@ -12,10 +12,10 @@
 addappid(4150720) -- PUKEY GODDESS SHOT TRICK
 -- MAIN APP DEPOTS
 addappid(4150721, 1, "cef367ea8944bf03f23e5ca7245d13812a1565be05f830a45107a4b928b7be09") -- Depot 4150721
-setManifestid(4150721, "4036221848563498997", 1172798367)
+setManifestid(4150721, "440480933104798857", 1172701472)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITH DEDICATED DEPOTS
