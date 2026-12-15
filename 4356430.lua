@@ -25,7 +25,11 @@ addappid(4357660) --Dlcname NBA 2K27 Hall of Fame Pass: Season 3
 addappid(4357670) --Dlcname NBA 2K27 MyCAREER Bonus Offer: Season 3
 addappid(4357690) --Dlcname NBA 2K27 MyTEAM Bonus Offer: Season 3
 addappid(4691140) --Dlcname NBA 2K27 Bonus Pack
+addtoken(4691140, "137551546670174222")
 addappid(4691150) --Dlcname NBA 2K27 Limited-Time Offer Bonus Pack
+addtoken(4691150, "17233423616215550412")
 addappid(4691160) --Dlcname NBA 2K27 Vice City Bonus Pack
 addappid(4691180) --Dlcname NBA 2K27 Deluxe Bonus
+addtoken(4691180, "11900496500442026758")
 addappid(4691190) --Dlcname NBA 2K27 Ultra Bonus
+addtoken(4691190, "354420848406686800")
