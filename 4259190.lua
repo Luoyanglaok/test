@@ -3,9 +3,9 @@
 --Gamename Kingdom Rush 6: Genesis TD
 addappid(4259190, 1, "d68a5c4dcfc7ac24e157b0bda874d1a8cd8bee227bab17cef11333e45d6ff13c") --Mainappid Kingdom Rush 6: Genesis TD
 addappid(4259192, 1, "4dc51c297d7d690b79deea89d6c611bfc1a7f5436ed178d0dbc2ce1ea6430f36") --Main Windows Depot Kingdom Rush 6: Genesis TD
-setManifestid(4259192, "3949939984956061065", 1318293312)
+setManifestid(4259192, "965613778648787425", 1509478448)
 addappid(4259193, 1, "383091654e01c6c4ee29ee667284bb28f142e92060ec71661bc7d740527ef41a") --Main Macos Depot Kingdom Rush 6: Genesis TD
-setManifestid(4259193, "5969987282890607863", 1321943184)
+setManifestid(4259193, "7948621969221242857", 1513278960)
 --Share Depots
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228988, "6645201662696499616", 22411856)
