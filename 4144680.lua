@@ -1,23 +1,23 @@
 -- 4144680's Lua and Manifest Created by Hubcap Manifest
 -- DEAD OR ALIVE 6 Last Round
--- Created: November 24, 2026 at 00:44:11 EST
+-- Created: December 10, 2026 at 00:04:06 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26645146 (public branch)
--- Build Date: November 13, 2026 at 08:18:03 EST (1794575883)
+-- Build: 26910194 (public branch)
+-- Build Date: November 24, 2026 at 21:38:05 EST (1795574285)
 -- Total Depots: 3
--- Total DLCs: 529
+-- Total DLCs: 534
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
 addappid(4144680) -- DEAD OR ALIVE 6 Last Round
 -- MAIN APP DEPOTS
 addappid(4144681, 1, "168a20bc744c3f372a0ced1f3271e91bbcf0b8ee93aebf8fc76ac5382194671d") -- Depot 4144681
-setManifestid(4144681, "8756774028754332141", 191806408)
+setManifestid(4144681, "7010264180255899444", 191832520)
 addappid(4144682, 1, "2b5dedeadf9090d49c3862220f0bac11f4a0fe85ce3026e9939ca554a9e05182") -- Depot 4144682
-setManifestid(4144682, "7957320970104533988", 90649423652)
+setManifestid(4144682, "2653983869155887929", 90990158006)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(4263570) --Dlcname DOA6LR Character Unlock Key Zack --NoDepot
 addappid(4263580) --Dlcname DOA6LR Character Unlock Key Tina --NoDepot
@@ -548,3 +548,8 @@ addappid(5450720) --Dlcname DOA6LR Honoka Melty Sweet Berry Cotton --NoDepot
 addappid(5450730) --Dlcname DOA6LR Honoka Melty Sweet Soda Jelly --NoDepot
 addappid(5450740) --Dlcname DOA6LR Honoka Melty Sweet Zunda Mochi --NoDepot
 addappid(5450750) --Dlcname DOA6LR Honoka Melty Sweet Lemon Whipped Cream --NoDepot
+addappid(5495170) --Dlcname DOA6LR Phase 4 Bisquedoll Bundle --NoDepot
+addappid(5495180) --Dlcname DOA6LR Phase 4 Bisquedoll Shadow --NoDepot
+addappid(5495190) --Dlcname DOA6LR Phase 4 Bisquedoll Innocence --NoDepot
+addappid(5495200) --Dlcname DOA6LR Phase 4 Bisquedoll Aggression --NoDepot
+addappid(5495220) --Dlcname DOA6LR Phase 4 Bisquedoll Hallucination --NoDepot
