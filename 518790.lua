@@ -3,15 +3,13 @@
 --Gamename theHunter: Call of the Wild™
 addappid(518790, 1, "e05cc7be14786efefc664724a6358b5e1a54532838a2eb508538c87fdd682f9c") --Mainappid theHunter: Call of the Wild™
 addappid(518791, 1, "c56059a25b086342342b536c815b9903ee3faa35b8358fe7556346fe60a9081e") --Main Windows Depot theHunter: Call of the Wild™
-setManifestid(518791, "2298509762517452819", 68173305952)
+setManifestid(518791, "8328313794651321748", 71509757280)
 addappid(518792, 1, "a50ac267e9bb6647ae465bebbe952989e1e6b3dc7f9e20c5a2a96fd2addf2788") --Main Windows Depot theHunter: Call of the Wild™
-setManifestid(518792, "4593541215956920185", 500257168)
+setManifestid(518792, "1132726285896828619", 626127536)
 --Share Depots
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228988, "6645201662696499616", 22411856)
-addappid(579670) --Dlcname AppID 579670
-addappid(579671) --Dlcname AppID 579671
-addappid(579672) --Dlcname AppID 579672
+addappid(579671) --Dlcname theHunter™: Call of the Wild - .44 Wild Cat Magnum
 addappid(602310) --Dlcname theHunter: Call of the Wild™ - Bearclaw Lite CB-60
 addappid(619790) --Dlcname theHunter: Call of the Wild™ - Facing the Wild 1
 addappid(622450) --Dlcname theHunter: Call of the Wild™ - Tents & Ground Blinds
@@ -83,5 +81,5 @@ addappid(4182010) --Dlcname theHunter: Call of the Wild™ - Game Feeder Pack 2
 addappid(4424610) --Dlcname theHunter: Call of the Wild™ - Multi-Class Weapon Pack
 addappid(4467980) --Dlcname theHunter: Call of the Wild™ - Peru Hunting Reserve
 addappid(4868870) --Dlcname theHunter: Call of the Wild™ - Old West Weapon Pack
---Missing Dlcs
---Dlcname theHunter: Call of the Wild™ - Texas Hunting Reserve
+addappid(5164050) --Dlcname theHunter: Call of the Wild™ - Texas Hunting Reserve
+addappid(579672) --Dlcname theHunter™: Call of the Wild - Gamekeeper 12G
