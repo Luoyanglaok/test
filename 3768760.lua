@@ -6,7 +6,7 @@ addappid(3768761, 1, "8284c5e8921ec5acbe53f4d45af0260905841dc698ca179dd218ce5a26
 setManifestid(3768761, "8969663161503039090", 53567204848)
 --Share Depots
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
-setManifestid(228989, "2779919052309208394", 25230608)
+setManifestid(228989, "5753583882400741046", 25108528)
 addappid(3950810) --Dlcname 007 First Light - Gleaming Earphones (Gadget Skin)
 addappid(3950820) --Dlcname 007 First Light - Gleaming Lighter (Gadget Skin)
 addappid(3950830) --Dlcname 007 First Light - Gleaming Pen (Gadget Skin)
