@@ -1,9 +1,9 @@
 -- 4356430's Lua and Manifest Created by Hubcap Manifest
 -- NBA 2K27
--- Created: November 27, 2026 at 11:17:29 EST
+-- Created: December 07, 2026 at 11:49:16 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26799507 (public branch)
--- Build Date: November 19, 2026 at 19:39:27 EST (1795135167)
+-- Build: 27078097 (public branch)
+-- Build Date: December 01, 2026 at 22:52:06 EST (1796183526)
 -- Total Depots: 3
 -- Total DLCs: 18
 -- Shared Depots: 1
@@ -13,7 +13,7 @@ addappid(4356430, 1, "da0457cd701ea98a184543bf867722ae607be456e2fd7da486ff49e8e7
 addtoken(4356430, "13716260120817756824")
 -- MAIN APP DEPOTS
 addappid(4356431, 1, "a1ccdda87579dfa269b9015cc7ba18b7eb8339848b5eb408bfea8bdfb31eb8a4") -- Depot 4356431
-setManifestid(4356431, "4689238194381754335", 82742042172)
+setManifestid(4356431, "2556065123023468257", 82710767518)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
