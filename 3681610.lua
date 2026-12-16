@@ -19,8 +19,6 @@ addappid(4863780) --Dlcname DRAGON QUEST MONSTERS: The Withered World - Wrangler
 addappid(4863790) --Dlcname DRAGON QUEST MONSTERS: The Withered World - Prince's Present
 addappid(4863880) --Dlcname DRAGON QUEST MONSTERS: The Withered World - King Guzzle Slime Egg
 addappid(4863890) --Dlcname DRAGON QUEST MONSTERS: The Withered World - Soda Fiend Egg
-addappid(4863900) --Dlcname AppID 4863900
-addappid(4863910) --Dlcname AppID 4863910
 addappid(4863920) --Dlcname DRAGON QUEST MONSTERS: The Withered World - Eggsoskeleton-Man Egg
 addappid(4863930) --Dlcname DRAGON QUEST MONSTERS: The Withered World - V. Great Drackyma Egg
 addappid(4863940) --Dlcname DRAGON QUEST MONSTERS: The Withered World - Family Knight Egg
