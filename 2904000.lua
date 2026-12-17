@@ -1,9 +1,9 @@
 -- 2904000's Lua and Manifest Created by Hubcap Manifest
 -- The Spell Brigade
--- Created: November 30, 2026 at 16:03:14 EST
+-- Created: December 07, 2026 at 11:54:15 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27031902 (public branch)
--- Build Date: November 30, 2026 at 08:19:14 EST (1796044754)
+-- Build: 27205166 (public branch)
+-- Build Date: December 07, 2026 at 09:09:02 EST (1796652542)
 -- Total Depots: 3
 -- Total DLCs: 4
 -- Shared Depots: 1
@@ -12,7 +12,7 @@
 addappid(2904000, 1, "53f59ea61a3ed7df3bc6f763f4269312f95253c67f375a1778fdda6e3f35344b") -- The Spell Brigade
 -- MAIN APP DEPOTS
 addappid(2904001, 1, "1cea3f47529b0e53e7add1f7e63dcdf14634adfde24faf952128ad1034ee90e8") -- Depot 2904001
-setManifestid(2904001, "248884554115549268", 4253557160)
+setManifestid(2904001, "638692503443104347", 4202715369)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
