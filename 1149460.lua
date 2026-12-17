@@ -1,18 +1,18 @@
 -- 1149460's Lua and Manifest Created by Hubcap Manifest
 -- Icarus
--- Created: November 19, 2026 at 19:12:34 EST
+-- Created: December 10, 2026 at 21:59:22 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26636089 (public branch)
--- Build Date: November 12, 2026 at 23:57:43 EST (1794545863)
+-- Build: 27305688 (public branch)
+-- Build Date: December 10, 2026 at 21:34:05 EST (1796956445)
 -- Total Depots: 3
--- Total DLCs: 20
+-- Total DLCs: 21
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
 addappid(1149460, 1, "fecfa8dae0f009276447d67ac2d4aad77ce51ed669d1cad33af05676f6d99699") -- Icarus
 -- MAIN APP DEPOTS
 addappid(1149461, 1, "c71fc47ef9e1e718df06677c0d6cf06fc0f01145d8481e0db444a26eed261296") -- Icarus Content
-setManifestid(1149461, "8475518841358122626", 54614642150)
+setManifestid(1149461, "3962006479476166680", 54958980422)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
@@ -39,3 +39,4 @@ addappid(3052290) --Dlcname Icarus Matariki Holiday Mission --NoDepot
 addappid(3315290) --Dlcname Icarus Great Hunts Campaigns --NoDepot
 addappid(3364360) --Dlcname Icarus Frostfall Outpost --NoDepot
 addappid(3984230) --Dlcname Icarus Aquatica Isle Outpost --NoDepot
+addappid(5561620) --Dlcname Icarus Penned Pals Pack --NoDepot
