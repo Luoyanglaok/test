@@ -1,20 +1,20 @@
 -- 518790's Lua and Manifest Created by Hubcap Manifest
 -- theHunter: Call of the Wild™
--- Created: October 27, 2026 at 09:38:06 EDT
+-- Created: December 10, 2026 at 10:52:39 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26051119 (public branch)
--- Build Date: October 19, 2026 at 10:04:17 EDT (1792418657)
+-- Build: 27286122 (public branch)
+-- Build Date: December 10, 2026 at 06:21:20 EST (1796901680)
 -- Total Depots: 3
--- Total DLCs: 71
+-- Total DLCs: 72
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
 addappid(518790, 1, "e05cc7be14786efefc664724a6358b5e1a54532838a2eb508538c87fdd682f9c") -- theHunter: Call of the Wild™
 -- MAIN APP DEPOTS
 addappid(518791, 1, "c56059a25b086342342b536c815b9903ee3faa35b8358fe7556346fe60a9081e") -- Main Game
-setManifestid(518791, "2298509762517452819", 125540762317)
+setManifestid(518791, "8328313794651321748", 132032555315)
 addappid(518792, 1, "a50ac267e9bb6647ae465bebbe952989e1e6b3dc7f9e20c5a2a96fd2addf2788") -- Debug Files
-setManifestid(518792, "4593541215956920185", 1893182948)
+setManifestid(518792, "1132726285896828619", 2253522522)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
@@ -90,3 +90,4 @@ addappid(4182010) --Dlcname theHunter Call of the Wild - Game Feeder Pack 2 --No
 addappid(4424610) --Dlcname theHunter Call of the Wild - Multi-Class Weapon Pack --NoDepot
 addappid(4467980) --Dlcname theHunter Call of the Wild - Peru Hunting Reserve --NoDepot
 addappid(4868870) --Dlcname theHunter Call of the Wild - Old West Weapon Pack --NoDepot
+addappid(5164050) --Dlcname theHunter Call of the Wild - Texas Hunting Reserve --NoDepot
