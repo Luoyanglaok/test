@@ -1,9 +1,9 @@
 -- 3768760's Lua and Manifest Created by Hubcap Manifest
 -- 007 First Light
--- Created: December 11, 2026 at 05:14:37 EST
+-- Created: December 16, 2026 at 21:15:06 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27297822 (public branch)
--- Build Date: December 10, 2026 at 14:46:39 EST (1796931999)
+-- Build: 27382578 (public branch)
+-- Build Date: December 14, 2026 at 09:27:25 EST (1797258445)
 -- Total Depots: 2
 -- Total DLCs: 21
 -- Shared Depots: 1
@@ -12,7 +12,7 @@
 addappid(3768760, 1, "6f7c66b16f0ee1cfe2e337a85cf54359c812b65f322a21fbd1c9725197e60062") -- 007 First Light
 -- MAIN APP DEPOTS
 addappid(3768761, 1, "8284c5e8921ec5acbe53f4d45af0260905841dc698ca179dd218ce5a2657ef09") -- Depot 3768761
-setManifestid(3768761, "8969663161503039090", 57796265602)
+setManifestid(3768761, "6621827400798965414", 57796299355)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "2779919052309208394", 25781643)
