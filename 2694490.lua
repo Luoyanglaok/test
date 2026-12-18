@@ -1,9 +1,9 @@
 -- 2694490's Lua and Manifest Created by Hubcap Manifest
 -- Path of Exile 2
--- Created: November 17, 2026 at 21:41:18 EST
+-- Created: December 17, 2026 at 23:20:57 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26744644 (public branch)
--- Build Date: November 17, 2026 at 19:02:38 EST (1794960158)
+-- Build: 27491293 (public branch)
+-- Build Date: December 17, 2026 at 20:40:24 EST (1797558024)
 -- Total Depots: 3
 -- Total DLCs: 25
 
@@ -11,11 +11,11 @@
 addappid(2694490, 1, "77a4e777758e12dd3d7ad4d754f79f83745dd355597bbdddef7e9a5b3a9732e4") -- Path of Exile 2
 -- MAIN APP DEPOTS
 addappid(2694491, 1, "e30d071e5cd89c91b6675ce95a63377021dd70852367d073a9fc76ec88fff843") -- Depot 2694491
-setManifestid(2694491, "6445032384375371587", 154352488326)
+setManifestid(2694491, "4620350677933730975", 139663070745)
 addappid(2694492, 1, "605258f87a1f07cfe2baaf34fedebb1b064859274a3191cdb43fcd5876336221") -- Depot 2694492
-setManifestid(2694492, "5120652980353192794", 267439600)
+setManifestid(2694492, "82045131292380731", 14652599487)
 addappid(2694493, 1, "75fd52272326822de2282884751247dae91c9eb7937338a58e25d214a307a756") -- Depot 2694493
-setManifestid(2694493, "4202169727166933799", 0)
+setManifestid(2694493, "5999114366185958113", 6705897567)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(3349410) --Dlcname Path of Exile 2 - Path of Exile 2 Early Access Supporter Pack --NoDepot
 addappid(3349420) --Dlcname Path of Exile 2 - Lord of Ogham Supporter Pack --NoDepot
