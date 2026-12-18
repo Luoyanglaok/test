@@ -1,9 +1,9 @@
 -- 2344520's Lua and Manifest Created by Hubcap Manifest
 -- Diablo® IV
--- Created: December 01, 2026 at 14:15:03 EST
+-- Created: December 15, 2026 at 16:00:07 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26715150 (public branch)
--- Build Date: November 16, 2026 at 17:44:48 EST (1794869088)
+-- Build: 27071527 (public branch)
+-- Build Date: December 01, 2026 at 16:40:58 EST (1796161258)
 -- Total Depots: 17
 -- Total DLCs: 21
 
@@ -11,9 +11,9 @@
 addappid(2344520, 1, "48dc14a13742dad6c951eebee02c84d74ed52e46d93b4413943d321791a9dcf1") -- Diablo® IV
 -- MAIN APP DEPOTS
 addappid(2344521, 1, "bf58e60bf2aca37197c7bc279a6b48b726131fa8b6d07bd12909d8a251252c65") -- Depot 2344521
-setManifestid(2344521, "2213474072833211147", 94200452077)
+setManifestid(2344521, "2567769795753024932", 94205664554)
 addappid(2344522, 1, "8b885b87e01a772da363b1cd92f8fb0faac6f727acb321aef2ae9c4ce938a4bf") -- Depot 2344522
-setManifestid(2344522, "7237328269194466811", 496196460)
+setManifestid(2344522, "4449104904797864491", 496418668)
 addappid(2344523, 1, "95a541fb3a2967fb73875c96ad8f56e3cbb5e3eafb742a4a1671847e722b543a") -- Depot 2344523
 setManifestid(2344523, "6794009456404063390", 2315645693)
 addappid(2344524, 1, "5eab48ada2fbd0681f2548f19de28ffb437ab06f912c4adef37b7d4a1d82df40") -- Depot 2344524
@@ -35,7 +35,7 @@ setManifestid(2452971, "4713867718752945880", 2798770542)
 addappid(2452972, 1, "d7bf30f74044cedc899e1a38a4ade22b52a682d843b76a530652c0b4a7510a29") -- Depot 2452972
 setManifestid(2452972, "7422772518131348307", 2618349848)
 addappid(2452973, 1, "8e3ae2409f103be46cbd55a941b370d6a19438516d0cf68c4fea29a7e2a0c018") -- Depot 2452973
-setManifestid(2452973, "2388634151676267345", 2845231009)
+setManifestid(2452973, "8974990946357298122", 2845239264)
 addappid(2452974, 1, "6db8a9ba8df12b66ed9f14a1e18c176f6a44522ab7c4ca3b37e9964ea0a3eb5b") -- Depot 2452974
 setManifestid(2452974, "8002613301392115216", 2315645693)
 addappid(2452975, 1, "22c898c54175ad295a2c2794c9ea4b44278e36f2a4f65362d48b6cbe284388ea") -- Depot 2452975
@@ -46,7 +46,7 @@ setManifestid(2452976, "8948992355467325575", 2579684625)
 -- Diablo IV - High-Resolution Assets (AppID: 2453170)
 addappid(2453170) --Dlcname Diablo IV - High-Resolution Assets
 addappid(2453170, 1, "962a85322d266e4dc3ca0de3fe2d065dd2c270c3322c73ceb0d742f960ceb77e") -- Diablo IV - High-Resolution Assets - Depot 2453170
-setManifestid(2453170, "2099795398708252156", 77023898601)
+setManifestid(2453170, "4701395872152544817", 77035953081)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2453190) --Dlcname Diablo IV - Crypt Hunter Pack --NoDepot
 addappid(2572010) --Dlcname Diablo IV - Standard Edition --NoDepot
