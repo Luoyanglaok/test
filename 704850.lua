@@ -1,9 +1,9 @@
 -- 704850's Lua and Manifest Created by Hubcap Manifest
 -- Thief Simulator
--- Created: December 16, 2026 at 23:23:17 EST
+-- Created: December 17, 2026 at 10:20:55 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27442449 (public branch)
--- Build Date: December 16, 2026 at 08:06:56 EST (1797426416)
+-- Build: 27476191 (public branch)
+-- Build Date: December 17, 2026 at 09:49:00 EST (1797518940)
 -- Total Depots: 5
 -- Total DLCs: 3 (1 excluded)
 
@@ -11,7 +11,7 @@
 addappid(704850, 1, "feb0a17499266c95256522deb820d82bc0b2d7e028b864be8388eedea5df545b") -- Thief Simulator
 -- MAIN APP DEPOTS
 addappid(704851, 1, "c6eb71b65618938bcf35d976cdd952c08d6fc53d1617ec8a408d9e8aedf5fb6f") -- Thief Simulator Content
-setManifestid(704851, "222096494105206836", 15899105148)
+setManifestid(704851, "42124578017727814", 15900903185)
 addappid(704852, 1, "7fdb57788d74395af527b98fb77483e1f82f93204f6dcd1d4ae5a424c4aa006b") -- Thief Simulator - MAC Content
 setManifestid(704852, "6408742455698385061", 9475040620)
 -- DLCS WITH DEDICATED DEPOTS
@@ -22,11 +22,11 @@ setManifestid(1840650, "1723464614183593186", 32495503)
 -- Thief Simulator - Shopping Center DLC (AppID: 2518240)
 addappid(2518240) --Dlcname Thief Simulator - Shopping Center DLC
 addappid(2518242, 1, "e62e8d87295d6ae84bdaca81214762d03705ff7d09824166bf3edb48f923b455") -- Thief Simulator - Shopping Center DLC - Depot 2518242
-setManifestid(2518242, "7350979375399521797", 15662840)
+setManifestid(2518242, "6363752308048217321", 31325680)
 -- Thief Simulator - Private Collection DLC (AppID: 4874500)
 addappid(4874500) --Dlcname Thief Simulator - Private Collection DLC
 addappid(4874500, 1, "72b99ec2d7d2a41c2f21c340d3ce82e6630a7128bfbabd4ef084e5cf4b21479e") -- Thief Simulator - Private Collection DLC - Depot 4874500
 setManifestid(4874500, "3725148168369262106", 369642)
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(4835600) -- Thief Simulator - Business District DLC (unreleased)
+-- addappid(4835600) -- DLC 4835600 (unreleased)
