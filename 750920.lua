@@ -345,10 +345,10 @@ addappid(849306) --Dlcname Shadow of the Tomb Raider - The Forge
 addappid(849307) --Dlcname Shadow of the Tomb Raider - The Pillar
 addappid(930440) --Dlcname Early Access Deluxe/Croft Edition Owner
 --Missing Dlcs
---Dlcname Shadow of the Tomb Raider - Chromosphere Resource Pack
---Dlcname Shadow of the Tomb Raider - Baily’s Beads Resource Pack
---Dlcname Shadow of the Tomb Raider - Corona Resource Pack
---Dlcname Shadow of the Tomb Raider - Orange Shadow Band Resource Pack
---Dlcname Shadow of the Tomb Raider - Black Shadow Band Resource Pack
---Dlcname Shadow of the Tomb Raider - Red Shadow Band Resource Pack
---Dlcname Shadow of the Tomb Raider - White Shadow Band Resource Pack
+addappid(849161) --Dlcname Shadow of the Tomb Raider - Chromosphere Resource Pack
+addappid(849162) --Dlcname Shadow of the Tomb Raider - Baily’s Beads Resource Pack
+addappid(849163) --Dlcname Shadow of the Tomb Raider - Corona Resource Pack
+addappid(849164) --Dlcname Shadow of the Tomb Raider - Orange Shadow Band Resource Pack
+addappid(890030) --Dlcname Shadow of the Tomb Raider - Black Shadow Band Resource Pack
+addappid(890031) --Dlcname Shadow of the Tomb Raider - Red Shadow Band Resource Pack
+addappid(905320) --Dlcname Shadow of the Tomb Raider - White Shadow Band Resource Pack
