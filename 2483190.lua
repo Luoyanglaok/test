@@ -1,11 +1,11 @@
 -- 2483190's Lua and Manifest Created by Hubcap Manifest
 -- Forza Horizon 6
--- Created: December 05, 2026 at 05:27:39 EST
+-- Created: December 17, 2026 at 09:39:09 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 26910878 (public branch)
 -- Build Date: November 24, 2026 at 22:22:32 EST (1795576952)
 -- Total Depots: 3
--- Total DLCs: 43 (2 excluded)
+-- Total DLCs: 44 (2 excluded)
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -16,7 +16,7 @@ addappid(2483191, 1, "f2a09f0a31b4df681ec0d2d572f368dfa4cd6c37ae67ebdfd591cfbe13
 setManifestid(2483191, "3334381779090923429", 171318968476)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITHOUT DEDICATED DEPOTS
@@ -70,6 +70,7 @@ addappid(5104180) --Dlcname Forza Horizon 6 1983 Nissan 240RS --NoDepot
 addappid(5104190) --Dlcname Forza Horizon 6 2025 Porsche Macan GTS --NoDepot
 addappid(5104200) --Dlcname Forza Horizon 6 2025 Volkswagen Electric Buzz --NoDepot
 addappid(5134010) --Dlcname Forza Horizon 6 1990 Eunos Cosmo --NoDepot
+addappid(5250040) --Dlcname Forza Horizon 6 1996 Nissan NISMO 400R --NoDepot
 addappid(5333660) --Dlcname Forza Horizon 6 1986 Mazda TRMNL Racing RX-7 --NoDepot
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
