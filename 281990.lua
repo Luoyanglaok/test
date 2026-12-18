@@ -1,9 +1,9 @@
 -- 281990's Lua and Manifest Created by Hubcap Manifest
 -- Stellaris
--- Created: November 23, 2026 at 11:09:27 EST
+-- Created: December 09, 2026 at 05:33:25 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26639410 (public branch)
--- Build Date: November 13, 2026 at 03:37:43 EST (1794559063)
+-- Build: 27144646 (public branch)
+-- Build Date: December 04, 2026 at 08:29:34 EST (1796390974)
 -- Total Depots: 52
 -- Total DLCs: 51 (2 excluded)
 -- Shared Depots: 6
@@ -12,13 +12,13 @@
 addappid(281990, 1, "9f3e7feb17a97b529e54c128210775b97eddc78321652f0a7dd42b1774fd18bf") -- Stellaris
 -- MAIN APP DEPOTS
 addappid(281991, 1, "f7e7dc0ebbd8af57b97ebdf6a1c60cab11601c659735dec52b75c2041c253bbd") -- Main
-setManifestid(281991, "4115377393055625901", 31245217175)
+setManifestid(281991, "369177761158327641", 31245450801)
 addappid(281992, 1, "e4875742b695f223ab3bfa079d2b2e33c6785bb1e31b88e82964f1391b63066a") -- Windows
-setManifestid(281992, "8098094127569220956", 229841411)
+setManifestid(281992, "4802867264419367976", 270749267)
 addappid(281993, 1, "d91e08fd5eb94b1d5dfe65bc3ff860a28d2142856c6df540c8fcb04e5f358b57") -- OSX
-setManifestid(281993, "6079223659521747793", 608484768)
+setManifestid(281993, "639096065416736158", 715555216)
 addappid(281994, 1, "40a3fc66b54ac44ad3bc479bddd05655e7a3a444003e9d8792fa8309f7184093") -- Linux
-setManifestid(281994, "7776982937977521231", 309647365)
+setManifestid(281994, "664487642436642968", 346083487)
 -- SHARED DEPOTS (from other apps)
 addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b") -- VC 2010 Redist (Shared from App 228980)
 setManifestid(228983, "8124929965194586177", 19265607)
