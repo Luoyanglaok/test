@@ -1,9 +1,9 @@
 -- 252530's Lua and Manifest Created by Hubcap Manifest
 -- OMSI 2
--- Created: November 16, 2026 at 12:53:43 EST
+-- Created: December 01, 2026 at 13:50:05 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26702379 (public branch)
--- Build Date: November 16, 2026 at 07:41:52 EST (1794832912)
+-- Build: 27061943 (public branch)
+-- Build Date: December 01, 2026 at 09:34:30 EST (1796135670)
 -- Total Depots: 148
 -- Total DLCs: 124 (1 excluded)
 -- Shared Depots: 5
@@ -153,7 +153,7 @@ setManifestid(612960, "1542057795436207936", 5260286249)
 -- OMSI 2 Add-On Citybus i280 Series (AppID: 629990)
 addappid(629990) --Dlcname OMSI 2 Add-On Citybus i280 Series
 addappid(629990, 1, "fd16ab70610af0c02208589e10a07fb82a2286c759c4694908f17fd811ed8277") -- OMSI 2 Add-On Citybus i280 Series - "OMSI 2 Add-On Citybus i280 Series (629990)"-Depot
-setManifestid(629990, "2112129530207730333", 6357312142)
+setManifestid(629990, "7863778254062969451", 6357294421)
 -- OMSI 2 Add-On HafenCity - Hamburg modern (AppID: 630010)
 addappid(630010) --Dlcname OMSI 2 Add-On HafenCity - Hamburg modern
 addappid(630010, 1, "da403a3d591825cc8ad5419f20919e48141ec8794f0bb3d9eb5f4473165d5e95") -- OMSI 2 Add-On HafenCity - Hamburg modern - "OMSI 2 Add-On HafenCity (630010)"-Depot
@@ -229,7 +229,7 @@ setManifestid(935512, "565172800278164017", 672840467)
 -- OMSI 2 Add-on Citybus i260 Series (AppID: 935513)
 addappid(935513) --Dlcname OMSI 2 Add-on Citybus i260 Series
 addappid(935513, 1, "d56fc1300370023eeda702c338d076aa286f030c1da3f82616605aa080f40ad0") -- OMSI 2 Add-on Citybus i260 Series - "OMSI 2 Add-on - i260 (935513)"-Depot
-setManifestid(935513, "2957625936919783341", 3741134544)
+setManifestid(935513, "806570076119079141", 3741134424)
 -- OMSI 2 Add-on Downloadpack Vol. 4 - KI-Fahrzeuge (AppID: 935514)
 addappid(935514) --Dlcname OMSI 2 Add-on Downloadpack Vol. 4 - KI-Fahrzeuge
 addappid(935514, 1, "d4ce6789a44931c88ddb625727cde2cf9fa40c0d18512675d724761e5bd45099") -- OMSI 2 Add-on Downloadpack Vol. 4 - KI-Fahrzeuge - "OMSI Downloadpack Vol. 4 – KI-Fahrzeuge (935514)"-Depot
@@ -553,11 +553,11 @@ setManifestid(4689650, "2374173275427827567", 1801931665)
 -- OMSI 2 Add-on O560 III Series (AppID: 5440800)
 addappid(5440800) --Dlcname OMSI 2 Add-on O560 III Series
 addappid(5440800, 1, "bd176769fa65873fa7d79862e586f18748ac5bdd754d8096503f366ae2e6f87b") -- OMSI 2 Add-on O560 III Series - Depot 5440800
-setManifestid(5440800, "3912274380775367124", 1879533346)
+setManifestid(5440800, "3284705485855025655", 1873770639)
 -- OMSI 2 Add-on S500 LE Series (AppID: 5567850)
 addappid(5567850) --Dlcname OMSI 2 Add-on S500 LE Series
 addappid(5567850, 1, "be0814a9834dd44fbe463b85c98893a9aedcbef615046269574e3bff1a6ad320") -- OMSI 2 Add-on S500 LE Series - Depot 5567850
-setManifestid(5567850, "1810864557042684750", 2038045764)
+setManifestid(5567850, "1136902789871187405", 2102427512)
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(5174430) -- DLC 5174430 (unreleased)
+-- addappid(5174430) -- OMSI 2 Add-on ADL Enviro500 (unreleased)
