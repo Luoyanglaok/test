@@ -1,11 +1,11 @@
 -- 2916700's Lua and Manifest Created by Hubcap Manifest
 -- Attack on Titan 3 / A.O.T. 3
--- Created: December 10, 2026 at 02:06:06 EST
+-- Created: December 11, 2026 at 20:12:30 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 26917873 (public branch)
 -- Build Date: November 25, 2026 at 05:42:00 EST (1795603320)
 -- Total Depots: 8
--- Total DLCs: 7 (2 excluded)
+-- Total DLCs: 6 (3 excluded)
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -40,10 +40,12 @@ addappid(4766840) --Dlcname Attack on Titan 3  A.O.T. 3 - Character Customizatio
 addappid(4766840, 1, "5beb0daba6f6a7fc5f1501061ee47189d121c0515dac3ca3983174fad61017ce") -- Attack on Titan 3  A.O.T. 3 - Character Customization Wings of Freedom Earrings - Depot 4766840
 setManifestid(4766840, "2070289097300163925", 626938)
 -- DLCS WITHOUT DEDICATED DEPOTS
-addappid(4766830) --Dlcname Attack on Titan 3  A.O.T. 3 - Character Customization Wings of Freedom Hoodie --NoDepot
 addappid(4766870) --Dlcname Attack on Titan 3  A.O.T. 3 Digital Deluxe Edition Upgrade Pack --NoDepot
 -- EXCLUDED DLCS:
 -- DLCS EXCLUDED (MISSING DEPOT KEYS)
+-- Attack on Titan 3  A.O.T. 3 - Character Customization Wings of Freedom Hoodie (AppID: 4766830) - missing depot keys
+-- addappid(4766830)
+-- addtoken(4766830, "3834825051584905343")
 -- Attack on Titan 3  A.O.T. 3 - Character Customization Wings of Freedom Choker (AppID: 4766850) - missing depot keys
 -- addappid(4766850)
 -- Attack on Titan 3  A.O.T. 3 - Character Customization Wings of Freedom Gloves (AppID: 4766860) - missing depot keys
