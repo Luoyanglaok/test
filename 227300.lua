@@ -1,11 +1,11 @@
 -- 227300's Lua and Manifest Created by Hubcap Manifest
 -- Euro Truck Simulator 2
--- Created: November 16, 2026 at 05:13:39 EST
+-- Created: December 18, 2026 at 01:44:55 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26648804 (public branch)
--- Build Date: November 13, 2026 at 11:00:14 EST (1794585614)
--- Total Depots: 111
--- Total DLCs: 105 (3 excluded)
+-- Build: 27379130 (public branch)
+-- Build Date: December 14, 2026 at 06:47:54 EST (1797248874)
+-- Total Depots: 112
+-- Total DLCs: 106 (3 excluded)
 -- Blacklisted Depots: 1
 --   Depot 1536500: Blacklisted
 
@@ -13,13 +13,13 @@
 addappid(227300, 1, "4efc6eb3aea74680b954e5b88327ec42ef52984cb390f9dc905aab42a4ae6652") -- Euro Truck Simulator 2
 -- MAIN APP DEPOTS
 addappid(227301, 1, "1baf18f6181ad3f9ce663dab07f93ba0f3f5194c82b64785e4cd9f63f3a56b28") -- Euro Truck Simulator 2 - Content
-setManifestid(227301, "2607231200450483767", 38468106625)
+setManifestid(227301, "8359896345506738375", 39223984834)
 addappid(227302, 1, "edfb6f81d8ec91175145051344fdf788840b2235df88cca912a7602de47f54af") -- Euro Truck Simulator 2 - Windows
-setManifestid(227302, "7691732562235471638", 62688328)
+setManifestid(227302, "7482721120448687729", 62694472)
 addappid(227303, 1, "f764a1a949001dd100176a10f3f0b50531c353122118ba0e41bea9eaafb0437f") -- Euro Truck Simulator 2 - GNU/Linux
-setManifestid(227303, "4310132446662237527", 57461872)
+setManifestid(227303, "8597745014159716263", 57470448)
 addappid(227304, 1, "32ab4f23d2cb9a8cb610b299d0012509d1b2b64dc694616d8a8c711a2d605057") -- Euro Truck Simulator 2 - macOS
-setManifestid(227304, "2398327200192741394", 107057646)
+setManifestid(227304, "3579092020084159838", 107061774)
 addappid(388473, 1, "22cd4aa20d6c0e57938157b6ad3001ebb15b2b82ed99ee59b7beeda3d720d358") -- Euro Truck Simulator 2 - PC Gamer DLC (388473) Depot
 setManifestid(388473, "7958922419590227872", 0)
 addappid(388478, 1, "37e441d79e75d5e2fc7af4075ea3afbb4309ce05a27fc63f81419867ee29cc84") -- Euro Truck Simulator 2 - Rocket League Promo (388478) Depot
@@ -28,7 +28,7 @@ setManifestid(388478, "614205605403850615", 0)
 -- Euro Truck Simulator 2 - Going East (AppID: 227310)
 addappid(227310) --Dlcname Euro Truck Simulator 2 - Going East
 addappid(227310, 1, "b06666dc044784f4331b6572132630cb7b36fd1c83688aa215f808fc8460729d") -- Euro Truck Simulator 2 - Going East - Euro Truck Simulator 2 - Going East! (227310) Depot
-setManifestid(227310, "7998966079609486421", 37791140)
+setManifestid(227310, "1117282425603506924", 37790754)
 -- Euro Truck Simulator 2 - Halloween Paint Jobs Pack (AppID: 258460)
 addappid(258460) --Dlcname Euro Truck Simulator 2 - Halloween Paint Jobs Pack
 addappid(258460, 1, "a3f49706464f613855bdb86f4aa8ad16370390f18c059398495dbd76e22bae01") -- Euro Truck Simulator 2 - Halloween Paint Jobs Pack - Euro Truck Simulator 2 - Halloween Paint Jobs DLC (258460) Depot
@@ -84,7 +84,7 @@ setManifestid(304211, "5999359468502785165", 0)
 -- Euro Truck Simulator 2 - Scandinavia (AppID: 304212)
 addappid(304212) --Dlcname Euro Truck Simulator 2 - Scandinavia
 addappid(304212, 1, "e4eb05d826bd438b1cf3adbd187291b77b593745a3d9cb20a415c85cfc380bb6") -- Euro Truck Simulator 2 - Scandinavia - Euro Truck Simulator 2 - Scandinavia (304212) Depot
-setManifestid(304212, "2850432250135525886", 182591787)
+setManifestid(304212, "8997753678861723575", 182592913)
 -- Euro Truck Simulator 2 - Canadian Paint Jobs Pack (AppID: 304213)
 addappid(304213) --Dlcname Euro Truck Simulator 2 - Canadian Paint Jobs Pack
 addappid(304213, 1, "faf0dd632893269bcc953ed6acba65f4cc31d09fbf7ba4d52c73e21bf5f5f5d2") -- Euro Truck Simulator 2 - Canadian Paint Jobs Pack - Euro Truck Simulator 2 - Canadian Paint Jobs Pack (304213) Depot
@@ -212,7 +212,7 @@ setManifestid(526950, "2333631855110248746", 0)
 -- Euro Truck Simulator 2 - Vive la France  (AppID: 531130)
 addappid(531130) --Dlcname Euro Truck Simulator 2 - Vive la France
 addappid(531130, 1, "2009ea02e74e2e3438c16df3475863ac4fea7a409bef60a339fad9781f1b3185") -- Euro Truck Simulator 2 - Vive la France  - Euro Truck Simulator 2 - Vive la France ! (531130) Depot
-setManifestid(531130, "8766276844673621264", 94793620)
+setManifestid(531130, "1334287540654561509", 94804129)
 -- Euro Truck Simulator 2 - Heavy Cargo Pack (AppID: 531131)
 addappid(531131) --Dlcname Euro Truck Simulator 2 - Heavy Cargo Pack
 addappid(531131, 1, "3cac01adc92d11de7a91d5e413a3762670847261f8cf7bb131faec3ba9b99db3") -- Euro Truck Simulator 2 - Heavy Cargo Pack - Euro Truck Simulator 2 - Heavy Cargo Pack (531131) Depot
@@ -245,7 +245,7 @@ setManifestid(558243, "7485045655295992031", 0)
 -- Euro Truck Simulator 2 - Italia (AppID: 558244)
 addappid(558244) --Dlcname Euro Truck Simulator 2 - Italia
 addappid(558244, 1, "9719afc41fd0ac583693e96fb57d47629e70b466ed8e1ba653f9e584741551ff") -- Euro Truck Simulator 2 - Italia - Euro Truck Simulator 2 - Italia (558244) Depot
-setManifestid(558244, "3265357001518648566", 87885827)
+setManifestid(558244, "9114903741762792719", 87895207)
 -- Euro Truck Simulator 2 - Special Transport (AppID: 558245)
 addappid(558245) --Dlcname Euro Truck Simulator 2 - Special Transport
 addappid(558245, 1, "78a96462ea125cfa8fcc98f7832146f9e1e8a3205a57b18773cd243b535f47ce") -- Euro Truck Simulator 2 - Special Transport - Euro Truck Simulator 2 - Special Transport (558245) Depot
@@ -261,7 +261,7 @@ setManifestid(909640, "1919550032765055462", 0)
 -- Euro Truck Simulator 2 - Beyond the Baltic Sea (AppID: 925580)
 addappid(925580) --Dlcname Euro Truck Simulator 2 - Beyond the Baltic Sea
 addappid(925580, 1, "aec0bb982622c145e437172016f65040db8b8d005d7de9ddff758f292f035ab1") -- Euro Truck Simulator 2 - Beyond the Baltic Sea - Euro Truck Simulator 2 - Beyond the Baltic Sea (925580) Depot
-setManifestid(925580, "6170605659205660714", 102921547)
+setManifestid(925580, "7531968927193861736", 102946415)
 -- Euro Truck Simulator 2 - Space Paint Jobs Pack (AppID: 925650)
 addappid(925650) --Dlcname Euro Truck Simulator 2 - Space Paint Jobs Pack
 addappid(925650, 1, "754a3ef9021990cf28a11008df0387fb87e9b799e83ad10090edc69bf0bbc276") -- Euro Truck Simulator 2 - Space Paint Jobs Pack - Euro Truck Simulator 2 - Space Paint Jobs Pack (925650) Depot
@@ -285,7 +285,7 @@ setManifestid(980592, "3931725649050572730", 0)
 -- Euro Truck Simulator 2 - Road to the Black Sea (AppID: 1056760)
 addappid(1056760) --Dlcname Euro Truck Simulator 2 - Road to the Black Sea
 addappid(1056760, 1, "1e46ab2ee8de2d7e67a7c961d64814862e8323729f0be7deeb7f9ac75820e83e") -- Euro Truck Simulator 2 - Road to the Black Sea - Euro Truck Simulator 2 -  Road to the Black Sea (1056760) Depot
-setManifestid(1056760, "1406997857200160132", 191141756)
+setManifestid(1056760, "1857161955578987905", 191159676)
 -- Euro Truck Simulator 2 - Actros Tuning Pack (AppID: 1056761)
 addappid(1056761) --Dlcname Euro Truck Simulator 2 - Actros Tuning Pack
 addappid(1056761, 1, "0407379a627760ba025f05a1d3ea50ce1bb0dfc7b8491b768b688b225e05e2c4") -- Euro Truck Simulator 2 - Actros Tuning Pack - Euro Truck Simulator 2 - Actros Tuning Pack (1056761) Depot
@@ -305,7 +305,7 @@ setManifestid(1159030, "1121503996381158582", 0)
 -- Euro Truck Simulator 2 - Iberia (AppID: 1209460)
 addappid(1209460) --Dlcname Euro Truck Simulator 2 - Iberia
 addappid(1209460, 1, "f0e1ecc5f7ea5b844363c51ecf8ba76ab4f0166bbbb36f93e51a45134426a924") -- Euro Truck Simulator 2 - Iberia - Euro Truck Simulator 2 - Iberia (1209460) Depot
-setManifestid(1209460, "5584347432936369964", 343056466)
+setManifestid(1209460, "2540403538956350100", 343074671)
 -- Euro Truck Simulator 2 - HS-Schoch Tuning Pack (AppID: 1209461)
 addappid(1209461) --Dlcname Euro Truck Simulator 2 - HS-Schoch Tuning Pack
 addappid(1209461, 1, "b7f8219f8fed4e94ff74b2b35e16da761eea7fd3e9ef505d77a90e4208cd050a") -- Euro Truck Simulator 2 - HS-Schoch Tuning Pack - Euro Truck Simulator 2 - HS-Schoch Tuning Pack (1209461) Depot
@@ -345,7 +345,7 @@ setManifestid(1967650, "739091211669558842", 0)
 -- Euro Truck Simulator 2 - West Balkans (AppID: 2004210)
 addappid(2004210) --Dlcname Euro Truck Simulator 2 - West Balkans
 addappid(2004210, 1, "c9d6379e66ca8737ffb17de5f52a289094a0fef253746a049d15576d849d6235") -- Euro Truck Simulator 2 - West Balkans - Depot 2004210
-setManifestid(2004210, "8567442656610788157", 437621853)
+setManifestid(2004210, "5884408194938291067", 437633864)
 -- Euro Truck Simulator 2 - Feldbinder Trailer Pack (AppID: 2193220)
 addappid(2193220) --Dlcname Euro Truck Simulator 2 - Feldbinder Trailer Pack
 addappid(2193220, 1, "b215faf14c32591707fbef62e913ce317843165ca9b2927ccd681a0509c2b817") -- Euro Truck Simulator 2 - Feldbinder Trailer Pack - Depot 2193220
@@ -369,7 +369,7 @@ setManifestid(2579670, "1464287371127825179", 0)
 -- Euro Truck Simulator 2 - Greece (AppID: 2604420)
 addappid(2604420) --Dlcname Euro Truck Simulator 2 - Greece
 addappid(2604420, 1, "322d1b2e394c5b4a188fffc43809b8f8c4bb9c260e14a27c24ea217a4cb26a0c") -- Euro Truck Simulator 2 - Greece - Depot 2604420
-setManifestid(2604420, "1705027673034169623", 494109434)
+setManifestid(2604420, "2854680016990129678", 494114984)
 -- Euro Truck Simulator 2 - DAF XD (AppID: 2611740)
 addappid(2611740) --Dlcname Euro Truck Simulator 2 - DAF XD
 addappid(2611740, 1, "72f023418f51891b17a771cd733b110c092a6a17d8dddbecc476f0fdc506fcfd") -- Euro Truck Simulator 2 - DAF XD - Depot 2611740
@@ -381,7 +381,7 @@ setManifestid(2780800, "6125692916729941617", 0)
 -- Euro Truck Simulator 2 - Nordic Horizons (AppID: 2780810)
 addappid(2780810) --Dlcname Euro Truck Simulator 2 - Nordic Horizons
 addappid(2780810, 1, "c68b6cdbf16729474fb886f2a7d3a77f113ed7d4f606b0001144a95591035627") -- Euro Truck Simulator 2 - Nordic Horizons - Depot 2780810
-setManifestid(2780810, "551757907877707822", 558280682)
+setManifestid(2780810, "5571969753399356513", 558288354)
 -- Euro Truck Simulator 2 - Schmitz Cargobull Trailer Pack (AppID: 2833100)
 addappid(2833100) --Dlcname Euro Truck Simulator 2 - Schmitz Cargobull Trailer Pack
 addappid(2833100, 1, "c4a281a6503a6911a8ed7f583a3bcfcd95738ed8f9302533c3fc53a24199ed5e") -- Euro Truck Simulator 2 - Schmitz Cargobull Trailer Pack - Depot 2833100
@@ -421,11 +421,11 @@ setManifestid(3354860, "3319782812285912884", 0)
 -- Euro Truck Simulator 2 - Iceland (AppID: 3796990)
 addappid(3796990) --Dlcname Euro Truck Simulator 2 - Iceland
 addappid(3796990, 1, "82353f3f70ff290b2ae7565529c96483c68e360cadb82424d9b418acd5817d2e") -- Euro Truck Simulator 2 - Iceland - Depot 3796990
-setManifestid(3796990, "1605353957419647913", 204545280)
+setManifestid(3796990, "3508673008083455375", 204550348)
 -- Euro Truck Simulator 2 - Coaches (AppID: 3809270)
 addappid(3809270) --Dlcname Euro Truck Simulator 2 - Coaches
 addappid(3809270, 1, "b85ef855a963faed5c19c1215a1d7e0ce75f0c591d75566ccefec6b5704fcd72") -- Euro Truck Simulator 2 - Coaches - Depot 3809270
-setManifestid(3809270, "6999497913386994979", 429718656)
+setManifestid(3809270, "7909192885043516022", 406113748)
 -- Euro Truck Simulator 2 - KRONE Agriculture Equipment (AppID: 3872920)
 addappid(3872920) --Dlcname Euro Truck Simulator 2 - KRONE Agriculture Equipment
 addappid(3872920, 1, "b8e6dce270a9c23586386a0b33b8815e9ca3dfaf0c0061353832ef483047ea1e") -- Euro Truck Simulator 2 - KRONE Agriculture Equipment - Depot 3872920
@@ -446,11 +446,15 @@ setManifestid(4348650, "657738104977795892", 0)
 addappid(4400940) --Dlcname Euro Truck Simulator 2 - Holland Style Tuning Pack
 addappid(4400940, 1, "614cc960cdc89bcf28d665df7004922e4a3289ed8344485e5086634038925fda") -- Euro Truck Simulator 2 - Holland Style Tuning Pack - Depot 4400940
 setManifestid(4400940, "1971038981576363293", 0)
+-- Euro Truck Simulator 2 - Legacy Paint Jobs Pack (AppID: 5457490)
+addappid(5457490) --Dlcname Euro Truck Simulator 2 - Legacy Paint Jobs Pack
+addappid(5457490, 1, "ceb7764e91e1244562c216b17ba3b070214417f2016d5549ff8fcfa3dfa8415e") -- Euro Truck Simulator 2 - Legacy Paint Jobs Pack - Depot 5457490
+setManifestid(5457490, "5347728897816552964", 0)
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(1536500) -- Euro Truck Simulator 2 - Heart of Russia (unreleased)
--- addappid(3851260) -- Euro Truck Simulator 2 - Isle of Ireland (unreleased)
--- addappid(4400930) -- Euro Truck Simulator 2 - Soul of Anatolia (unreleased)
+-- addappid(1536500) -- DLC 1536500 (unreleased)
+-- addappid(3851260) -- DLC 3851260 (unreleased)
+-- addappid(4400930) -- DLC 4400930 (unreleased)
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(2386540) -- Depot 2386540 (empty depot)
 -- addappid(3851260) -- Depot 3851260 (empty depot)
