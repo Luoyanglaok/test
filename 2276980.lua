@@ -1,0 +1,18 @@
+-- 2276980's Lua and Manifest Created by Hubcap Manifest
+-- FACEMINER
+-- Created: December 17, 2026 at 17:45:24 EST
+-- Website: https://hubcapmanifest.com/
+-- Build: 27473099 (public branch)
+-- Build Date: December 17, 2026 at 07:52:55 EST (1797511975)
+-- Total Depots: 3
+-- Total DLCs: 0
+
+-- MAIN APPLICATION
+addappid(2276980, 1, "c69ad9f7adf5a60fd67bf7bf6d38794f95848b61bc7986d988150a2a03993b29") -- FACEMINER
+-- MAIN APP DEPOTS
+addappid(2276982, 1, "4dd90c4b7502551d62833e2ab83711ef706d1560f598ad82008c60b894181ddd") -- Depot 2276982
+setManifestid(2276982, "2199703921946509776", 1175022236)
+addappid(2276983, 1, "3ace1da39f1760074d259a896cc233652bc0053c3b35c2a62e854f9626a99863") -- Depot 2276983
+setManifestid(2276983, "4886332188706688081", 1337264437)
+addappid(2276984, 1, "556e2ac587c5acb963917a6a478c2081f87158eaae173e78760c2bc46242d72b") -- Depot 2276984
+setManifestid(2276984, "7246810732055965671", 1177820798)
