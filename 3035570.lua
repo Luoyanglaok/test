@@ -1,6 +1,6 @@
 -- 3035570's Lua and Manifest Created by Hubcap Manifest
 -- Assassin's Creed Mirage
--- Created: November 05, 2026 at 08:06:11 EST
+-- Created: December 09, 2026 at 07:38:21 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 21164535 (public branch)
 -- Build Date: December 12, 2025 at 09:25:41 EST (1765549541)
@@ -33,7 +33,7 @@ setManifestid(3035579, "5211244630068237437", 393839201)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
 addappid(1716751, 1, "84780b728a23b1dabbe8b064807ccd3dbd40c67139ed569101104a418c581675") -- Ubisoft Connect PC Client Content (Shared from App 1716750)
-setManifestid(1716751, "6945505966615327303", 263096496)
+setManifestid(1716751, "736551797744489506", 263106208)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(3035580) --Dlcname Assassins Creed Mirage Ubisoft Activation --NoDepot
 addappid(3230570) --Dlcname Assassins Creed Mirage - Master Assassin Upgrade Bundle 2 --NoDepot
