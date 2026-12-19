@@ -86,9 +86,12 @@ setManifestid(4053020, "3952155057430317179", 14536304)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228988, "6645201662696499616", 22411856)
 --Missing Dlcs
---Dlcname Onimusha: WotS - Materials Pack: Personal Effects I
---Dlcname Onimusha: WotS - Materials Pack: Red Souls II
---Dlcname Onimusha: WotS - Materials Pack: Red Souls III
---Dlcname Onimusha: WotS - Materials Pack: Offerings II
---Dlcname Onimusha: WotS - Materials Pack: Enhancements III
 --Dlcname Onimusha: Way of the Sword Original Sound Track
+addappid(3935750) --Dlcname Onimusha: WotS - Outfit for Musashi: Oni Heavy Armor
+addappid(3935860) --Dlcname Onimusha: WotS - Materials Pack: Personal Effects I
+addappid(3935890) --Dlcname Onimusha: WotS - Materials Pack: Red Souls II
+addappid(3935900) --Dlcname Onimusha: WotS - Materials Pack: Red Souls III
+addappid(3935920) --Dlcname Onimusha: WotS - Materials Pack: Offerings I
+addappid(3935930) --Dlcname Onimusha: WotS - Materials Pack: Offerings II
+addappid(3935970) --Dlcname Onimusha: WotS - Materials Pack: Enhancements I
+addappid(3935990) --Dlcname Onimusha: WotS - Materials Pack: Enhancements III
