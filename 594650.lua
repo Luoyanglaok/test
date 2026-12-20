@@ -1,9 +1,9 @@
 -- 594650's Lua and Manifest Created by Hubcap Manifest
 -- Hunt: Showdown 1896
--- Created: December 10, 2026 at 08:36:52 EST
+-- Created: December 17, 2026 at 09:20:01 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27282982 (public branch)
--- Build Date: December 10, 2026 at 03:55:09 EST (1796892909)
+-- Build: 27467840 (public branch)
+-- Build Date: December 17, 2026 at 04:06:32 EST (1797498392)
 -- Total Depots: 8
 -- Total DLCs: 70
 -- Shared Depots: 4
@@ -12,11 +12,11 @@
 addappid(594650, 1, "e1cede0a5d90c45ada84d29b7b6e08c4e36ed3d35f44bdf46caa4115db7af563") -- Hunt: Showdown 1896
 -- MAIN APP DEPOTS
 addappid(594651, 1, "2b731d9a42ee11b0f9a51d4aea2c779a2c1943f0ca0027bf38529240e3fd70e4") -- Code
-setManifestid(594651, "1156187263780135550", 630680792)
+setManifestid(594651, "5291497538112791724", 632701801)
 addappid(594652, 1, "a8a0c9b88ad0802d43ca2c0d3b8dd40d95a480ddec25ddbc6d154f1b268da0b2") -- Assets
-setManifestid(594652, "9058972543177247185", 99517053271)
+setManifestid(594652, "8319667503841347898", 99517033374)
 addappid(594653, 1, "3ff39c9a082647ddfb27213a069c8fb08fd4161798aba12e5dd30cf535b99bb1") -- Localization
-setManifestid(594653, "4169059464691142566", 690782057)
+setManifestid(594653, "2005677241119076758", 690782057)
 addappid(594654, 1, "8b77c5e77de5ce174135da1a533aa4314f18efb1fd5c358665192adddd8b3f92") -- Editor
 setManifestid(594654, "8321245144030376656", 0)
 -- SHARED DEPOTS (from other apps)
