@@ -1,6 +1,6 @@
 -- 2208920's Lua and Manifest Created by Hubcap Manifest
 -- Assassin's Creed Valhalla
--- Created: November 18, 2026 at 09:45:29 EST
+-- Created: December 09, 2026 at 06:15:29 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 26142239 (public branch)
 -- Build Date: October 22, 2026 at 15:19:39 EDT (1792696779)
@@ -39,7 +39,7 @@ setManifestid(2210145, "5024033353800553144", 16846961095)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
 addappid(1716751, 1, "84780b728a23b1dabbe8b064807ccd3dbd40c67139ed569101104a418c581675") -- Ubisoft Connect PC Client Content (Shared from App 1716750)
-setManifestid(1716751, "2472729118411997173", 263174264)
+setManifestid(1716751, "736551797744489506", 263106208)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2210140) --Dlcname Assassins Creed Valhalla - Dawn of Ragnark --NoDepot
 addappid(2210141) --Dlcname Assassins Creed Valhalla - The Siege of Paris --NoDepot
