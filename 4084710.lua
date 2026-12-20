@@ -1,9 +1,9 @@
 -- 4084710's Lua and Manifest Created by Hubcap Manifest
 -- Rayman Legends Retold
--- Created: December 07, 2026 at 05:00:21 EST
+-- Created: December 18, 2026 at 05:29:04 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26941194 (public branch)
--- Build Date: November 26, 2026 at 02:11:58 EST (1795677118)
+-- Build: 27387622 (public branch)
+-- Build Date: December 14, 2026 at 12:51:53 EST (1797270713)
 -- Total Depots: 6
 -- Total DLCs: 7
 -- Shared Depots: 5
@@ -12,7 +12,7 @@
 addappid(4084710) -- Rayman Legends Retold
 -- MAIN APP DEPOTS
 addappid(4084711, 1, "9bcc8067ee4959b5fbf0b65ca012d4d06842745228a6ad135970ebbe1bc0ba96") -- Depot 4084711
-setManifestid(4084711, "6830867853436611557", 31293167201)
+setManifestid(4084711, "8448080274643203472", 31309120830)
 -- SHARED DEPOTS (from other apps)
 addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b") -- VC 2010 Redist (Shared from App 228980)
 setManifestid(228983, "8124929965194586177", 19265607)
@@ -23,7 +23,7 @@ setManifestid(228988, "6645201662696499616", 29212173)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 addappid(4099821, 1, "c7c4a97983f36a1e400ca40e3748eaa6a47424007cad7ff369a743c3ad32cf87") -- Depot 4099821 (Shared from App 4099820)
-setManifestid(4099821, "3325200339201629406", 262805811)
+setManifestid(4099821, "4538694530062878477", 262737763)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(4601130) --Dlcname Rayman Legends Retold - Standard Edition - Ubisoft Connect Activation --NoDepot
 addappid(4601140) --Dlcname Rayman Legends Retold - Deluxe Edition - Ubisoft Connect Activation --NoDepot
