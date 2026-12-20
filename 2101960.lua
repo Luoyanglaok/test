@@ -1,11 +1,11 @@
 -- 2101960's Lua and Manifest Created by Hubcap Manifest
 -- Cronos: The New Dawn
--- Created: October 27, 2026 at 11:30:53 EDT
+-- Created: December 03, 2026 at 10:04:58 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26243774 (public branch)
--- Build Date: October 27, 2026 at 08:57:11 EDT (1793105831)
+-- Build: 27089355 (public branch)
+-- Build Date: December 02, 2026 at 08:58:38 EST (1796219918)
 -- Total Depots: 7
--- Total DLCs: 3 (1 excluded)
+-- Total DLCs: 4
 -- Shared Depots: 3
 
 -- MAIN APPLICATION
@@ -13,7 +13,7 @@ addappid(2101960, 1, "ec96530e1a837a72f0812565ce111a52f7a5a2815456bcd0d1d0ea9663
 addtoken(2101960, "2704160378812211529")
 -- MAIN APP DEPOTS
 addappid(2101961, 1, "7f2c42a3171b51a0ea7463a8acbf143d1341f27c8e7babad3fa9eeef66f133eb") -- Depot 2101961
-setManifestid(2101961, "3735396004526250260", 23804730954)
+setManifestid(2101961, "6337836464273459905", 26446054448)
 addappid(2101962, 1, "d3f3ea72d940025825a5859f4747ec70d37c6b3df38f8ec038c1c70911d4e0ac") -- Depot 2101962
 setManifestid(2101962, "7364794673626082818", 21993554745)
 addappid(2101965, 1, "30689a8a7fd4b8afac63815d91719c1a0b9bf47b1487b2ab8c6397a823ba0c27") -- Depot 2101965
@@ -36,9 +36,7 @@ addappid(3748530) --Dlcname Cronos The New Dawn - Preorder Bonus --NoDepot
 addtoken(3748530, "2558675309268600323")
 addappid(3748540) --Dlcname Cronos The New Dawn - Deluxe Edition Upgrade --NoDepot
 addtoken(3748540, "7354826723082080627")
--- EXCLUDED DLCS:
--- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(4768180) -- DLC 4768180 (unreleased)
+addappid(4768180) --Dlcname Cronos Lazarus --NoDepot
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(2101963) -- Depot 2101963 (empty depot)
 -- addappid(2101964) -- Depot 2101964 (empty depot)
