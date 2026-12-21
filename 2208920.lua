@@ -34,6 +34,12 @@ setManifestid(1716751, "736551797744489506", 263025104)
 addappid(2210140) --Dlcname Assassins Creed Valhalla - Dawn of Ragnarök
 addappid(2210141) --Dlcname Assassins Creed Valhalla - The Siege of Paris
 addappid(2210142) --Dlcname Assassins Creed Valhalla - Wrath of the Druids
+addappid(2210541) --Dlcname Assassins Creed Valhalla Deluxe Edition Ubisoft Activation
+addappid(2210730) --Dlcname Assassin's Creed Valhalla Ragnarok Edition Ubisoft Activation
+addappid(2210731) --Dlcname Assassin's Creed Valhalla Complete Edition Ubisoft Activation
+addappid(2210734) --Dlcname Assassins Creed Valhalla - Wrath of the Druids Ubisoft Activation
+addappid(2210735) --Dlcname Assassins Creed Valhalla - The Siege of Paris Ubisoft Activation
+addappid(2210736) --Dlcname Assassins Creed Valhalla Dawn of Ragnarok Ubisoft Activation
 addappid(2210740) --Dlcname Assassins Creed Valhalla - Season Pass
 addappid(2210741) --Dlcname Assassins Creed Valhalla Season Pass Ubisoft Activation
 addappid(2216800) --Dlcname Assassins Creed Valhalla Ragnarok Edition Japan Ubisoft Activation
@@ -44,10 +50,3 @@ addappid(2216804) --Dlcname Assassins Creed Valhalla Ubisoft Activation
 addappid(2247900) --Dlcname Assassins Creed Valhalla - Free Weekend Ownership
 addappid(2251610) --Dlcname Assassins Creed Valhalla - Full Game Ownership
 addappid(2253270) --Dlcname Assassins Creed - Free Weekend Ownership JP
---Missing Dlcs
---Dlcname Assassins Creed Valhalla Deluxe Edition Ubisoft Activation
---Dlcname Assassin's Creed Valhalla Ragnarok Edition Ubisoft Activation
---Dlcname Assassin's Creed Valhalla Complete Edition Ubisoft Activation
---Dlcname Assassins Creed Valhalla - Wrath of the Druids Ubisoft Activation
---Dlcname Assassins Creed Valhalla - The Siege of Paris Ubisoft Activation
---Dlcname Assassins Creed Valhalla Dawn of Ragnarok Ubisoft Activation
