@@ -3,7 +3,7 @@
 --Gamename Dominion Of The Forgotten
 addappid(3825860) --Mainappid Dominion Of The Forgotten
 addappid(3825861, 1, "94c39412f81dc64af2c8a57b548fef4fa89dad6a70aa5c81fd1ce9fe1db82e90") --Main Windows Depot Dominion Of The Forgotten
-setManifestid(3825861, "9070018643789486896", 5677842432)
+setManifestid(3825861, "7193911353869969520", 4259834496)
 --Share Depots
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228989, "5753583882400741046", 25108528)
