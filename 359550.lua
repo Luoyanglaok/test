@@ -1,9 +1,9 @@
 -- 359550's Lua and Manifest Created by Hubcap Manifest
 -- Tom Clancy's Rainbow Six Siege
--- Created: December 09, 2026 at 19:51:30 EST
+-- Created: December 15, 2026 at 11:37:17 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27061352 (public branch)
--- Build Date: December 01, 2026 at 09:11:12 EST (1796134272)
+-- Build: 27413004 (public branch)
+-- Build Date: December 15, 2026 at 09:04:09 EST (1797343449)
 -- Total Depots: 29
 -- Total DLCs: 68
 -- Shared Depots: 7
@@ -12,19 +12,19 @@
 addappid(359550, 1, "2e65ef955e06496af51ea976d8059098be9889086fc44246961410940ba652c6") -- Tom Clancy's Rainbow Six Siege
 -- MAIN APP DEPOTS
 addappid(359551, 1, "b13d0908374e12054e73230c57da5d674dfe45cffe6ba7e11b3f1a8b155938d0") -- Tom Clancy's Rainbow Six® Siege Content
-setManifestid(359551, "4626296325385318099", 52963963405)
+setManifestid(359551, "7648175025370077401", 53060597006)
 addappid(359552, 1, "7ac5abea21774ab3f61f79c615ac2dcea23f29073d0c01dea6a6cb4ee74b139a") -- Tom Clancy's Rainbow Six® Siege Depot English
 setManifestid(359552, "5936426082516413629", 12729)
 addappid(359553, 1, "dcdffceeb418989a4f36985e8ca53f39ff645ec2796964f180dc81d30c3abb57") -- Tom Clancy's Rainbow Six® Siege Depot French
-setManifestid(359553, "5509235318164531865", 829011451)
+setManifestid(359553, "1786577844677251604", 830387707)
 addappid(359554, 1, "e75821ffe2ed656753400063f950ce4cb826402068521457bf4328da4072061f") -- Tom Clancy's Rainbow Six® Siege Depot Italian
-setManifestid(359554, "1872855847899296231", 916269888)
+setManifestid(359554, "4033381648387071965", 917941056)
 addappid(359555, 1, "58c19a27059a9f1a7bec9fcc4257c41824d4da15f1d0e5df4dae88db684b95b9") -- Tom Clancy's Rainbow Six® Siege Depot German
-setManifestid(359555, "7948746228659300792", 903657268)
+setManifestid(359555, "9129609692578773316", 905262900)
 addappid(359556, 1, "f1e2d36dcce0720d25bcfd1ac0c62e70ce0ec3420c4a304419c5c6f0d5688250") -- Tom Clancy's Rainbow Six® Siege Depot Spanish
-setManifestid(359556, "2237191695460465049", 1849240790)
+setManifestid(359556, "3357686285296866744", 1852320982)
 addappid(359557, 1, "50c1ed38ac79bd6e50e75af4cadfa7563ec5cf34781069a6d54695319a03f22b") -- Tom Clancy's Rainbow Six® Siege Depot Brasilian
-setManifestid(359557, "91714515621997454", 914503247)
+setManifestid(359557, "5650974629626952163", 916010575)
 addappid(359558, 1, "010466c630ef6a7c57602b43cec3cc1bf807dfe28a204cfe954ebe28c5c2f14b") -- Tom Clancy's Rainbow Six® Siege Depot Polish
 setManifestid(359558, "2324023684915670753", 13476)
 addappid(377230, 1, "4c27904751b7ea50cd50b694e4dab0544b357f031327578056f950ec9351c249") -- Tom Clancy's Rainbow Six® Siege Depot Dutch
@@ -38,19 +38,19 @@ setManifestid(377233, "4953478873615251033", 12232)
 addappid(377234, 1, "c3451634ddea46eae104112a888d041e515f19dd2a838bc5bca500bd8e721d0a") -- Tom Clancy's Rainbow Six® Siege Depot SChinese
 setManifestid(377234, "6056122284734366189", 12252)
 addappid(377235, 1, "761401671eac7db5677078a194ed11aa43f68bf5cf225e4d53fe8881aa7f44f4") -- Tom Clancy's Rainbow Six® Siege Depot Japanese
-setManifestid(377235, "8742602519553044162", 828125660)
+setManifestid(377235, "4571822308526588941", 829501916)
 addappid(377236, 1, "39911d0cd8ce120bb15b2788d54b53ff9925890f198980b595af8ddbf1be1614") -- Tom Clancy's Rainbow Six® Siege Depot Russian
-setManifestid(377236, "416206321271923980", 833670958)
+setManifestid(377236, "9084181181493787007", 835178286)
 addappid(377237, 1, "55e7ea1db9a23f549c35553adb88ac3f97c1fc5f649df1515f5fa1dde7f501a6") -- Tom Clancy's Rainbow Six® Siege Depot Sku WW
-setManifestid(377237, "3411406870158493012", 5686696)
+setManifestid(377237, "4574167496223132802", 5705414)
 addappid(377238, 1, "63b36db42d50aeac71f9975e2a3bd2ff7a6829efccfeca5983a51b6220e489b3") -- Tom Clancy's Rainbow Six® Siege Depot Sku RUS
-setManifestid(377238, "303260443007249689", 5510983)
+setManifestid(377238, "8520713390266960577", 5529697)
 addappid(377241, 1, "b1b85afe38896b9d52eb09413f94001a276abec9ed7f7f758934689537e0b36c") -- Depot 377241
 setManifestid(377241, "8443081379556893269", 12729)
 addappid(377242, 1, "a04080ed1ad50d35d6ed2b09d0296cff22ceeb6c6b4cfe60eef1eea0ce465aa0") -- Depot 377242
 setManifestid(377242, "4921259585124510316", 12729)
 addappid(377243, 1, "88c8068f4ccb473a741dc1dc784c46b9c3344cc9f30c185b02c5b8ab90baa6fb") -- Depot 377243
-setManifestid(377243, "1534582841697419445", 916797093)
+setManifestid(377243, "2904973222400888309", 918238885)
 addappid(377244, 1, "5761e0144b96152c29d60795e453237cf72af7d4b22079f4b4aade28e5fa8112") -- Depot 377244
 setManifestid(377244, "2358585147972217149", 12729)
 -- SHARED DEPOTS (from other apps)
@@ -72,7 +72,7 @@ setManifestid(1716751, "736551797744489506", 263106208)
 -- Rainbow Six Siege - Ultra HD Texture Pack (AppID: 377560)
 addappid(377560) --Dlcname Rainbow Six Siege - Ultra HD Texture Pack
 addappid(377239, 1, "51204121b45e7aa279ae46fda6fceb186751344b13ef0037fa853782afe10ff1") -- Rainbow Six Siege - Ultra HD Texture Pack - Tom Clancy's Rainbow Six® Siege Depot HighRes Texture Pack
-setManifestid(377239, "3203400988441095392", 26576551936)
+setManifestid(377239, "412711933448880523", 26605289472)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(417460) --Dlcname Rainbow Six Siege - Season Pass --NoDepot
 addtoken(417460, "5842863528359412508")
