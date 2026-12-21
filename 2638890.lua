@@ -1,11 +1,11 @@
 -- 2638890's Lua and Manifest Created by Hubcap Manifest
 -- Onimusha: Way of the Sword
--- Created: September 22, 2026 at 09:20:22 EDT
+-- Created: December 19, 2026 at 08:04:40 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 24769601 (public branch)
 -- Build Date: August 16, 2026 at 23:27:47 EDT (1786937267)
--- Total Depots: 30
--- Total DLCs: 28 (3 excluded)
+-- Total Depots: 33
+-- Total DLCs: 31 (3 excluded)
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
@@ -73,6 +73,10 @@ setManifestid(3935730, "916022852999675622", 22655044)
 addappid(3935740) --Dlcname Onimusha WotS - Outfit for Musashi Red Armor
 addappid(3935740, 1, "4bba0113b4c1ddfc79e5542a436219348d5e10d3f10be5db38b69c0bb2aca625") -- Onimusha WotS - Outfit for Musashi Red Armor - Depot 3935740
 setManifestid(3935740, "5614209616409865935", 90661063)
+-- Onimusha WotS - Outfit for Musashi Oni Heavy Armor (AppID: 3935750)
+addappid(3935750) --Dlcname Onimusha WotS - Outfit for Musashi Oni Heavy Armor
+addappid(3935750, 1, "d02c04720274b64dd726b1b2f25e53fe33ff83726808c11f880ea1e626eb8a3f") -- Onimusha WotS - Outfit for Musashi Oni Heavy Armor - Depot 3935750
+setManifestid(3935750, "8533343859187927331", 103186527)
 -- Onimusha WotS - Oni Gauntlet Crimson Lotus (AppID: 3935760)
 addappid(3935760) --Dlcname Onimusha WotS - Oni Gauntlet Crimson Lotus
 addappid(3935760, 1, "463bb96fe33c8de4118c782c9d13955e0e0ce00e7add9efe942ed8233d58b6e0") -- Onimusha WotS - Oni Gauntlet Crimson Lotus - Depot 3935760
@@ -117,6 +121,14 @@ setManifestid(3935880, "8349835451433793566", 933)
 addappid(3935890) --Dlcname Onimusha WotS - Materials Pack Red Souls II
 addappid(3935890, 1, "b0e2af281535472ca399b3d10b1729310f47a6c471083d20562ef7bd85f4f71a") -- Onimusha WotS - Materials Pack Red Souls II - Depot 3935890
 setManifestid(3935890, "6145487992002819353", 930)
+-- Onimusha WotS - Materials Pack Offerings I (AppID: 3935920)
+addappid(3935920) --Dlcname Onimusha WotS - Materials Pack Offerings I
+addappid(3935920, 1, "f6c7687f50edc48759f91c1813c89edbcc93507f70c9dcc74d4f6090c0c9f67b") -- Onimusha WotS - Materials Pack Offerings I - Depot 3935920
+setManifestid(3935920, "5157358855684466589", 964)
+-- Onimusha WotS - Materials Pack Enhancements I (AppID: 3935970)
+addappid(3935970) --Dlcname Onimusha WotS - Materials Pack Enhancements I
+addappid(3935970, 1, "de30fad3137eb8143f4dc9a3b353082dfe0146e50545e50a982a41e7bd7af70d") -- Onimusha WotS - Materials Pack Enhancements I - Depot 3935970
+setManifestid(3935970, "6012162681256043805", 931)
 -- Onimusha WotS - Materials Pack Enhancements III (AppID: 3935990)
 addappid(3935990) --Dlcname Onimusha WotS - Materials Pack Enhancements III
 addappid(3935990, 1, "98e39294297bd857cd61653600a81353bc3ee787dd036d50de8347d865282cce") -- Onimusha WotS - Materials Pack Enhancements III - Depot 3935990
