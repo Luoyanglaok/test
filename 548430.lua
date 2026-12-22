@@ -1,18 +1,18 @@
 -- 548430's Lua and Manifest Created by Hubcap Manifest
 -- Deep Rock Galactic
--- Created: October 22, 2026 at 04:39:06 EDT
+-- Created: December 17, 2026 at 10:04:13 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26107973 (public branch)
--- Build Date: October 21, 2026 at 09:43:40 EDT (1792590220)
+-- Build: 27475788 (public branch)
+-- Build Date: December 17, 2026 at 09:34:25 EST (1797518065)
 -- Total Depots: 3
--- Total DLCs: 13
+-- Total DLCs: 14
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
 addappid(548430, 1, "35e74cda02258a1dc29466af2d3c05f2030830981ead0936e3eb6c9d59284e7d") -- Deep Rock Galactic
 -- MAIN APP DEPOTS
 addappid(548431, 1, "73ef10dc344cb7fb34be23aea35b20fbb2b32b0db50650919c7e3d731e759aad") -- Deep Rock Galactic Content
-setManifestid(548431, "2329711483481111034", 3963988601)
+setManifestid(548431, "1811126689409413993", 4126744715)
 -- SHARED DEPOTS (from other apps)
 addappid(228986, 1, "51dd3611d28621644730736f3bb1fd6b960053a45cd79123f2b9a80c9181dad5") -- VC 2015 Redist (Shared from App 228980)
 setManifestid(228986, "8782296191957114623", 29759921)
@@ -32,3 +32,4 @@ addappid(2416900) --Dlcname Deep Rock Galactic - Decontaminator Pack --NoDepot
 addappid(2934390) --Dlcname Deep Rock Galactic - Order of the Deep Pack --NoDepot
 addappid(3481460) --Dlcname Deep Rock Galactic - Skullcrusher Pack --NoDepot
 addappid(4207910) --Dlcname Deep Rock Galactic - Relic Raider Pack --NoDepot
+addappid(4207920) --Dlcname Deep Rock Galactic - Rocked and Loaded Pack --NoDepot
