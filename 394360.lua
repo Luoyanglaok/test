@@ -1,9 +1,9 @@
 -- 394360's Lua and Manifest Created by Hubcap Manifest
 -- Hearts of Iron IV
--- Created: December 10, 2026 at 09:13:16 EST
+-- Created: December 16, 2026 at 20:54:45 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27269202 (public branch)
--- Build Date: December 09, 2026 at 14:58:18 EST (1796846298)
+-- Build: 27391996 (public branch)
+-- Build Date: December 14, 2026 at 16:03:53 EST (1797282233)
 -- Total Depots: 62
 -- Total DLCs: 59 (2 excluded)
 -- Shared Depots: 3
@@ -14,11 +14,11 @@ addappid(394360, 1, "a09cbdd6eeae20e20407d50e195fedab8839228dcc83cc6987b8aef4168
 addappid(394361, 1, "da88f81230255452b07b325f7be45cd8687fecfeff239c0710f2d72b8bffd282") -- Hearts of Iron IV Content
 setManifestid(394361, "1793113866903817206", 6522778954)
 addappid(394362, 1, "80b524708536855cdbc85dbd45a0bdb6274e1ab1b06961b5e6cd4a5f63779df0") -- Hearts of Iron IV Windows
-setManifestid(394362, "3709155335988564644", 222718914)
+setManifestid(394362, "3370316893858469249", 222718906)
 addappid(394363, 1, "b578cbe65008f0d3cc71bb38fbc935a1b6e2fb05b4c1b4fb9059e3b0d10d425f") -- Hearts of Iron IV Linux
-setManifestid(394363, "8216463279460750161", 259214592)
+setManifestid(394363, "1340104509824414337", 259214584)
 addappid(394364, 1, "ef69e4ac301c2cd428a66f4461d055a1845a65138a390d204fbf212930328342") -- Hearts of Iron IV OSX
-setManifestid(394364, "6956752958316764348", 472311023)
+setManifestid(394364, "2203965983065770786", 472311015)
 addappid(460552, 1, "d536fe0cc54d83308e711a12974d557070399c39c057a1a05ffe6be9239710bd") -- Hearts of Iron IV: Famous Battleships Unit Pack (460552) Depot
 setManifestid(460552, "7892184416916918423", 0)
 addappid(471560, 1, "db8a0365c4b8fdc7db0ff80ee05163634e378e1a3e2fb04d836a710e86e8f6eb") -- Hearts of Iron IV Preview (471560) Depot
@@ -267,8 +267,8 @@ addappid(3796240) --Dlcname Hearts of Iron IV Expansion Pass 2 --NoDepot
 addappid(4758580) --Dlcname Hearts of Iron IV Expansion Pass 3 --NoDepot
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(4758600) -- DLC 4758600 (unreleased)
--- addappid(4758620) -- DLC 4758620 (unreleased)
+-- addappid(4758600) -- Expansion - Hearts of Iron IV: The Giant Wakes (unreleased)
+-- addappid(4758620) -- Theater Pack - Hearts of Iron IV: The Price of Peace (unreleased)
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(445630) -- Depot 445630 (empty depot)
 -- addappid(4758600) -- Depot 4758600 (empty depot)
