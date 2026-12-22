@@ -1,9 +1,9 @@
 -- 1324780's Lua and Manifest Created by Hubcap Manifest
 -- Easy Red 2
--- Created: November 02, 2026 at 04:29:58 EST
+-- Created: December 17, 2026 at 13:44:24 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26375879 (public branch)
--- Build Date: November 02, 2026 at 04:19:55 EST (1793611195)
+-- Build: 27471949 (public branch)
+-- Build Date: December 17, 2026 at 07:01:06 EST (1797508866)
 -- Total Depots: 8
 -- Total DLCs: 5
 
@@ -11,11 +11,11 @@
 addappid(1324780, 1, "9c2fd69454514ddde97c26fb0212ca728b182427f101e9d4f5cdf8ac40462f29") -- Easy Red 2
 -- MAIN APP DEPOTS
 addappid(1324781, 1, "8a121832d20574941b7d7e7eb4a34323c9ebe72338fc859080aac679b74bd78c") -- Easy Red 2 WINDOWS
-setManifestid(1324781, "6702572878397432853", 18016295700)
+setManifestid(1324781, "5796634850397106978", 18404453815)
 addappid(1324782, 1, "4540b21d37c237bc72c6a5b2c3c1202a48b56a5e2bd9b7e8aed3e2112f87042c") -- Easy Red 2 LINUX
-setManifestid(1324782, "2691658119118978816", 18064321522)
+setManifestid(1324782, "4874633215153102437", 18487890591)
 addappid(1324783, 1, "3e04baca8a855c9d1936a84667b80691d3a021d9b24927ff2f32a45f46d18b99") -- Easy Red 2 MacOS
-setManifestid(1324783, "8331064782816677044", 17917200031)
+setManifestid(1324783, "8004401188122579050", 18213228662)
 -- DLCS WITH DEDICATED DEPOTS
 -- Easy Red 2 Stalingrad (AppID: 1888350)
 addappid(1888350) --Dlcname Easy Red 2 Stalingrad
