@@ -1,9 +1,9 @@
 -- 3863760's Lua and Manifest Created by Hubcap Manifest
 -- 侠影录
--- Created: November 16, 2026 at 14:23:48 EST
+-- Created: December 03, 2026 at 03:47:10 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26694495 (public branch)
--- Build Date: November 15, 2026 at 23:35:53 EST (1794803753)
+-- Build: 27082514 (public branch)
+-- Build Date: December 02, 2026 at 03:41:35 EST (1796200895)
 -- Total Depots: 14
 -- Total DLCs: 1
 -- Shared Depots: 12
@@ -12,7 +12,7 @@
 addappid(3863760) -- 侠影录
 -- MAIN APP DEPOTS
 addappid(3863761, 1, "289f8fff1c975ab75a6b215766326241eb1e5fd395528f7275a95db4b133353a") -- Depot 3863761
-setManifestid(3863761, "8783152830625417535", 5879661873)
+setManifestid(3863761, "2878897008468586653", 5979498286)
 -- SHARED DEPOTS (from other apps)
 addappid(228981, 1, "9afdbd47677424be993f6b516a15ebdb5281aa318114631d14b2b23999ae97ac") -- VC 2005 Redist (Shared from App 228980)
 setManifestid(228981, "7613356809904826842", 5884085)
