@@ -1,9 +1,9 @@
 -- 1364780's Lua and Manifest Created by Hubcap Manifest
 -- Street Fighter™ 6
--- Created: October 12, 2026 at 22:52:04 EDT
+-- Created: December 16, 2026 at 22:22:27 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25071972 (public branch)
--- Build Date: September 01, 2026 at 23:37:13 EDT (1788320233)
+-- Build: 26450656 (public branch)
+-- Build Date: November 05, 2026 at 00:31:14 EST (1793856674)
 -- Total Depots: 5
 -- Total DLCs: 12
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(1364780, 1, "ab1ae48f25d0e9ba9404def1dae8aac005918547d5d9007b5ed3a39b906e7ebd") -- Street Fighter™ 6
 -- MAIN APP DEPOTS
 addappid(1364781, 1, "cfec39716b5a5cae49b52b5c0e01e6db93356ee3df5a0d87590fd811ab6d06e1") -- Depot 1364781
-setManifestid(1364781, "5031356545467320971", 90621933359)
+setManifestid(1364781, "2072090632471524137", 92631567977)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
