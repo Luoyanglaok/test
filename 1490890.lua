@@ -42,5 +42,11 @@ addappid(1977380) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronic
 addappid(1977381) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Tanjiro, Zenitsu, & Inosuke (Entertainment District) Character Pack
 addappid(1981880) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Character Pass
 addappid(1981881) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Nezuko (Advanced Demon Form) Character Pack
+addappid(1981882) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Tanjiro (Entertainment District) Character Pack
+addtoken(1981882, "2549071661430823736")
 addappid(1981883) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Daki Character Pack
 addappid(1981884) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Gyutaro Character Pack
+addappid(1981930) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Zenitsu (Entertainment District) Character Pack
+addtoken(1981930, "2439409664835297523")
+addappid(1996370) --Dlcname Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles: Inosuke (Entertainment District) Character Pack
+addtoken(1996370, "14421256256447768348")
