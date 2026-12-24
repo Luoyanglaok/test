@@ -1,54 +1,54 @@
 -- 1222670's Lua and Manifest Created by Hubcap Manifest
 -- The Sims™ 4
--- Created: November 16, 2026 at 14:17:53 EST
+-- Created: December 16, 2026 at 21:32:43 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25966929 (public branch)
--- Build Date: October 15, 2026 at 13:51:07 EDT (1792086667)
--- Total Depots: 1838
--- Total DLCs: 125
+-- Build: 27402457 (public branch)
+-- Build Date: December 15, 2026 at 00:16:41 EST (1797311801)
+-- Total Depots: 1894
+-- Total DLCs: 128
 -- Shared Depots: 3
 
 -- MAIN APPLICATION
 addappid(1222670, 1, "9d02e30149094ff85e5614fd8f0b25b48c497110f54dadbd3a169b66ed71908f") -- The Sims™ 4
 -- MAIN APP DEPOTS
 addappid(1222671, 1, "e1124bb686138cfe075e28aaf22b23cfe9229021b5d5763ce6c101a8f04ea17d") -- Telstar - Wright Content
-setManifestid(1222671, "7488762351869445641", 28258453895)
+setManifestid(1222671, "3946911051428308159", 28304162337)
 addappid(1222672, 1, "db57b3748618a0de3ec60324c0c9048ad39cf06ff86c89c4a743b106542e1069") -- The Sims 4 - en_US
-setManifestid(1222672, "1655653827527310416", 11264651)
+setManifestid(1222672, "2589286300837403674", 11287778)
 addappid(1222673, 1, "1f3153ffdf2ceb3515822766568e30476dcccd1ba3e4e230bd9e45d0c5c9e801") -- The Sims 4 - cs_CZ
-setManifestid(1222673, "5987713372971410566", 13472196)
+setManifestid(1222673, "8435162871567316853", 14303780)
 addappid(1222674, 1, "0280ef9b1d04f625d78568d180dca65bbe2ab287b413a2552638dcdb6f61b1bc") -- The Sims 4 - da_DK
-setManifestid(1222674, "2740593479575193823", 11264071)
+setManifestid(1222674, "2572610158345276568", 11964924)
 addappid(1222675, 1, "86c063296cd675d5197c31864ced3f272fb02fad0b1785b971b643f3ed4cb2a8") -- The Sims 4 - de_DE
-setManifestid(1222675, "721837976138505034", 12104103)
+setManifestid(1222675, "3903125129982730457", 12870083)
 addappid(1222676, 1, "bbac56ab6638b9871cf0510995667864a806b58f91510ce8bba0554d84930e95") -- The Sims 4 - es_ES
-setManifestid(1222676, "2073655654364619548", 12972653)
+setManifestid(1222676, "6426486122760360410", 13772128)
 addappid(1222677, 1, "5450468d98b119cec8d5f3f4a7e25d07b8dbb69d93ef5ac363808c748fca88d9") -- The Sims 4 - fi_FI
-setManifestid(1222677, "7816049200928826847", 12625063)
+setManifestid(1222677, "3013492674852301506", 13309594)
 addappid(1222678, 1, "09fc3c3bb7500a4e669130b9e367bb75f654b497f42aeb9a20fede233131d5cf") -- The Sims 4 - fr_FR
-setManifestid(1222678, "3756935312327119871", 12605735)
+setManifestid(1222678, "8457174323586274790", 13468946)
 addappid(1222679, 1, "b249c84a1e3053f85053d1ad13bc133266da11e3726270be83cd2253cedd9472") -- The Sims 4 - it_IT
-setManifestid(1222679, "3486298656024583647", 12308022)
+setManifestid(1222679, "3240897599168717090", 13001752)
 addappid(1235723, 1, "76c7b0405dbb1c3d968cfcb10063a45caa485ca62326462b246eeab94cbb7615") -- The Sims 4 - ja_JP
-setManifestid(1235723, "250679204834035400", 12750751)
+setManifestid(1235723, "8772952719155167189", 13648400)
 addappid(1235724, 1, "79af07f74134b091c2ffbe29ab41900658f649241f775e3cc77516bc16a3a93a") -- The Sims 4 - ko_KR
-setManifestid(1235724, "5641139401402897718", 15938507)
+setManifestid(1235724, "4617785693676234082", 16661166)
 addappid(1235725, 1, "ad46ac7f24e5852ca09f0ad344f095bed7ded3c845527c02685eaa5d43c5dcbf") -- The Sims 4 - nl_NL
-setManifestid(1235725, "406686172400154119", 12412371)
+setManifestid(1235725, "435868623853341667", 13035661)
 addappid(1235726, 1, "d35e2e550467ea9f70b0132be3046fc6596a2b2d316b422fde9f68e0982fb9a9") -- The Sims 4 - no_NO
-setManifestid(1235726, "1147177197879805995", 11596522)
+setManifestid(1235726, "5520709062022390848", 12270637)
 addappid(1235727, 1, "b341180d6ed2983b13878d0b5084223b6f0820477dbb23c9dfe9a09cff06a62c") -- The Sims 4 - pl_PL
-setManifestid(1235727, "7785289357988137758", 12903717)
+setManifestid(1235727, "213209363561177926", 13761394)
 addappid(1235728, 1, "08c729f6eea34298bfa862773efef2f7bdbc6b34c0e61faa1470af73ffa5170b") -- The Sims 4 - pt_BR
-setManifestid(1235728, "6855889145537805287", 12359884)
+setManifestid(1235728, "4322380465848881097", 13124884)
 addappid(1235729, 1, "3646836b7f1babe0400bd9e82b91ea5c7d985c8ac522b0e6b821fc18f8d8006c") -- The Sims 4 - ru_RU
-setManifestid(1235729, "1634662766218899898", 14376048)
+setManifestid(1235729, "7672366429388381590", 15412122)
 addappid(1235735, 1, "378924290af63f536c8a487f76b078b03cb845c3ec5fd4b3e3dbe8c460f30b49") -- The Sims 4 - sv_SE
-setManifestid(1235735, "7525989276682200037", 11190377)
+setManifestid(1235735, "5147715769147711899", 11894986)
 addappid(1235736, 1, "6f6e3c611cc2e22dccba6fdb8ba18fd81d6c98e42688eae95c0238d923fa39d8") -- The Sims 4 - zh_TW
-setManifestid(1235736, "5047922466433032279", 13333682)
+setManifestid(1235736, "172153455909613129", 14040250)
 addappid(1235737, 1, "f1347fb7c75ee199910446fc99b640f38ef06884c30198a7b9b437e6f83eb380") -- The Sims 4 - zh_CN
-setManifestid(1235737, "3211181724383034224", 15356126)
+setManifestid(1235737, "317407781779290150", 16043819)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
@@ -870,6 +870,8 @@ addappid(1242233, 1, "424334ee8a1cc8002d7ab0efd373cecd6a2ba28e4ef7b4e61e70a68e62
 setManifestid(1242233, "7555821129144288317", 5117)
 addappid(1242234, 1, "64b1cf2559d937d99106162977f4d28512636ccfdb5189d467a7ed968986dfb7") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - ru_RU
 setManifestid(1242234, "1389157791226005071", 5797)
+addappid(1242235, 1, "b587a4ef54c55657d32c65c31a1ae3055a0887fa36e5964150afb577f839aaa8") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - sv_SE
+setManifestid(1242235, "1547357989189661367", 4932)
 addappid(1242236, 1, "735d44b33ae22e82b3fcd8a525ca388f1b8fbcfa91f521f687818df008622ee7") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - zh_TW
 setManifestid(1242236, "6913986089737881517", 4909)
 addappid(1242237, 1, "a77fc4d5437e76c50c2e3ec4cf29c61540767c872b035a3a8e1b52379f3876e5") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - zh_CN
@@ -882,7 +884,6 @@ setManifestid(1242237, "4270394135206561723", 4877)
 -- addappid(1242229, 1, "MISSING_KEY") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - ko_KR (no key available)
 -- addappid(1242230, 1, "MISSING_KEY") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - nl_NL (no key available)
 -- addappid(1242231, 1, "MISSING_KEY") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - no_NO (no key available)
--- addappid(1242235, 1, "MISSING_KEY") -- The Sims 4 Luxury Party Stuff - The Sims 4 Luxury Party Stuff  SP01 - sv_SE (no key available)
 -- The Sims 4 Moschino Stuff (AppID: 1235755)
 addappid(1235755) --Dlcname The Sims 4 Moschino Stuff
 addappid(1235755, 1, "f43fa48516505fa06c7ca71371295b051f4522302dd4521c4d10b0be523c7f26") -- The Sims 4 Moschino Stuff - The Sims 4 Moshino Stuff SP15 - Content
@@ -1144,6 +1145,8 @@ addappid(1242093, 1, "ef6e641cd213e2b4d14ff239c1f123b545d013729d4d09e77d34922f94
 setManifestid(1242093, "3316774060667813414", 13088)
 addappid(1242094, 1, "cdaf9b426d80cd9a4c6e95564e55793dfe17c915011ee26c589c6fec063c21e2") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - ru_RU
 setManifestid(1242094, "4152539229753966107", 15248)
+addappid(1242095, 1, "3f3f9a074ec5ca5bc4328a160cda8c01673e007a06f079a5f922a9706777e07d") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - sv_SE
+setManifestid(1242095, "7125065180545740227", 12631)
 addappid(1242096, 1, "9f2cea352f9f77a92b014e3e193aff52dba7dfd73a1b42f45ba5b64a4af491e9") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - zh_TW
 setManifestid(1242096, "2384918165196870308", 12917)
 addappid(1242097, 1, "13f87fb55e31352e7bf3a5336cf009b50965d68f878564fe239c3db5d56e724e") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - zh_CN
@@ -1151,7 +1154,6 @@ setManifestid(1242097, "2510342742969221555", 12657)
 -- addappid(1242082, 1, "MISSING_KEY") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - da_DK (no key available)
 -- addappid(1242085, 1, "MISSING_KEY") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - fi_FI (no key available)
 -- addappid(1242089, 1, "MISSING_KEY") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - ko_KR (no key available)
--- addappid(1242095, 1, "MISSING_KEY") -- The Sims 4 Laundry Day Stuff - The Sims 4 Laundry Day Stuff SP13 - sv_SE (no key available)
 -- The Sims 4 Toddler Stuff (AppID: 1235762)
 addappid(1235762) --Dlcname The Sims 4 Toddler Stuff
 addappid(1235762, 1, "3ff64685a83f07516b8d1976a9dd3504ca915107d2454fde4df863dcd2a01a46") -- The Sims 4 Toddler Stuff - The Sims 4 Toddler Stuff SP12 - Content
@@ -1668,6 +1670,8 @@ addappid(1537181, 1, "ae99714c5b33d69d36c1bfbc27f17c3d5219fdf5389f5a1b073b888617
 setManifestid(1537181, "3731396471665647314", 460)
 addappid(1537182, 1, "9012db1ce9b8dae017240ea1a5de21384ddf4b29aecaa25153aed7af1af341e8") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - fr_FR
 setManifestid(1537182, "6500035700890860593", 478)
+addappid(1537185, 1, "05aa4eeea58560cbfab802769a1b91cb5ce5edc1b7f7b6e4ef9d0f4a239e8ff5") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - es_ES
+setManifestid(1537185, "2977423164828252792", 472)
 addappid(1537186, 1, "cb7324ffa0173c6decd484547d23d8e493b0b3ecf4793d31e1015a382e5d5b5e") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - zh_CN
 setManifestid(1537186, "7079531201266068702", 442)
 addappid(1537187, 1, "f0ee4692d48fdc47748793382a634c640cb7c3d3277150c48cfd79c612f1608e") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - zh_TW
@@ -1680,7 +1684,6 @@ addappid(1537197, 1, "8b182cad772e221f0f2468d8ceee5fa1c5888ea195aba69425b7226f7a
 setManifestid(1537197, "1703844229533403562", 469)
 -- addappid(1537183, 1, "MISSING_KEY") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - it_IT (no key available)
 -- addappid(1537184, 1, "MISSING_KEY") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - ko_KR (no key available)
--- addappid(1537185, 1, "MISSING_KEY") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - es_ES (no key available)
 -- addappid(1537189, 1, "MISSING_KEY") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - ja_JP (no key available)
 -- addappid(1537191, 1, "MISSING_KEY") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - da_DK (no key available)
 -- addappid(1537192, 1, "MISSING_KEY") -- The Sims 4 Fashion Street Kit - The Sims™ 4 - Kit 06 Depot - nl_NL (no key available)
@@ -1734,6 +1737,8 @@ addappid(1458154, 1, "1f5f1d7fe28998b617b0ded5ffb4109f351d21639f8d42e39a42da1203
 setManifestid(1458154, "6903288987185587206", 58291010)
 addappid(1537220, 1, "56f6ce4b3b5656442126cba84cf9a0f37b0a7da222949ab788372b6708b30c40") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - en_US
 setManifestid(1537220, "6026968166102946611", 3619)
+addappid(1537221, 1, "06a76124b88c791c445f18208996511ba532d7a1e37a1029b89e14e6f8fb25cc") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - cs_CZ
+setManifestid(1537221, "1744220492860598264", 4127)
 addappid(1537223, 1, "428899140c32507254509ba728366c97ee89f08330ebd7a3094a435f229082b9") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - de_DE
 setManifestid(1537223, "4793155749535131290", 3892)
 addappid(1537224, 1, "cce2241d564cb7c3e3264de64dfd898f14b5032359d9e05a7eba73cbc387fe9a") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - es_ES
@@ -1752,7 +1757,6 @@ addappid(1537236, 1, "088fd4d57fabd6fedc31b967d1d43bf610d389a7c427a662c843cb580a
 setManifestid(1537236, "6290107271065749317", 3974)
 addappid(1537237, 1, "c51f486a7fbe8e1fe7d12315119af498fa42cd7a5a8ae903d2ea9c0cf3d34fca") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - zh_CN
 setManifestid(1537237, "489691151701388725", 3643)
--- addappid(1537221, 1, "MISSING_KEY") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - cs_CZ (no key available)
 -- addappid(1537222, 1, "MISSING_KEY") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - da_DK (no key available)
 -- addappid(1537225, 1, "MISSING_KEY") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - fi_FI (no key available)
 -- addappid(1537228, 1, "MISSING_KEY") -- The Sims 4 Country Kitchen Kit - The Sims™ 4 - Kit 03 (SP21) Depot - ja_JP (no key available)
@@ -1782,6 +1786,8 @@ addappid(1537253, 1, "e6d9489c65c3aef7086eb95db6f3eb5c5f1cd339ede587dc7f18f622d8
 setManifestid(1537253, "4090415390253216075", 16707)
 addappid(1537254, 1, "85924462c3026524e6255ed9ae754ac30b03eea1c3808721d14f7976e02ba473") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - ru_RU
 setManifestid(1537254, "6553977904873709224", 18974)
+addappid(1537255, 1, "4f0cfeeb5a237ac02e7046112b040a15ff427d672eb63e155ccc99111f0782d5") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - sv_SE
+setManifestid(1537255, "1335926533368771077", 16557)
 addappid(1537256, 1, "015526c0e566862aeda5703c2f971c699c1b241046438ce687fcd5b20a975418") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - zh_TW
 setManifestid(1537256, "6579085986366680315", 17720)
 addappid(1537257, 1, "746b4f26414ed2e82b76d89a5d6cabcdcae39c96fc14eed08c3dacf22c03cdd1") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - zh_CN
@@ -1792,7 +1798,6 @@ setManifestid(1537257, "571858378965594487", 16244)
 -- addappid(1537249, 1, "MISSING_KEY") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - ko_KR (no key available)
 -- addappid(1537250, 1, "MISSING_KEY") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - nl_NL (no key available)
 -- addappid(1537251, 1, "MISSING_KEY") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - no_NO (no key available)
--- addappid(1537255, 1, "MISSING_KEY") -- The Sims 4 Bust the Dust Kit - The Sims™ 4 - Kit 04 (SP22) Depot - sv_SE (no key available)
 -- The Sims 4 Courtyard Oasis Kit (AppID: 1561770)
 addappid(1561770) --Dlcname The Sims 4 Courtyard Oasis Kit
 addappid(1561770, 1, "e1597471cb23dd0df4dcc1d5e5adbfc69338f1d1dfc1fbd9375ee77b325433c6") -- The Sims 4 Courtyard Oasis Kit - The Sims™ 4 - Kit 04 (SP23) Depot - Content
@@ -1939,6 +1944,8 @@ addappid(1810381, 1, "5ad30353b81d11d6481035e5f88c7f3aef8bde78dbc37209a247d17806
 setManifestid(1810381, "3014003596340194726", 453)
 addappid(1810382, 1, "7620da83a1fd6440db687b501c07046330cd058a188c7d4166e88eb32105f672") -- The Sims 4 Modern Menswear Kit - Depot 1810382
 setManifestid(1810382, "6265781241885038954", 460)
+addappid(1810385, 1, "67cef0015103d971280d953c5a28ba7bea97b2d64de5712b96c6036a40415978") -- The Sims 4 Modern Menswear Kit - Depot 1810385
+setManifestid(1810385, "2181689828217811254", 481)
 addappid(1810386, 1, "ba10838aedfa5281fac9b8d39a34b7b56cb2e6d90f695b0e39a608d1abff4f0b") -- The Sims 4 Modern Menswear Kit - Depot 1810386
 setManifestid(1810386, "4756175844306976924", 472)
 addappid(1810387, 1, "f1296e89e1af09c288a3305a696941b853038359424554bf567c71a055a6133d") -- The Sims 4 Modern Menswear Kit - Depot 1810387
@@ -1951,7 +1958,6 @@ addappid(1810397, 1, "727ff8e2bcdc2d7716855308de136d2875d285928837a26ab57c6e3246
 setManifestid(1810397, "1726581737941388607", 456)
 -- addappid(1810383, 1, "MISSING_KEY") -- The Sims 4 Modern Menswear Kit - Depot 1810383 (no key available)
 -- addappid(1810384, 1, "MISSING_KEY") -- The Sims 4 Modern Menswear Kit - Depot 1810384 (no key available)
--- addappid(1810385, 1, "MISSING_KEY") -- The Sims 4 Modern Menswear Kit - Depot 1810385 (no key available)
 -- addappid(1810389, 1, "MISSING_KEY") -- The Sims 4 Modern Menswear Kit - Depot 1810389 (no key available)
 -- addappid(1810391, 1, "MISSING_KEY") -- The Sims 4 Modern Menswear Kit - Depot 1810391 (no key available)
 -- addappid(1810392, 1, "MISSING_KEY") -- The Sims 4 Modern Menswear Kit - Depot 1810392 (no key available)
@@ -2397,6 +2403,8 @@ addappid(2185388, 1, "6c4b05d13acbdf6d84097564efa860d3722f7baa5b8f18b4ab25fb77ec
 setManifestid(2185388, "643664690571111026", 5341)
 addappid(2185390, 1, "ffe4157584c72b14ae2d04de057d173487f3436a6f54f4caecdf161bf26702bd") -- The Sims 4 Everyday Clutter Kit - Depot 2185390
 setManifestid(2185390, "8671577328314070774", 5052)
+addappid(2185395, 1, "7d9164152ac5de208f6a417d5ec701d8d15ebed45a0884179ee94f549fd69017") -- The Sims 4 Everyday Clutter Kit - Depot 2185395
+setManifestid(2185395, "5710342458400838516", 4673)
 addappid(2185396, 1, "fe955863de8fb23a1623c063237cf0ec15b81ea068320a1e8f3a13d9340c1d28") -- The Sims 4 Everyday Clutter Kit - Depot 2185396
 setManifestid(2185396, "4122565133510013281", 5523)
 addappid(2185397, 1, "f326403fa610a8a71fff9d687da905001363fa60cfd1b1c259f082a12096ab1c") -- The Sims 4 Everyday Clutter Kit - Depot 2185397
@@ -2407,7 +2415,6 @@ setManifestid(2185397, "5082355387559801093", 4946)
 -- addappid(2185392, 1, "MISSING_KEY") -- The Sims 4 Everyday Clutter Kit - Depot 2185392 (no key available)
 -- addappid(2185393, 1, "MISSING_KEY") -- The Sims 4 Everyday Clutter Kit - Depot 2185393 (no key available)
 -- addappid(2185394, 1, "MISSING_KEY") -- The Sims 4 Everyday Clutter Kit - Depot 2185394 (no key available)
--- addappid(2185395, 1, "MISSING_KEY") -- The Sims 4 Everyday Clutter Kit - Depot 2185395 (no key available)
 -- The Sims 4 Horse Ranch Expansion Pack (AppID: 1990600)
 addappid(1990600) --Dlcname The Sims 4 Horse Ranch Expansion Pack
 addappid(1990600, 1, "4760151948568879e2ffe7cfb1aea04c9155a3878510ab6cdb494d1c37979f9f") -- The Sims 4 Horse Ranch Expansion Pack - Depot 1990600
@@ -2430,6 +2437,8 @@ addappid(1990609, 1, "3c86bb41ebb7c78851b171bf967ddb86c9d3ab45f78c5fc14af35b83d8
 setManifestid(1990609, "4215573397585232259", 153959)
 addappid(2393691, 1, "fca8a5a62f00f8c72656c7bef0c2f15a9d2fc32d4fd0d646768a1bba8051b7f0") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393691
 setManifestid(2393691, "4173578490065551405", 142555)
+addappid(2393692, 1, "03abecac928b7688601e74e9659a53ab01ea4010d473bf9b07ab9d82fe550101") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393692
+setManifestid(2393692, "5997478650975895911", 125700)
 addappid(2393693, 1, "36e44947f2a12bee0e001f17309d3d42f5176b8f5be0c21df8fb6bf0a5ebb90b") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393693
 setManifestid(2393693, "3731534992681646716", 130965)
 addappid(2393695, 1, "3c42ba58fc819d59e2ab5b48d662a94d7bcc12c2b6850f337cd6289143602cf0") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393695
@@ -2442,7 +2451,6 @@ addappid(2393698, 1, "032719a1bff90b52944a72ce3625e5e96b50c0359e7b77f019c7d97e02
 setManifestid(2393698, "8285010579656617921", 133661)
 -- addappid(1990605, 1, "MISSING_KEY") -- The Sims 4 Horse Ranch Expansion Pack - Depot 1990605 (no key available)
 -- addappid(2393690, 1, "MISSING_KEY") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393690 (no key available)
--- addappid(2393692, 1, "MISSING_KEY") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393692 (no key available)
 -- addappid(2393694, 1, "MISSING_KEY") -- The Sims 4 Horse Ranch Expansion Pack - Depot 2393694 (no key available)
 -- The Sims 4 Simtimates Collection Kit (AppID: 2061330)
 addappid(2061330) --Dlcname The Sims 4 Simtimates Collection Kit
@@ -2550,15 +2558,17 @@ addappid(2523851, 1, "9a60c7f733c6a690b06c3ee9aea14f10d46a46cf9594907c290d31e629
 setManifestid(2523851, "9221432072426732248", 173490)
 addappid(2523853, 1, "9a7e760d3ad23907fd3cd458438b9c8f56372a707c44e623b7d1e3115f7d87e1") -- The Sims 4 For Rent Expansion Pack - Depot 2523853
 setManifestid(2523853, "2193393439973917122", 158888)
+addappid(2523854, 1, "d5992b2331c9172ab7473f244d915503ce37fbd239a5d84a9e37657ceed4d026") -- The Sims 4 For Rent Expansion Pack - Depot 2523854
+setManifestid(2523854, "4751134172637770861", 156415)
+addappid(2523856, 1, "9cd57b0c5044a6e2faa70f4ad614d2e6604f745bf6e251dc281471a1e49175b6") -- The Sims 4 For Rent Expansion Pack - Depot 2523856
+setManifestid(2523856, "4429268840548490011", 158879)
 addappid(2523857, 1, "df87c224bd0523aec172d12f21d56f051eab2fc3a570467badf2d853d0128327") -- The Sims 4 For Rent Expansion Pack - Depot 2523857
 setManifestid(2523857, "1661360007622938149", 182225)
 addappid(2523858, 1, "1754770a2c793e1732fe303b098a94a7a70db2cf100b7a63a2197359a0fea5ac") -- The Sims 4 For Rent Expansion Pack - Depot 2523858
 setManifestid(2523858, "256321667817604869", 161124)
 -- addappid(2523850, 1, "MISSING_KEY") -- The Sims 4 For Rent Expansion Pack - Depot 2523850 (no key available)
 -- addappid(2523852, 1, "MISSING_KEY") -- The Sims 4 For Rent Expansion Pack - Depot 2523852 (no key available)
--- addappid(2523854, 1, "MISSING_KEY") -- The Sims 4 For Rent Expansion Pack - Depot 2523854 (no key available)
 -- addappid(2523855, 1, "MISSING_KEY") -- The Sims 4 For Rent Expansion Pack - Depot 2523855 (no key available)
--- addappid(2523856, 1, "MISSING_KEY") -- The Sims 4 For Rent Expansion Pack - Depot 2523856 (no key available)
 -- The Sims 4 Greenhouse Haven Kit (AppID: 2167330)
 addappid(2167330) --Dlcname The Sims 4 Greenhouse Haven Kit
 addappid(2167330, 1, "f9b163fbdb557e7821047ab65304ba97d3c36a70e14f66a41a20e9599c7ed9f3") -- The Sims 4 Greenhouse Haven Kit - Depot 2167330
@@ -3067,6 +3077,8 @@ addappid(2880021, 1, "b09d66499400aa55d56fcc3e80857f8a78b85720fc07b3677292374bea
 setManifestid(2880021, "7695708945496380109", 145336)
 addappid(2880025, 1, "43c5b4cc45faf74d4baea310e5d6d1b7cbf763c312ae35d0d749560850d4ea8b") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880025
 setManifestid(2880025, "521819457649116151", 124154)
+addappid(2880026, 1, "3be4b68456f289dd3ceeb4974ff1030262ac66dcea89bc4ac0c12bd459b63466") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880026
+setManifestid(2880026, "7947898231419465511", 129715)
 addappid(2880027, 1, "94851775e32f8bca00667e5df4bdc925bf8ef3895e028d06f766bf51c508d736") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880027
 setManifestid(2880027, "3279893493367834723", 151240)
 addappid(2880028, 1, "fba6e2a82de8d2fe668adb17cbb863ba4c32e23793f0154ab4e1f6e24987171c") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880028
@@ -3076,7 +3088,6 @@ setManifestid(2880028, "3861829940338449305", 133482)
 -- addappid(2880022, 1, "MISSING_KEY") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880022 (no key available)
 -- addappid(2880023, 1, "MISSING_KEY") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880023 (no key available)
 -- addappid(2880024, 1, "MISSING_KEY") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880024 (no key available)
--- addappid(2880026, 1, "MISSING_KEY") -- The Sims 4 Lovestruck Expansion Pack - Depot 2880026 (no key available)
 -- The Sims 4 Life  Death Expansion Pack (AppID: 2815290)
 addappid(2815290) --Dlcname The Sims 4 Life  Death Expansion Pack
 addappid(2815290, 1, "2f4a48527c683662434a82e983a940f0ec5b86fca4fc693745ac8a03b5d4b6cb") -- The Sims 4 Life  Death Expansion Pack - Depot 2815290
@@ -3089,6 +3100,8 @@ addappid(2815293, 1, "4ecb48afeab9ae3deb9b928ee4ead5f641ba8a0059a5d160a5137e275c
 setManifestid(2815293, "6208223663597491972", 303960)
 addappid(2815294, 1, "b99b4658b2c9e459edfb7c4b96f2cde9f12d42de89af05398a9c1f0b1c68d806") -- The Sims 4 Life  Death Expansion Pack - Depot 2815294
 setManifestid(2815294, "3153990584999883096", 298267)
+addappid(2815296, 1, "32e03ade1e1f274fcc3b4917c8a193f709214281d3b11f1df0a556eaf56b82dd") -- The Sims 4 Life  Death Expansion Pack - Depot 2815296
+setManifestid(2815296, "5362258968716727569", 302689)
 addappid(2815297, 1, "6c4ab2a78baac554d707f33bd46f3c5a86edd9da064e680dbbda6b492b3975a7") -- The Sims 4 Life  Death Expansion Pack - Depot 2815297
 setManifestid(2815297, "7851327978629473813", 283245)
 addappid(2815298, 1, "ea9022bed7a97dcaeee189af9fc55715f988d8bd39f8c558c8599f0d60abc2cb") -- The Sims 4 Life  Death Expansion Pack - Depot 2815298
@@ -3102,7 +3115,6 @@ setManifestid(3052087, "4576819696433460506", 329358)
 addappid(3052088, 1, "a1199cab52304fe2e809472f9733f2b0f2b7d484e8be754b4ef252ac4970a4ab") -- The Sims 4 Life  Death Expansion Pack - Depot 3052088
 setManifestid(3052088, "7701349043002761824", 281901)
 -- addappid(2815295, 1, "MISSING_KEY") -- The Sims 4 Life  Death Expansion Pack - Depot 2815295 (no key available)
--- addappid(2815296, 1, "MISSING_KEY") -- The Sims 4 Life  Death Expansion Pack - Depot 2815296 (no key available)
 -- addappid(3052082, 1, "MISSING_KEY") -- The Sims 4 Life  Death Expansion Pack - Depot 3052082 (no key available)
 -- addappid(3052083, 1, "MISSING_KEY") -- The Sims 4 Life  Death Expansion Pack - Depot 3052083 (no key available)
 -- addappid(3052084, 1, "MISSING_KEY") -- The Sims 4 Life  Death Expansion Pack - Depot 3052084 (no key available)
@@ -3129,6 +3141,8 @@ addappid(2815319, 1, "cd38a8dc4495031b5f8437eaecd3842cdb513973009a31cb5edf3ab9c5
 setManifestid(2815319, "8815491916583678641", 171984)
 addappid(3171041, 1, "441e8578e4b3591820187622e0f5db6248c4eba2840a865db042c231392ac99d") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171041
 setManifestid(3171041, "6775274089434341441", 158301)
+addappid(3171043, 1, "5ce97d9a70c28a988b1cbbf1bf1105bb348d06664cd0bbfecbe52ba63e4db79b") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171043
+setManifestid(3171043, "7432560542930199074", 145779)
 addappid(3171047, 1, "9ff08187595cc6d786178223e04b8868c793d4a8256e70477c9e37ae3a7f6f3c") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171047
 setManifestid(3171047, "438296953913949726", 165988)
 addappid(3171048, 1, "d3f46aa4037b7640328c806d4b60d6b0ba4aef323f4c5929c8de0266845c995c") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171048
@@ -3137,7 +3151,6 @@ setManifestid(3171048, "2392993002272448559", 146037)
 -- addappid(2815318, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 2815318 (no key available)
 -- addappid(3171040, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171040 (no key available)
 -- addappid(3171042, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171042 (no key available)
--- addappid(3171043, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171043 (no key available)
 -- addappid(3171044, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171044 (no key available)
 -- addappid(3171045, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171045 (no key available)
 -- addappid(3171046, 1, "MISSING_KEY") -- The Sims 4 Businesses  Hobbies Expansion Pack - Depot 3171046 (no key available)
@@ -3159,6 +3172,8 @@ addappid(2815428, 1, "c70bcf48a4b7e67c17ef9c8b60396b3f72eb4c24f2239a294dc5d94a04
 setManifestid(2815428, "1910823166869167666", 4926)
 addappid(3200901, 1, "e1492a40ebd19952921fdc4a3ffd2f87481a3dc67f5f6740da2b3a12fa5e661f") -- The Sims 4 Artist Studio Kit - Depot 3200901
 setManifestid(3200901, "2029470011821098755", 5018)
+addappid(3200907, 1, "f59f9b794d28492e0f2104924c11dc64789b241df537402f6094090d884e064c") -- The Sims 4 Artist Studio Kit - Depot 3200907
+setManifestid(3200907, "3109886611710719452", 5561)
 addappid(3200908, 1, "1f224950ff4630cf991328c3b0efc87ffa0d80e5daabdc7ab94e21f9198d9a03") -- The Sims 4 Artist Studio Kit - Depot 3200908
 setManifestid(3200908, "236016949630596000", 4783)
 -- addappid(2815424, 1, "MISSING_KEY") -- The Sims 4 Artist Studio Kit - Depot 2815424 (no key available)
@@ -3170,7 +3185,6 @@ setManifestid(3200908, "236016949630596000", 4783)
 -- addappid(3200904, 1, "MISSING_KEY") -- The Sims 4 Artist Studio Kit - Depot 3200904 (no key available)
 -- addappid(3200905, 1, "MISSING_KEY") -- The Sims 4 Artist Studio Kit - Depot 3200905 (no key available)
 -- addappid(3200906, 1, "MISSING_KEY") -- The Sims 4 Artist Studio Kit - Depot 3200906 (no key available)
--- addappid(3200907, 1, "MISSING_KEY") -- The Sims 4 Artist Studio Kit - Depot 3200907 (no key available)
 -- The Sims 4 Storybook Nursery Kit (AppID: 2815430)
 addappid(2815430) --Dlcname The Sims 4 Storybook Nursery Kit
 addappid(2815430, 1, "435f3faf5b71aa3b53394d4aededcabe72c8aab985351f68d4b5331ad06ef7b5") -- The Sims 4 Storybook Nursery Kit - Depot 2815430
@@ -3193,6 +3207,8 @@ addappid(3200921, 1, "33ed66efdc02adf65b3c372ad59dd63020175cc147272e09899931815c
 setManifestid(3200921, "5650079042438571355", 4374)
 addappid(3200923, 1, "530428ae67f63846540518cc9d615cc382d6c59f3ea5478b752919b6ae30b641") -- The Sims 4 Storybook Nursery Kit - Depot 3200923
 setManifestid(3200923, "3850803805050284374", 4066)
+addappid(3200927, 1, "b02378de697abc7ee98b2926b1682f010db7094c485687d1473365a69e39c951") -- The Sims 4 Storybook Nursery Kit - Depot 3200927
+setManifestid(3200927, "7818276233493172350", 4791)
 addappid(3200928, 1, "0a90a166ee744c2bd800eb7fe53715fb8b0f0e1075fd0bf25335cef6bb6fcc2e") -- The Sims 4 Storybook Nursery Kit - Depot 3200928
 setManifestid(3200928, "4310011323131697841", 4226)
 -- addappid(2815435, 1, "MISSING_KEY") -- The Sims 4 Storybook Nursery Kit - Depot 2815435 (no key available)
@@ -3202,7 +3218,6 @@ setManifestid(3200928, "4310011323131697841", 4226)
 -- addappid(3200924, 1, "MISSING_KEY") -- The Sims 4 Storybook Nursery Kit - Depot 3200924 (no key available)
 -- addappid(3200925, 1, "MISSING_KEY") -- The Sims 4 Storybook Nursery Kit - Depot 3200925 (no key available)
 -- addappid(3200926, 1, "MISSING_KEY") -- The Sims 4 Storybook Nursery Kit - Depot 3200926 (no key available)
--- addappid(3200927, 1, "MISSING_KEY") -- The Sims 4 Storybook Nursery Kit - Depot 3200927 (no key available)
 -- The Sims 4 Comfy Gamer Kit (AppID: 2815440)
 addappid(2815440) --Dlcname The Sims 4 Comfy Gamer Kit
 addappid(2815440, 1, "8ae86abb16e4308b7af4e03faa5e3fcfb436e20e22030bdfe6ff9d3759b736f4") -- The Sims 4 Comfy Gamer Kit - Depot 2815440
@@ -3381,6 +3396,8 @@ addappid(3500101, 1, "c55723203c0b709c8771f460a52f744ec6066a8f03c4882a7bc70f4427
 setManifestid(3500101, "8154102722572635826", 195954)
 addappid(3500103, 1, "9f72f1226b7e95e1010d0b997ff9d178bf047590f3df4ccaf91cf74fbe19a9e8") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500103
 setManifestid(3500103, "6502319728284853132", 179051)
+addappid(3500106, 1, "cbe3504823772924a92e5974fccb0fe7005f6a0d766af513c733fba8564289d5") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500106
+setManifestid(3500106, "4922642655443936098", 177606)
 addappid(3500108, 1, "c4040b9824cd0e42025a75a0df4fa5405ce94ad44b37d22acba02d69e3585e8c") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500108
 setManifestid(3500108, "7126415536108906366", 181860)
 -- addappid(3199785, 1, "MISSING_KEY") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3199785 (no key available)
@@ -3388,7 +3405,6 @@ setManifestid(3500108, "7126415536108906366", 181860)
 -- addappid(3500102, 1, "MISSING_KEY") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500102 (no key available)
 -- addappid(3500104, 1, "MISSING_KEY") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500104 (no key available)
 -- addappid(3500105, 1, "MISSING_KEY") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500105 (no key available)
--- addappid(3500106, 1, "MISSING_KEY") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500106 (no key available)
 -- addappid(3500107, 1, "MISSING_KEY") -- The Sims 4 Enchanted by Nature Expansion Pack - Depot 3500107 (no key available)
 -- The Sims 4 Refined Living Room Kit (AppID: 3199810)
 addappid(3199810) --Dlcname The Sims 4 Refined Living Room Kit
@@ -3465,6 +3481,8 @@ addappid(3199997, 1, "8901e076b8d320b8c1deb1e1b6133ba92da3ad51e0efdfe8b3c59a10f1
 setManifestid(3199997, "7518259471486878068", 3640)
 addappid(3401251, 1, "89ecf27948bf93e6157c4ea1aeb8657a21f4b35f58f48042d200b10ab6555f1e") -- The Sims 4 Restoration Workshop Kit - Depot 3401251
 setManifestid(3401251, "2354189150167346565", 4115)
+addappid(3401253, 1, "a1504c163e51c32a6dfa489a585e6e2e26e3859ad1f47fc6a4f62fb964943e62") -- The Sims 4 Restoration Workshop Kit - Depot 3401253
+setManifestid(3401253, "4305659785787419943", 3718)
 addappid(3401255, 1, "f17eae6fb812e20096d4c3b24a6701a8f48c336df3a1c162bbf9f0757b1266b2") -- The Sims 4 Restoration Workshop Kit - Depot 3401255
 setManifestid(3401255, "2540670175431716233", 3568)
 addappid(3401258, 1, "d51bfab46dfb7b2450f8adcc79d7f6539de7d4b0bbd9694636dd28f45440cbc8") -- The Sims 4 Restoration Workshop Kit - Depot 3401258
@@ -3476,7 +3494,6 @@ setManifestid(3401258, "814512625678308366", 3710)
 -- addappid(3199999, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3199999 (no key available)
 -- addappid(3401250, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3401250 (no key available)
 -- addappid(3401252, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3401252 (no key available)
--- addappid(3401253, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3401253 (no key available)
 -- addappid(3401254, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3401254 (no key available)
 -- addappid(3401256, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3401256 (no key available)
 -- addappid(3401257, 1, "MISSING_KEY") -- The Sims 4 Restoration Workshop Kit - Depot 3401257 (no key available)
@@ -3582,6 +3599,8 @@ addappid(3415989, 1, "1f567528c5b24ab8d7400cf22e185488c0248dc10e0517229a234b15e4
 setManifestid(3415989, "5552955578067190969", 4836)
 addappid(3500121, 1, "c22a1851e97d8696d11157c562d95820181f21308e9a09dd3ad1b2fb5e1c5d1c") -- The Sims 4 Sleek Bathroom Kit - Depot 3500121
 setManifestid(3500121, "4272124752591873346", 4373)
+addappid(3500122, 1, "b095cbe6e24277fb48c39ab474a1216909a527efb1f037663b5a7c61f6445220") -- The Sims 4 Sleek Bathroom Kit - Depot 3500122
+setManifestid(3500122, "4979161091445740603", 3825)
 addappid(3500124, 1, "663c8d261500325c41b8263388a34ce43c0a44e1c03da2cd148b9ac8583b75e4") -- The Sims 4 Sleek Bathroom Kit - Depot 3500124
 setManifestid(3500124, "6594928057942993340", 3948)
 addappid(3500125, 1, "b6e0d9e6adef7b080b5dead2eec39898ea7357654a33a33b1eafba6b20c81b95") -- The Sims 4 Sleek Bathroom Kit - Depot 3500125
@@ -3594,7 +3613,6 @@ addappid(3500128, 1, "b3c2b7acf540105599e2f704f32665957fd963c30be03a88827988c4aa
 setManifestid(3500128, "4857562941408488798", 4170)
 -- addappid(3415985, 1, "MISSING_KEY") -- The Sims 4 Sleek Bathroom Kit - Depot 3415985 (no key available)
 -- addappid(3500120, 1, "MISSING_KEY") -- The Sims 4 Sleek Bathroom Kit - Depot 3500120 (no key available)
--- addappid(3500122, 1, "MISSING_KEY") -- The Sims 4 Sleek Bathroom Kit - Depot 3500122 (no key available)
 -- addappid(3500123, 1, "MISSING_KEY") -- The Sims 4 Sleek Bathroom Kit - Depot 3500123 (no key available)
 -- The Sims 4 Sweet Allure Kit (AppID: 3415990)
 addappid(3415990) --Dlcname The Sims 4 Sweet Allure Kit
@@ -4333,6 +4351,86 @@ addappid(4936007, 1, "440488569c93c6764b56c52fa3680c8830befc67babb73f0cf4fa53ac9
 setManifestid(4936007, "1177990364571326438", 1235)
 addappid(4936008, 1, "88fa7b1c3ca011f95a5a0812fa3f2f8725e8909e6962462afcba0fdebc1cfd5b") -- The Sims 4 Clueless Capsule Kit - Depot 4936008
 setManifestid(4936008, "4301910919741574466", 1111)
+-- The Sims 4 Walk-In Closet Kit (AppID: 4938740)
+addappid(4938740) --Dlcname The Sims 4 Walk-In Closet Kit
+addappid(4938740, 1, "4eafd61e25f8ddaeb47a08a48d244cd547b530f731e2952a7c8f66e0ba21ffd3") -- The Sims 4 Walk-In Closet Kit - Depot 4938740
+setManifestid(4938740, "2582059048808448099", 43525769)
+addappid(4938741, 1, "9187af6d88fc02ab105fcc873ff513284fc2af564397eca99ab75816bb1a93fb") -- The Sims 4 Walk-In Closet Kit - Depot 4938741
+setManifestid(4938741, "5495310304046543253", 5001)
+addappid(4938742, 1, "63e991d148102b83f05fb71635771ea18e162b9581cef3e13eaed12c3674d4ef") -- The Sims 4 Walk-In Closet Kit - Depot 4938742
+setManifestid(4938742, "1972500845933013326", 5494)
+addappid(4938743, 1, "1af48bd00b4ce88903f03e18786c4eadb190b227cf2d5095e4cbf063d16988ed") -- The Sims 4 Walk-In Closet Kit - Depot 4938743
+setManifestid(4938743, "7689371247284907444", 5826)
+addappid(4938744, 1, "420972d980e1112f656168755b7a830499a8d6fc39b9812d6bd55ae6e549c6e8") -- The Sims 4 Walk-In Closet Kit - Depot 4938744
+setManifestid(4938744, "6088590377014096505", 5455)
+addappid(4938745, 1, "e9b126c2e20827496ab253b9f693f9038ade848074f36ec9858d7451a55b7957") -- The Sims 4 Walk-In Closet Kit - Depot 4938745
+setManifestid(4938745, "928579076844730853", 5851)
+addappid(4938746, 1, "fedee2c5f3de461c4ac34d03dc98c6e83c3ac8e011e6bfa0733d46cdb6373fc5") -- The Sims 4 Walk-In Closet Kit - Depot 4938746
+setManifestid(4938746, "2206727613577966453", 5792)
+addappid(4938747, 1, "9432ca431523ce36d1c770c3866865a815cec8d9d0c63f190cbcc9bc7df453f3") -- The Sims 4 Walk-In Closet Kit - Depot 4938747
+setManifestid(4938747, "2604020315387272037", 5452)
+addappid(4938748, 1, "506ab183e25670c6a32d71063a914f549e9c2b91b35f24648a32f2872cfe7448") -- The Sims 4 Walk-In Closet Kit - Depot 4938748
+setManifestid(4938748, "323431538852326106", 5151)
+addappid(4938749, 1, "1cc4031308d917218da71c7d9c85dfb24275dedab16953647e55498d9f535217") -- The Sims 4 Walk-In Closet Kit - Depot 4938749
+setManifestid(4938749, "8664505679166835688", 5752)
+addappid(5575930, 1, "d572dd00f86e78b2caaaaaf5f231fd0e044045738f5ce87b4785f1c0d160b633") -- The Sims 4 Walk-In Closet Kit - Depot 5575930
+setManifestid(5575930, "5085285963721315932", 5908)
+addappid(5575931, 1, "ea3074c087deeb7aa309fb68ae47c0cccf99f2a1cd9d80f0fb5684f49d8b7008") -- The Sims 4 Walk-In Closet Kit - Depot 5575931
+setManifestid(5575931, "4790720318448939486", 5304)
+addappid(5575932, 1, "9d29f7ab1d18dd1190a38bb52743d8aea28fae63d4230ed1614075bd0105c3e1") -- The Sims 4 Walk-In Closet Kit - Depot 5575932
+setManifestid(5575932, "6705286047134310426", 5294)
+addappid(5575933, 1, "566986aa5754a2a1cfeb1fb3f50be3fdc8af22691c9a92677ca28fb05d7e8acc") -- The Sims 4 Walk-In Closet Kit - Depot 5575933
+setManifestid(5575933, "8086527490280895933", 5383)
+addappid(5575934, 1, "5fa33618753e0b9be0750ab91ac2e491017dcd3a6623c5a5560188efc3fd496a") -- The Sims 4 Walk-In Closet Kit - Depot 5575934
+setManifestid(5575934, "7079411987843517031", 4900)
+addappid(5575935, 1, "f9818fb846117ca5c726f7ed4a4e85ed98ff716297f5db37964366c0c178fc48") -- The Sims 4 Walk-In Closet Kit - Depot 5575935
+setManifestid(5575935, "3917069571247649713", 4864)
+addappid(5575936, 1, "4683efb13ee597e1b8a40310e717bbdba2e2e21d6aedd6ede88b74162ed07b74") -- The Sims 4 Walk-In Closet Kit - Depot 5575936
+setManifestid(5575936, "2974666940562638311", 5324)
+addappid(5575937, 1, "71c0f75eb7c79467fdccdffde7062c65780c5b1691e903fb5e0dec1b50cc78a6") -- The Sims 4 Walk-In Closet Kit - Depot 5575937
+setManifestid(5575937, "8322973247460141231", 6093)
+addappid(5575938, 1, "5773efd4b8ac8990cacd5f2a570b237a205aca735bb75224feed056a873dd7b8") -- The Sims 4 Walk-In Closet Kit - Depot 5575938
+setManifestid(5575938, "6120160215852109894", 5331)
+-- The Sims 4 Writers Room Kit (AppID: 4938750)
+addappid(4938750) --Dlcname The Sims 4 Writers Room Kit
+addappid(4938750, 1, "de23ee58ac6878d1ed5afc9ee63dc4ceb5dce8c5ce7d82376dfe454dad40cde2") -- The Sims 4 Writers Room Kit - Depot 4938750
+setManifestid(4938750, "7227702972446708542", 34371564)
+addappid(4938751, 1, "a4014ee4dcd8c89e6a6bb83afeb85f43833eacb504d1e0318c6413f0782438f8") -- The Sims 4 Writers Room Kit - Depot 4938751
+setManifestid(4938751, "8117334924777421218", 4949)
+addappid(4938752, 1, "3069a42b2823d553f9aeda4ac2cce750995bccc912583de3370ae7a5601773a4") -- The Sims 4 Writers Room Kit - Depot 4938752
+setManifestid(4938752, "5833983310083846809", 5388)
+addappid(4938753, 1, "b224222fb60712ac37a62b67ad35391b4365e548965d8aa99b4b0d04333a6104") -- The Sims 4 Writers Room Kit - Depot 4938753
+setManifestid(4938753, "4815179724726244827", 5545)
+addappid(4938754, 1, "cec7c05fec33d982a2141fdd744beab445900bf8a912928c5ca4b231ffdde416") -- The Sims 4 Writers Room Kit - Depot 4938754
+setManifestid(4938754, "8631023061111599977", 5528)
+addappid(4938755, 1, "782b4b1be8b1837ecef5a32bf6fc1fa1cf449389f5293c5d84d0f5ae784a9193") -- The Sims 4 Writers Room Kit - Depot 4938755
+setManifestid(4938755, "2931675436338597134", 5894)
+addappid(4938756, 1, "c399cf01738154502e43d40b29fae98a4d03657a5c5d7c0fdf8d5f63678c4b1c") -- The Sims 4 Writers Room Kit - Depot 4938756
+setManifestid(4938756, "7993655375273548310", 5568)
+addappid(4938757, 1, "4a8bb11cf07af76e16272fc00009763c1022357a68c918382cac0c3b561e325c") -- The Sims 4 Writers Room Kit - Depot 4938757
+setManifestid(4938757, "1022529257839282984", 5507)
+addappid(4938758, 1, "a4379d53a105667735d09d05a77cc51d15141cd3195b290e647a7a934f068216") -- The Sims 4 Writers Room Kit - Depot 4938758
+setManifestid(4938758, "4601661554538001107", 5496)
+addappid(4938759, 1, "4308acd6afbb5d3c9ae3fe7cc08c8b82330c12642c68730c01745e42ee214887") -- The Sims 4 Writers Room Kit - Depot 4938759
+setManifestid(4938759, "6498559156699967719", 5969)
+addappid(5575950, 1, "367295c170fde0fa859d9e958f590c061a9f809d553d9cfe10022d64e66c503d") -- The Sims 4 Writers Room Kit - Depot 5575950
+setManifestid(5575950, "163105587160797042", 5806)
+addappid(5575951, 1, "320636d3b31286891a95454c9b652cf3b658cabb087d66411faa0a47b197944e") -- The Sims 4 Writers Room Kit - Depot 5575951
+setManifestid(5575951, "2179847743406090050", 5401)
+addappid(5575952, 1, "015d14bc20259edc408c1d9582782c6911f13e08fa1ee8b2c7bc0eb262e38461") -- The Sims 4 Writers Room Kit - Depot 5575952
+setManifestid(5575952, "4842687413204357814", 5312)
+addappid(5575953, 1, "1ff70b79691ee05d172a81502d0adba59f723631369683cf76a6938aa93ebffa") -- The Sims 4 Writers Room Kit - Depot 5575953
+setManifestid(5575953, "451997969343187001", 5054)
+addappid(5575954, 1, "b534ef50ed7f26a09d4bb0128747517dd7f22aeb68c210ed7af83d98be5f2208") -- The Sims 4 Writers Room Kit - Depot 5575954
+setManifestid(5575954, "1172749480292208064", 5215)
+addappid(5575955, 1, "9fb5b3a4a5261c461a5f9a16c5fc8ed2b57d0b4930380c9b00e4352a13123a7c") -- The Sims 4 Writers Room Kit - Depot 5575955
+setManifestid(5575955, "276480035733201848", 5183)
+addappid(5575956, 1, "b33ea3c2da0cc638913614a3465134814f74db14375ceada1ba7f18276e8cc94") -- The Sims 4 Writers Room Kit - Depot 5575956
+setManifestid(5575956, "339242800351541913", 5239)
+addappid(5575957, 1, "f400a64a512944aa70caafec515f294ea139053498c254954fb009a3fe609543") -- The Sims 4 Writers Room Kit - Depot 5575957
+setManifestid(5575957, "2765015452458623457", 5889)
+addappid(5575958, 1, "d67eadac8377e7b009cbc39f1ebb59862525a191dc9ceab17f69a12177f705a5") -- The Sims 4 Writers Room Kit - Depot 5575958
+setManifestid(5575958, "5122472072697345383", 5281)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(1235765) --Dlcname The Sims 4 Digital Deluxe Upgrade --NoDepot
 addappid(1240380) --Dlcname The Sims 4 - Key --NoDepot
@@ -4341,5 +4439,6 @@ addappid(1271131) --Dlcname The Sims 4 Up All Night --NoDepot
 addappid(1271132) --Dlcname The Sims 4 Awesome Animal Hats --NoDepot
 addappid(1271133) --Dlcname The Sims 4 Life of the Party --NoDepot
 addappid(1622460) --Dlcname The Sims 4 Gnome on the Go Digital Content --NoDepot
+addappid(5296920) --Dlcname The Sims 4 Closets  Writers Room Bundle - 300 Moola --NoDepot
 -- FORCE-ADDED DLCS (BYPASSES ALL VALIDATION)
 addappid(4429590) --Dlcname Lady Bridgerton’s Masquerade Ball Digital Content --NoDepot
