@@ -1,25 +1,25 @@
 -- 1794680's Lua and Manifest Created by Hubcap Manifest
 -- Vampire Survivors
--- Created: October 16, 2026 at 09:17:10 EDT
+-- Created: December 21, 2026 at 12:23:20 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25984009 (public branch)
--- Build Date: October 16, 2026 at 06:30:17 EDT (1792146617)
+-- Build: 27500607 (public branch)
+-- Build Date: December 18, 2026 at 05:00:01 EST (1797588001)
 -- Total Depots: 28
--- Total DLCs: 8
+-- Total DLCs: 8 (1 excluded)
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
 addappid(1794680, 1, "4d6aeb4ef64d8f10cf5cc1e532efa20f212f3ec624394ae50b9c18782332b07e") -- Vampire Survivors
 -- MAIN APP DEPOTS
 addappid(1794681, 1, "a2ae9bd3450da7127b7298a3e66264d71b8413bd7bacd674788ca98df20ee262") -- Vampire Survivors Content
-setManifestid(1794681, "4460541452647837941", 1185884845)
+setManifestid(1794681, "7458664242469875707", 1225776591)
 addappid(1794684, 1, "a9134bad97d12f2af38c1f3fda9df5c1441e987c3931aed6bcbc8a28d76f2ec9") -- Vampire Survivors Mac
-setManifestid(1794684, "5505101475645329500", 1151586191)
+setManifestid(1794684, "4128056700680948229", 1487155005)
 addappid(1794685, 1, "b84475f8ff35397bf450e3fd9e2b62d63058277871f676dcb7fb506c9b89a599") -- Vampire Survivors Linux
-setManifestid(1794685, "1260479946982022557", 1113762756)
+setManifestid(1794685, "1567311646139768066", 1278343245)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 -- DLCS WITH DEDICATED DEPOTS
 -- Vampire Survivors Legacy of the Moonspell (AppID: 2230760)
 addappid(2230760) --Dlcname Vampire Survivors Legacy of the Moonspell
@@ -85,3 +85,6 @@ addappid(4781332, 1, "4974758173f168fd7dd766a8439d057a1109d647bc8ba003a54b788062
 setManifestid(4781332, "4909566786934603274", 0)
 addappid(4781333, 1, "43c9b9c87844f16471874083e1d2ac0fa972c172213fabf609bee970e9b6172c") -- Vampire Survivors Legacy of the Bloodmoon - Depot 4781333
 setManifestid(4781333, "3565143859592918628", 0)
+-- EXCLUDED DLCS:
+-- UNRELEASED DLCS (COMMENTED OUT)
+-- addappid(5241360) -- Vampire Survivors: Final Update (unreleased)
