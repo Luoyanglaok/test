@@ -1,9 +1,9 @@
 -- 2288340's Lua and Manifest Created by Hubcap Manifest
 -- ACE COMBAT 8: WINGS OF THEVE
--- Created: December 21, 2026 at 00:31:35 EST
+-- Created: December 23, 2026 at 23:02:11 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27079173 (public branch)
--- Build Date: December 02, 2026 at 00:02:33 EST (1796187753)
+-- Build: 27524536 (public branch)
+-- Build Date: December 19, 2026 at 00:59:00 EST (1797659940)
 -- Total Depots: 4
 -- Total DLCs: 4
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(2288340, 1, "cc3dd6875451295d13dc811f921b8f261e2187d48519e9359c3ad5d7f3e78173") -- ACE COMBAT 8: WINGS OF THEVE
 -- MAIN APP DEPOTS
 addappid(2288341, 1, "799d2a3b781f1e4eea6083b29675036f73dea0ffd9eaf75bb5645164b63d2afe") -- Depot 2288341
-setManifestid(2288341, "5939586911648743087", 127383111706)
+setManifestid(2288341, "807435781324918240", 127363452885)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "2779919052309208394", 25781643)
