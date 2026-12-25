@@ -1,11 +1,11 @@
 -- 518790's Lua and Manifest Created by Hubcap Manifest
 -- theHunter: Call of the Wild™
--- Created: December 10, 2026 at 10:52:39 EST
+-- Created: December 19, 2026 at 08:37:08 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 27286122 (public branch)
 -- Build Date: December 10, 2026 at 06:21:20 EST (1796901680)
 -- Total Depots: 3
--- Total DLCs: 72
+-- Total DLCs: 75
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
@@ -19,6 +19,9 @@ setManifestid(518792, "1132726285896828619", 2253522522)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
 -- DLCS WITHOUT DEDICATED DEPOTS
+addappid(579670) --Dlcname theHunter Call of the Wild - 7mm Empress Magnum --NoDepot
+addappid(579671) --Dlcname theHunter Call of the Wild - .44 Wild Cat Magnum --NoDepot
+addappid(579672) --Dlcname theHunter Call of the Wild - Gamekeeper 12G --NoDepot
 addappid(602310) --Dlcname theHunter Call of the Wild - Bearclaw Lite CB-60 --NoDepot
 addappid(619790) --Dlcname theHunter Call of the Wild - Facing the Wild 1 --NoDepot
 addappid(622450) --Dlcname theHunter Call of the Wild - Tents  Ground Blinds --NoDepot
