@@ -1,9 +1,9 @@
 -- 1623730's Lua and Manifest Created by Hubcap Manifest
 -- Palworld
--- Created: December 14, 2026 at 22:06:24 EST
+-- Created: December 21, 2026 at 01:28:02 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27199634 (public branch)
--- Build Date: December 07, 2026 at 04:34:22 EST (1796636062)
+-- Build: 27405241 (public branch)
+-- Build Date: December 15, 2026 at 03:09:07 EST (1797322147)
 -- Total Depots: 3
 -- Total DLCs: 0
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(1623730, 1, "214e5bcf1036d2bc62193cf2bc15e148899db0ed4799c3a2c0d41f2490d136f5") -- Palworld
 -- MAIN APP DEPOTS
 addappid(1623731, 1, "7a422988135296505205dd489945d4b17ed7414734dd627744adac84aade7b73") -- Depot 1623731
-setManifestid(1623731, "2829373939657242572", 42348642842)
+setManifestid(1623731, "766293503687565797", 42348640700)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "2779919052309208394", 25781643)
