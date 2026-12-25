@@ -1,23 +1,23 @@
 -- 4570720's Lua and Manifest Created by Hubcap Manifest
 -- DragonSword : Awakening
--- Created: October 27, 2026 at 02:21:18 EDT
+-- Created: December 22, 2026 at 21:13:26 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26210326 (public branch)
--- Build Date: October 26, 2026 at 02:05:42 EDT (1792994742)
+-- Build: 27592856 (public branch)
+-- Build Date: December 22, 2026 at 03:56:23 EST (1797929783)
 -- Total Depots: 5
--- Total DLCs: 23
+-- Total DLCs: 27
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
 addappid(4570720, 1, "1479788b29b18f4924dc12f1ac3c2c7a8afbc734c3b8a5774d4ba64995651725") -- DragonSword : Awakening
 -- MAIN APP DEPOTS
 addappid(4570721, 1, "bcfd9b5aa6729364b267af933d75e064c35ed2dfee9d3529186bed1713221251") -- Depot 4570721
-setManifestid(4570721, "4253539449304710408", 21344490352)
+setManifestid(4570721, "3409741113572231125", 23805388048)
 addappid(4570722, 1, "3061e4e1f78023461c0fb8fdf5e9368efd7b0d77c114546e038ebd6749408ab9") -- Depot 4570722
-setManifestid(4570722, "9012872339808678444", 16207274107)
+setManifestid(4570722, "7242661192619803526", 18292647854)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITH DEDICATED DEPOTS
@@ -48,3 +48,7 @@ addappid(5000050) --Dlcname DragonSword  Awakening - Costume  Moonlight on the N
 addappid(5245420) --Dlcname DragonSword  Awakening - Costume  Blue March Apprentice Uniform --NoDepot
 addappid(5245430) --Dlcname DragonSword  Awakening - Costume  Royal Ceremonial Knight Uniform --NoDepot
 addappid(5245440) --Dlcname DragonSword  Awakening - Costume  Minstrel of the Black Stage --NoDepot
+addappid(5533080) --Dlcname DragonSword  Awakening - Costume  The Bunny Secretarys Secret --NoDepot
+addappid(5533090) --Dlcname DragonSword  Awakening - Costume  Night of the Pink Bunny --NoDepot
+addappid(5533100) --Dlcname DragonSword  Awakening - Costume  The Red Bunnys Misunderstanding --NoDepot
+addappid(5652480) --Dlcname DragonSword  Awakening - Costume  Azure Journey --NoDepot
