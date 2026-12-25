@@ -1,11 +1,11 @@
 -- 3447040's Lua and Manifest Created by Hubcap Manifest
 -- Sora no Kiseki the 1st
--- Created: October 30, 2026 at 07:15:15 EDT
+-- Created: December 19, 2026 at 09:05:24 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 26289760 (public branch)
 -- Build Date: October 29, 2026 at 01:36:34 EDT (1793252194)
 -- Total Depots: 3
--- Total DLCs: 69
+-- Total DLCs: 72
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -15,11 +15,14 @@ addappid(3447041, 1, "1094c51be1905bc44cf99ef97fa418199a8907734568008f95c100371a
 setManifestid(3447041, "4205383569821938879", 30523526368)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(3944910) --Dlcname Sora no Kiseki the 1st - Costume Plushie EstellePlushie Joshua --NoDepot
+addappid(3944950) --Dlcname Sora no Kiseki the 1st - Costume Summer Vacation (Estelle Ver.) --NoDepot
+addappid(3944960) --Dlcname Sora no Kiseki the 1st - Costume Summer Vacation (Joshua Ver.) --NoDepot
+addappid(3944970) --Dlcname Sora no Kiseki the 1st - Costume NEO Bracer --NoDepot
 addappid(3944980) --Dlcname Sora no Kiseki the 1st - Estelle  Joshua Swimwear Pure Resort --NoDepot
 addappid(3944990) --Dlcname Sora no Kiseki the 1st - Jenis Royal Academy Uniform Set --NoDepot
 addappid(3945000) --Dlcname Sora no Kiseki the 1st - Matching Diner Costume Set Fine Red Diner Vol.1 --NoDepot
