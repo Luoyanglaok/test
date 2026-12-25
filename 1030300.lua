@@ -1,9 +1,9 @@
 -- 1030300's Lua and Manifest Created by Hubcap Manifest
 -- Hollow Knight: Silksong
--- Created: December 14, 2026 at 04:02:42 EST
+-- Created: December 22, 2026 at 23:07:28 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27374781 (public branch)
--- Build Date: December 14, 2026 at 03:10:54 EST (1797235854)
+-- Build: 27590378 (public branch)
+-- Build Date: December 22, 2026 at 01:20:28 EST (1797920428)
 -- Total Depots: 3
 -- Total DLCs: 0
 
@@ -11,8 +11,8 @@
 addappid(1030300, 1, "a33af0e3d40507ddbcce0f87bd8647020d74f5775c60c5f57833c78d1d0be546") -- Hollow Knight: Silksong
 -- MAIN APP DEPOTS
 addappid(1030301, 1, "f4a253f96969f93b8a9392cddf6f1b779886ea10a160e7ca148b92bae09abd28") -- Depot 1030301
-setManifestid(1030301, "4033735316305741010", 9870488007)
+setManifestid(1030301, "1359519868171304170", 9870674717)
 addappid(1030302, 1, "bc736fb6e74601f627b4890559822b4b8e786e36e949b881dcd25419e8a15e9e") -- Depot 1030302
-setManifestid(1030302, "3003384247926749078", 9923782359)
+setManifestid(1030302, "6133603545046904024", 9923968685)
 addappid(1030303, 1, "ea761f41bd28ae29fd22375e81702eadc64796099fd9dcf01ea2a190536cc7c3") -- Depot 1030303
-setManifestid(1030303, "1575374219702122671", 9890530707)
+setManifestid(1030303, "6884175362890901587", 9890717049)
