@@ -18,7 +18,6 @@ addappid(4439280) --Dlcname Forza Horizon 6 Time Attack Car Pack
 addtoken(4439280, "4638210807385755524")
 addappid(4439290) --Dlcname Forza Horizon 6 Italian Passion Car Pack
 addtoken(4439290, "7027096395897994901")
-addappid(4439300) --Dlcname Forza Horizon 6 Ferrari J50
 addappid(4439750) --Dlcname Forza Horizon 6 Treasure Map
 addappid(4439790) --Dlcname Forza Horizon 6 Car Pass
 addtoken(4439790, "17274680636771417474")
@@ -37,7 +36,6 @@ addappid(4444150) --Dlcname Forza Horizon 6 1962 Peel P50 Trolli Edition
 addappid(4520350) --Dlcname Forza Horizon 6 Expansions Bundle
 addtoken(4520350, "7048682700970800609")
 addappid(4520360) --Dlcname Forza Horizon 6 Premium Upgrade
-addappid(4562050) --Dlcname Forza Horizon 6 Crunchyroll Voucher
 addappid(4610350) --Dlcname Forza Horizon 6 1998 Nissan Skyline GT-R 40th Anniversary
 addappid(4797330) --Dlcname Forza Horizon 6 1972 Honda Z GT
 addappid(4797340) --Dlcname Forza Horizon 6 1972 Nissan Patrol
