@@ -3,9 +3,10 @@
 --Gamename Angel Legion
 addappid(1333350, 1, "a64efaab25858ce9dc4b9bd628debfbe543d97780bb0d9a4bfc77f02ee6e08f8") --Mainappid Angel Legion
 addappid(1333351, 1, "d261f1c5fd56aa71f668d873476793628c85f826b79dde306c3375a96d51f610") --Main Windows Depot Angel Legion
-setManifestid(1333351, "7364285921515749276", 5243094272)
+setManifestid(1333351, "3813793387444302713", 5325244432)
 addappid(1333352, 1, "2b212d2a86cc889645c7da7359add44dfc65cf493fb9f30ade3fc3a7cb95240f") --Main Macos Depot Angel Legion
-setManifestid(1333352, "4794582836249840530", 5249577440)
+setManifestid(1333352, "2784504032728601075", 5582840032)
+addappid(1541930) --Dlcname 天使军团-Angel Legion-DLC 异域风情
 addappid(1568990) --Dlcname 天使军团-Angel Legion-DLC 纯情喵咪
 addappid(1568991) --Dlcname 天使军团-Angel Legion-DLC 东方比基尼
 addappid(1568992) --Dlcname 天使军团-Angel Legion-DLC 诱惑女仆（白、粉）
@@ -399,6 +400,11 @@ addappid(5439450) --Dlcname Angel Legion-DLC Starlit Veil Dance (Pink)
 addappid(5601610) --Dlcname Angel Legion-DLC Street Spotlight F
 addappid(5602020) --Dlcname Angel Legion-DLC Elegant Stewardess (White)
 addappid(5602030) --Dlcname Angel Legion-DLC Sea Breeze Heartbeat F
+addappid(5602040) --Dlcname Angel Legion-DLC Chroma Silhouette (Deep Blue)
 addappid(5602050) --Dlcname Angel Legion-DLC Banquet Star (Pink)
---Missing Dlcs
---Dlcname 天使军团-Angel Legion-DLC 异域风情
+addappid(5602090) --Dlcname Angel Legion-DLC Banquet Star (Green)
+addappid(5602100) --Dlcname Angel Legion-DLC Off-Shoulder Sweater (Deep Blue)
+addappid(5602120) --Dlcname Angel Legion-DLC Starlit Veil Dance (Green)
+addappid(5835650) --Dlcname Angel Legion-DLC Sexy Beach A
+addappid(5835660) --Dlcname Angel Legion-DLC Sexy Beach B
+addappid(5835670) --Dlcname Angel Legion-DLC Sexy Beach C
