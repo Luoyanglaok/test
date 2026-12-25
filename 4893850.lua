@@ -1,9 +1,9 @@
 -- 4893850's Lua and Manifest Created by Hubcap Manifest
 -- The Serena Villa Files
--- Created: December 16, 2026 at 20:44:36 EST
+-- Created: December 24, 2026 at 23:03:10 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27399869 (public branch)
--- Build Date: December 14, 2026 at 21:50:47 EST (1797303047)
+-- Build: 27643870 (public branch)
+-- Build Date: December 24, 2026 at 00:57:00 EST (1798091820)
 -- Total Depots: 7
 -- Total DLCs: 5
 
@@ -11,7 +11,7 @@
 addappid(4893850) -- The Serena Villa Files
 -- MAIN APP DEPOTS
 addappid(4893851, 1, "d1625f88aa4bb6c45a7c523a183fc51fc547e44081160b56cf97d4ef0bae4d53") -- Depot 4893851
-setManifestid(4893851, "4825314012338365640", 53548125598)
+setManifestid(4893851, "6002000388638895302", 53563147004)
 addappid(4893852, 1, "543c67a5085de69fbd60d0efc8a2bd47baca67232e68df5e84428e12df5f0a37") -- Depot 4893852
 setManifestid(4893852, "4286466306066339850", 53535862545)
 -- DLCS WITH DEDICATED DEPOTS
