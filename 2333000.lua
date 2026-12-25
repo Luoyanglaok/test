@@ -1,9 +1,9 @@
 -- 2333000's Lua and Manifest Created by Hubcap Manifest
 -- Silver Pines
--- Created: November 06, 2026 at 12:00:48 EST
+-- Created: December 17, 2026 at 06:57:12 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26489514 (public branch)
--- Build Date: November 06, 2026 at 11:30:17 EST (1793982617)
+-- Build: 27470357 (public branch)
+-- Build Date: December 17, 2026 at 05:55:29 EST (1797504929)
 -- Total Depots: 2
 -- Total DLCs: 1
 
@@ -11,7 +11,7 @@
 addappid(2333000) -- Silver Pines
 -- MAIN APP DEPOTS
 addappid(2333001, 1, "aed805bf1a8e2e54edd25436fa4d2144e3dd02ce5c0360f2baa9d9b67c7ac95b") -- Depot 2333001
-setManifestid(2333001, "7642143874526224503", 4003630298)
+setManifestid(2333001, "4031031075994925597", 4528517914)
 -- DLCS WITH DEDICATED DEPOTS
 -- Silver Pines - Artbook (AppID: 4677930)
 addappid(4677930) --Dlcname Silver Pines - Artbook
