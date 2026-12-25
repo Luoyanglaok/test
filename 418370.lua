@@ -18,17 +18,14 @@ setManifestid(530590, "2821452161378484140", 14896544)
 addtoken(530591, "14219514274219578439")
 addappid(530591, 1, "07761afe199d8438ba8b139f36a92a934b8bf18de5c222eede9a0877a1d2f8bc") --Dlcname Survival Pack B
 setManifestid(530591, "8099799231745351555", 14750864)
---Dlcname Survival Pack C
 addtoken(530592, "137849144737045535")
-addappid(530592, 1, "b877d348297442a4a20326c8eb10445ac7061410396c429e453ef38a1666fb68") --Dlcname Survival Pack C
+addappid(530592, 1, "b877d348297442a4a20326c8eb10445ac7061410396c429e453ef38a1666fb68") --Dlcname AppID 530592
 setManifestid(530592, "5193083539346488075", 14893200)
---Dlcname Survival Pack D
 addtoken(530593, "9657228074130537484")
-addappid(530593, 1, "6bb179b124231858379b4cb30cf3c12e446e00b432632152e3f17a0352912f2b") --Dlcname Survival Pack D
+addappid(530593, 1, "6bb179b124231858379b4cb30cf3c12e446e00b432632152e3f17a0352912f2b") --Dlcname AppID 530593
 setManifestid(530593, "9195877253828425260", 15725984)
---Dlcname Survival Pack E
 addtoken(530594, "3083774502530847806")
-addappid(530594, 1, "f40098295d34d0d2f2522b04dbd43268de116800d0a6b43d5b8a26e9db50c5d5") --Dlcname Survival Pack E
+addappid(530594, 1, "f40098295d34d0d2f2522b04dbd43268de116800d0a6b43d5b8a26e9db50c5d5") --Dlcname AppID 530594
 setManifestid(530594, "6472280222538517211", 14356512)
 --Dlcname A Coin & Hard Mode
 addappid(530595, 1, "f532e1f9272faaca708b0d54b4aa86b9b5bfccfb61c1376c6e984e2be6cdee4f") --Dlcname A Coin & Hard Mode
@@ -92,6 +89,3 @@ setManifestid(228986, "8782296191957114623", 23045488)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228990, "1829726630299308803", 100658080)
 addappid(540340) --Dlcname Resident Evil 7 - Season Pass
-addappid(584960) --Dlcname RESIDENT EVIL 7 biohazard - Original Soundtrack (FLAC)
---Missing Dlcs
---Dlcname Survival Pack Special Set
