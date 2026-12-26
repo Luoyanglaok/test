@@ -1,9 +1,9 @@
 -- 1295660's Lua and Manifest Created by Hubcap Manifest
 -- Sid Meier's Civilization VII
--- Created: November 10, 2026 at 13:13:56 EST
+-- Created: November 19, 2026 at 17:02:14 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26334429 (public branch)
--- Build Date: October 30, 2026 at 17:13:24 EDT (1793394804)
+-- Build: 26660673 (public branch)
+-- Build Date: November 13, 2026 at 22:24:21 EST (1794626661)
 -- Total Depots: 6
 -- Total DLCs: 48 (1 excluded)
 -- Shared Depots: 1
@@ -13,15 +13,15 @@ addappid(1295660, 1, "f23c385f4f13e1385d24f0f6033c70e9dd9fbbbbc955227df88693a31d
 addtoken(1295660, "16771268434109846988")
 -- MAIN APP DEPOTS
 addappid(1295661, 1, "59cf929fe0be7af1bba7498247138b359bcc8141d6921f65f06f5d3c4e604430") -- Depot 1295661
-setManifestid(1295661, "290726127021343374", 24646259974)
+setManifestid(1295661, "1775923482240641748", 24662706752)
 addappid(1295662, 1, "2d91bb0ac40f79f21d133921c8092cee1bbc5622c1e429d5d5e65a5543a440eb") -- Depot 1295662
-setManifestid(1295662, "2663344387647023051", 2009374724)
+setManifestid(1295662, "8192454339750216673", 2035717628)
 addappid(1295663, 1, "129446ed0c86a3cecf211aca2aca7c0ef0b14248fe2e7229afb79e90f2b07531") -- Depot 1295663
-setManifestid(1295663, "8924746218546169554", 32674614277)
+setManifestid(1295663, "3723919332522185244", 32699741999)
 addappid(1295665, 1, "ad00cf603a7538a190b6f7e523a9f9b1ff48759aacb39f2b35a70c5302fcef37") -- Depot 1295665
-setManifestid(1295665, "3244795032300386126", 311212484)
+setManifestid(1295665, "8943544896179910809", 311019228)
 addappid(1295666, 1, "68e1686bc8f5a23173a86f6a5c3fb61ae2714081bf956976f7f837a1f03a9779") -- Depot 1295666
-setManifestid(1295666, "8874033874154583370", 31996316380)
+setManifestid(1295666, "7855927681991689249", 32020683286)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
