@@ -3,4 +3,4 @@
 --Gamename Moon Sweepers
 addappid(5335510) --Mainappid Moon Sweepers
 addappid(5335511, 1, "b18bb1bf8efc42b436bf04149ef7b8493bdffdb8e478370ee192665a27146d4f") --Main Windows/Linux Depot Moon Sweepers
-setManifestid(5335511, "1704877408561439609", 540141040)
+setManifestid(5335511, "8197053012432713040", 733946480)
