@@ -1,0 +1,20 @@
+-- 4997090's Lua and Manifest Created by Hubcap Manifest
+-- KEMONO SCHOOL DAYS
+-- Created: December 26, 2026 at 01:37:23 EST
+-- Website: https://hubcapmanifest.com/
+-- Build: 26502112 (public branch)
+-- Build Date: November 07, 2026 at 01:52:08 EST (1794034328)
+-- Total Depots: 4
+-- Total DLCs: 0
+
+-- MAIN APPLICATION
+addappid(4997090) -- KEMONO SCHOOL DAYS
+-- MAIN APP DEPOTS
+addappid(4997091, 1, "870c0f9aea05d72031e1a308e94755015e51037d40b5ec238d416f452c03f64f") -- Depot 4997091
+setManifestid(4997091, "2197628880155593268", 587178859)
+addappid(4997092, 1, "9738265d7b83f446c0475f63f8c9c1873ca953d3df6f8b0e0880f217af3446fa") -- Depot 4997092
+setManifestid(4997092, "448405041354184544", 587165779)
+addappid(4997093, 1, "7e295f493248d0de9f93f3b6093a7c9d0ddb184c9f9676fc294a25adb2776a0d") -- Depot 4997093
+setManifestid(4997093, "3632093191954041207", 587149377)
+addappid(4997094, 1, "87f60b8cf91befa1c361ce7df197443b2964ab8d07932293cca1d31b3d5c815c") -- Depot 4997094
+setManifestid(4997094, "2518695947380509744", 587250681)
