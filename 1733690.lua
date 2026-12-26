@@ -1,9 +1,9 @@
 -- 1733690's Lua and Manifest Created by Hubcap Manifest
 -- Mandate Order
--- Created: December 17, 2026 at 11:34:33 EST
+-- Created: December 26, 2026 at 03:05:30 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27472407 (public branch)
--- Build Date: December 17, 2026 at 07:22:55 EST (1797510175)
+-- Build: 27676649 (public branch)
+-- Build Date: December 25, 2026 at 14:32:05 EST (1798227125)
 -- Total Depots: 5
 -- Total DLCs: 0
 -- Shared Depots: 4
@@ -13,7 +13,7 @@ addappid(1733690) -- Mandate Order
 addtoken(1733690, "12179485395462989180")
 -- MAIN APP DEPOTS
 addappid(1733691, 1, "63fd390e7dee4070c4502e1d6108ecf41ec357c93839d7e9399b9bd0c6e67470") -- Depot 1733691
-setManifestid(1733691, "6894869381153149091", 14266544571)
+setManifestid(1733691, "3499366875611965249", 15316127748)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
