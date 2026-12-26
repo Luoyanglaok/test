@@ -1,18 +1,18 @@
 -- 2852190's Lua and Manifest Created by Hubcap Manifest
 -- Monster Hunter Stories 3: Twisted Reflection
--- Created: September 20, 2026 at 02:19:55 EDT
+-- Created: November 28, 2026 at 00:42:39 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 24016036 (public branch)
--- Build Date: July 02, 2026 at 03:31:27 EDT (1782977487)
--- Total Depots: 31
--- Total DLCs: 29
+-- Build: 24872685 (public branch)
+-- Build Date: August 21, 2026 at 19:30:14 EDT (1787355014)
+-- Total Depots: 32
+-- Total DLCs: 30
 -- Shared Depots: 1
 
 -- MAIN APPLICATION
 addappid(2852190, 1, "787c31aa0484811d8e5dedc92eb126f7b09ba686c105c57158bcf06beb46e03f") -- Monster Hunter Stories 3: Twisted Reflection
 -- MAIN APP DEPOTS
 addappid(2852191, 1, "d9ab76ecfa885be755b04a902f6949a0ee65ed60942bda0caeea1cb8832f65cf") -- Depot 2852191
-setManifestid(2852191, "6158104409197440181", 40362324503)
+setManifestid(2852191, "6850599720347896148", 40398339487)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
 setManifestid(228989, "5753583882400741046", 25674515)
@@ -97,17 +97,17 @@ setManifestid(3581480, "7764411618427858643", 23110838)
 addappid(3872750) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Crystalline Ornament
 addappid(3872750, 1, "99291b2fd491c4bfc5d77d61237974ccb2cea8b1768f9664d5ec44cfe71e5161") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Crystalline Ornament - Depot 3872750
 setManifestid(3872750, "3294195697823073321", 6631341)
--- Accessory Square-Framed Glasses (AppID: 3879360)
-addappid(3879360) --Dlcname Accessory Square-Framed Glasses
-addappid(3879360, 1, "723fb6344fb84d8a3fac559c578182a09d5b65956eb5cb578b2e9f0094c3cb62") -- Accessory Square-Framed Glasses - Depot 3879360
+-- Monster Hunter Stories 3 Twisted Reflection - Accessory Square-Framed Glasses (AppID: 3879360)
+addappid(3879360) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Square-Framed Glasses
+addappid(3879360, 1, "723fb6344fb84d8a3fac559c578182a09d5b65956eb5cb578b2e9f0094c3cb62") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Square-Framed Glasses - Depot 3879360
 setManifestid(3879360, "5572507035609083706", 1310648)
 -- Monster Hunter Stories 3 Twisted Reflection - Accessory Pearl Earrings (AppID: 3879370)
 addappid(3879370) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Pearl Earrings
 addappid(3879370, 1, "08972fb6b7cf121e1fcf663996d010a299888ee70c547ac806821cf31ad4b088") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Pearl Earrings - Depot 3879370
 setManifestid(3879370, "3533586002260635852", 1150816)
--- Accessory Pom-Pom Earrings (AppID: 3879380)
-addappid(3879380) --Dlcname Accessory Pom-Pom Earrings
-addappid(3879380, 1, "9cc00e11fdaab23c845e9ccfee48a996421bd2fab4647a5fd9acc6fe7335a5c5") -- Accessory Pom-Pom Earrings - Depot 3879380
+-- Monster Hunter Stories 3 Twisted Reflection - Accessory Pom-Pom Earrings (AppID: 3879380)
+addappid(3879380) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Pom-Pom Earrings
+addappid(3879380, 1, "9cc00e11fdaab23c845e9ccfee48a996421bd2fab4647a5fd9acc6fe7335a5c5") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Pom-Pom Earrings - Depot 3879380
 setManifestid(3879380, "3600498023744702612", 1229953)
 -- Monster Hunter Stories 3 Twisted Reflection - Accessory Royal Monocle (AppID: 3879390)
 addappid(3879390) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Royal Monocle
@@ -121,6 +121,10 @@ setManifestid(3879400, "6273590793040211798", 7294507)
 addappid(3879410) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Fang Talisman
 addappid(3879410, 1, "6228d3dad1c231156c712832ab5ca24a10a266d4cccb7f051ae445c4d2776d0d") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Fang Talisman - Depot 3879410
 setManifestid(3879410, "3541962698066773047", 6434177)
+-- Monster Hunter Stories 3 Twisted Reflection - Accessory Elegant Earring (AppID: 3879420)
+addappid(3879420) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Elegant Earring
+addappid(3879420, 1, "169ed20b7a02860692cd2fc2e70c577acc989ed6d5a154dee69fe7998501bb87") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Elegant Earring - Depot 3879420
+setManifestid(3879420, "6330100364349058577", 2223614)
 -- Monster Hunter Stories 3 Twisted Reflection - Accessory Protective Band (AppID: 3879430)
 addappid(3879430) --Dlcname Monster Hunter Stories 3 Twisted Reflection - Accessory Protective Band
 addappid(3879430, 1, "ae426b4a5d9bfecf5bdd516fb6f8a19e0a2baf24f7c04e583a15f33b3667d4f3") -- Monster Hunter Stories 3 Twisted Reflection - Accessory Protective Band - Depot 3879430
