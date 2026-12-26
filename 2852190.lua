@@ -92,6 +92,6 @@ setManifestid(4007520, "5191904910392251962", 499086016)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228989, "2779919052309208394", 25230608)
 --Missing Dlcs
---Dlcname Monster Hunter Stories 3: Twisted Reflection - Accessory: Square-Framed Glasses
---Dlcname Monster Hunter Stories 3: Twisted Reflection - Accessory: Elegant Earring
 --Dlcname Monster Hunter Stories 3: Twisted Reflection Original Soundtrack
+addappid(3879360) --Dlcname Monster Hunter Stories 3: Twisted Reflection - Accessory: Square-Framed Glasses
+addappid(3879420) --Dlcname Monster Hunter Stories 3: Twisted Reflection - Accessory: Elegant Earring
