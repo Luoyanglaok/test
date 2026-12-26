@@ -11,4 +11,4 @@ setManifestid(4173830, "6742564778197930674", 379418144)
 addappid(4229450, 1, "16aa57f7dc9215729cb0f06b7ff0a79b2af2fa0f0ec0bdfc0dad2ca3f14ea84c") --Dlcname PowerWash Simulator 2 - STAR WARS Pack
 setManifestid(4229450, "2248270839385060343", 1580424400)
 --Missing Dlcs
---Dlcname PowerWash Simulator 2 - Barbie™ Pack
+addappid(4556380) --Dlcname PowerWash Simulator 2 - Barbie™ Pack
