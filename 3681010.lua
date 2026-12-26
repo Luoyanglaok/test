@@ -1,9 +1,9 @@
 -- 3681010's Lua and Manifest Created by Hubcap Manifest
 -- Nioh 3
--- Created: December 17, 2026 at 22:00:12 EST
+-- Created: December 25, 2026 at 02:47:27 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27435997 (public branch)
--- Build Date: December 16, 2026 at 03:06:50 EST (1797408410)
+-- Build: 27649325 (public branch)
+-- Build Date: December 24, 2026 at 06:48:27 EST (1798112907)
 -- Total Depots: 4
 -- Total DLCs: 12
 -- Shared Depots: 1
@@ -12,7 +12,7 @@
 addappid(3681010, 1, "accea0016c6c5df7d031a08df7a460e90673b8da5c7cfb57432bb7e962893897") -- Nioh 3
 -- MAIN APP DEPOTS
 addappid(3681011, 1, "1c16eb875f0bd40521cc0ddb2ff4eb5772f0b1976252122abc5f9a09ddaaf995") -- Depot 3681011
-setManifestid(3681011, "9160960558794738062", 150976890237)
+setManifestid(3681011, "5413721922163313491", 150976916861)
 addappid(3681012, 1, "b7bbd78bac448c4d49e1373da25413b0d4cd06a418cd429a4d89dc9da6a9bfe8") -- Depot 3681012
 setManifestid(3681012, "2784576299370497423", 319584)
 addappid(3681013, 1, "b97a4048032dc27c3cf1c6887e6069b0f0d51da2c352c671278b00eb4423de35") -- Depot 3681013
