@@ -1,18 +1,18 @@
 -- 218620's Lua and Manifest Created by Hubcap Manifest
 -- PAYDAY 2
--- Created: September 25, 2026 at 14:49:03 EDT
+-- Created: December 19, 2026 at 10:04:58 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 25506656 (public branch)
--- Build Date: September 24, 2026 at 09:39:24 EDT (1790257164)
+-- Build: 27529599 (public branch)
+-- Build Date: December 19, 2026 at 07:43:48 EST (1797684228)
 -- Total Depots: 18
--- Total DLCs: 137
+-- Total DLCs: 138
 -- Shared Depots: 4
 
 -- MAIN APPLICATION
 addappid(218620, 1, "b005cdff158b60e65c0c26498b91d145f8e68cfc09c793ba62716d87c1a4369e") -- PAYDAY 2
 -- MAIN APP DEPOTS
 addappid(218621, 1, "2d0de203756909d9b2b65506594648ce773a0428741fcae5208616bd9c79d3ea") -- Base
-setManifestid(218621, "9162122180676488107", 34082337458)
+setManifestid(218621, "7723049879528270977", 34181382797)
 addappid(218623, 1, "125afa058982488c55e77fc1ed4e1a4f160786f8383db3db5ed5510d760611b6") -- Russian
 setManifestid(218623, "7700458186423454139", 0)
 addappid(218624, 1, "deab327ada094059df67910f69c19cfffeb79aff089df65433f1760ad23bf639") -- Dutch
@@ -29,18 +29,20 @@ addappid(218629, 1, "26cbf329bd73db8f9e7beefe23857b1e0c76b3aef5d3e9e4e6b5b3f31be
 setManifestid(218629, "6307434253818453593", 1352)
 addappid(218631, 1, "1c394d148b286577ab96453164cb03ded6619ccfad3da0f01aac23d71302d1e2") -- Simplified Chinese
 setManifestid(218631, "2916203722723946867", 1352)
-addappid(218630, 1, "80aa89abaa061beb1ccf5cb5f1ab79eb7cf11f79c2767f5477e2ae92675f9e55") -- PAYDAY 2: Career Criminal Content Depot
-setManifestid(218630, "5536271309787494781", 0)
 -- SHARED DEPOTS (from other apps)
 addappid(228984, 1, "df7df98d3134f5e0009d5ebcaaf3bbb91ea2f7cbad81a37a9d16bc1835f57068") -- VC 2012 Redist (Shared from App 228980)
 setManifestid(228984, "2547553897526095397", 13742505)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 addappid(229031, 1, "98d01f1eaa90ae08f978994e043bcbbf1f23fc72a325528ca7d722c827c0eb54") -- PhysX System Software 9.12.1031 (Shared from App 228980)
 setManifestid(229031, "7746630274301172884", 26729083)
 -- DLCS WITH DEDICATED DEPOTS
+-- PAYDAY 2 Career Criminal Content (AppID: 218630)
+addappid(218630) --Dlcname PAYDAY 2 Career Criminal Content
+addappid(218630, 1, "80aa89abaa061beb1ccf5cb5f1ab79eb7cf11f79c2767f5477e2ae92675f9e55") -- PAYDAY 2 Career Criminal Content - PAYDAY 2: Career Criminal Content Depot
+setManifestid(218630, "5536271309787494781", 0)
 -- PAYDAY 2 The Official Soundtrack (AppID: 254260)
 addappid(254260) --Dlcname PAYDAY 2 The Official Soundtrack
 addappid(254260, 1, "685f9ea20bba151bc1afd38d564fbeb79714127d8860e6e3709b42597942586e") -- PAYDAY 2 The Official Soundtrack - PAYDAY 2 Soundtrack (254260) Depot
