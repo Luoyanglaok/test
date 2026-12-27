@@ -1,9 +1,9 @@
 -- 2357570's Lua and Manifest Created by Hubcap Manifest
 -- Overwatch®
--- Created: December 08, 2026 at 16:10:53 EST
+-- Created: December 18, 2026 at 19:10:14 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26959007 (public branch)
--- Build Date: November 26, 2026 at 17:05:22 EST (1795730722)
+-- Build: 27321807 (public branch)
+-- Build Date: December 11, 2026 at 11:20:19 EST (1797006019)
 -- Total Depots: 17
 -- Total DLCs: 71
 
@@ -11,7 +11,7 @@
 addappid(2357570, 1, "baa66da75a894da3328c6e2a1fe5d01a980e016001bffe2753e04ec81ae4e8ba") -- Overwatch®
 -- MAIN APP DEPOTS
 addappid(2357571, 1, "9aceefd997458ce3f273f21e60d2859c34098efaab9650f9a2496ba845284dfc") -- Depot 2357571
-setManifestid(2357571, "8579855647974374636", 85761940379)
+setManifestid(2357571, "2303868247088699859", 85776619530)
 addappid(2357572, 1, "027d6fdfe9cfcf0517776f8eaef6daa4456b7736492196a9413dc92b0f3dd3b5") -- Depot 2357572
 setManifestid(2357572, "3768709771916711912", 1415316909)
 addappid(2357573, 1, "dcb477c8eb68b6a67f5f165f64d15359098c232a02da45fd33d31f131134edd9") -- Depot 2357573
@@ -43,7 +43,7 @@ setManifestid(2437286, "8898599063443214684", 1415317397)
 addappid(2437287, 1, "1c868a41bb55eeed2f1d3987bcc0a036d507855aff0c68e0c1e09375d01f1a00") -- Depot 2437287
 setManifestid(2437287, "2623068624580267333", 1415317185)
 addappid(2437288, 1, "f7d2f55ca1724c78a7c8703d21ea4fafa1bdc2bfc7f04a206d1f040536d6b3fa") -- Depot 2437288
-setManifestid(2437288, "4183838994828669547", 637031279)
+setManifestid(2437288, "3308486166242446566", 637695611)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(2437280) --Dlcname Overwatch - Invasion Bundle --NoDepot
 addappid(2443730) --Dlcname Overwatch 2 - Invasion Ultimate Bundle --NoDepot
