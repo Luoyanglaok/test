@@ -1,9 +1,9 @@
 -- 250900's Lua and Manifest Created by Hubcap Manifest
 -- The Binding of Isaac: Rebirth
--- Created: September 19, 2026 at 00:51:50 EDT
+-- Created: December 25, 2026 at 01:27:35 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 22878971 (public branch)
--- Build Date: April 20, 2026 at 22:41:33 EDT (1776739293)
+-- Build: 27665785 (public branch)
+-- Build Date: December 25, 2026 at 00:36:46 EST (1798177006)
 -- Total Depots: 12
 -- Total DLCs: 4
 -- Shared Depots: 1
@@ -44,6 +44,6 @@ setManifestid(250911, "7652847940910762229", 655313480)
 -- The Binding of Isaac Repentance (AppID: 3353470)
 addappid(3353470) --Dlcname The Binding of Isaac Repentance
 addappid(3353471, 1, "b1b260b7116c50497bfe54b1df79bc30dbca77c3d8d7d2698f96657fdb2829e8") -- The Binding of Isaac Repentance - Depot 3353471
-setManifestid(3353471, "229910742625134068", 763003388)
+setManifestid(3353471, "4779309118783681096", 794157667)
 -- EMPTY DEPOTS (no content on any branch)
 -- addappid(401920) -- Depot 401920 (empty depot)
