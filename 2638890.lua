@@ -46,6 +46,9 @@ setManifestid(3935730, "916022852999675622", 22618288)
 --Dlcname Onimusha: WotS - Outfit for Musashi: Red Armor
 addappid(3935740, 1, "4bba0113b4c1ddfc79e5542a436219348d5e10d3f10be5db38b69c0bb2aca625") --Dlcname Onimusha: WotS - Outfit for Musashi: Red Armor
 setManifestid(3935740, "5614209616409865935", 86939840)
+--Dlcname Onimusha: WotS - Outfit for Musashi: Oni Heavy Armor
+addappid(3935750, 1, "d02c04720274b64dd726b1b2f25e53fe33ff83726808c11f880ea1e626eb8a3f") --Dlcname Onimusha: WotS - Outfit for Musashi: Oni Heavy Armor
+setManifestid(3935750, "8533343859187927331", 103174624)
 --Dlcname Onimusha: WotS - Oni Gauntlet: Crimson Lotus
 addappid(3935760, 1, "463bb96fe33c8de4118c782c9d13955e0e0ce00e7add9efe942ed8233d58b6e0") --Dlcname Onimusha: WotS - Oni Gauntlet: Crimson Lotus
 setManifestid(3935760, "457899910034771138", 21791328)
@@ -76,6 +79,12 @@ setManifestid(3935850, "6864373056384121676", 91369696)
 --Dlcname Onimusha: WotS - Materials Pack: Red Souls I
 addappid(3935880, 1, "9dd129eb50fbfced37a7a85d8af63228eb7e33170d9637ecfb72da05cf087497") --Dlcname Onimusha: WotS - Materials Pack: Red Souls I
 setManifestid(3935880, "8349835451433793566", 992)
+--Dlcname Onimusha: WotS - Materials Pack: Offerings I
+addappid(3935920, 1, "f6c7687f50edc48759f91c1813c89edbcc93507f70c9dcc74d4f6090c0c9f67b") --Dlcname Onimusha: WotS - Materials Pack: Offerings I
+setManifestid(3935920, "5157358855684466589", 1024)
+--Dlcname Onimusha: WotS - Materials Pack: Enhancements I
+addappid(3935970, 1, "de30fad3137eb8143f4dc9a3b353082dfe0146e50545e50a982a41e7bd7af70d") --Dlcname Onimusha: WotS - Materials Pack: Enhancements I
+setManifestid(3935970, "6012162681256043805", 992)
 --Dlcname Onimusha: WotS - In-Game Mini Digital Soundtrack
 addappid(3936020, 1, "6d68fa8fc4c1743ef07f48eedaba7e6ab457fbb586dad87a5a93dfeabff8a7cc") --Dlcname Onimusha: WotS - In-Game Mini Digital Soundtrack
 setManifestid(3936020, "4059330835345272885", 22674400)
@@ -87,11 +96,8 @@ addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74
 setManifestid(228988, "6645201662696499616", 22411856)
 --Missing Dlcs
 --Dlcname Onimusha: Way of the Sword Original Sound Track
-addappid(3935750) --Dlcname Onimusha: WotS - Outfit for Musashi: Oni Heavy Armor
 addappid(3935860) --Dlcname Onimusha: WotS - Materials Pack: Personal Effects I
 addappid(3935890) --Dlcname Onimusha: WotS - Materials Pack: Red Souls II
 addappid(3935900) --Dlcname Onimusha: WotS - Materials Pack: Red Souls III
-addappid(3935920) --Dlcname Onimusha: WotS - Materials Pack: Offerings I
 addappid(3935930) --Dlcname Onimusha: WotS - Materials Pack: Offerings II
-addappid(3935970) --Dlcname Onimusha: WotS - Materials Pack: Enhancements I
 addappid(3935990) --Dlcname Onimusha: WotS - Materials Pack: Enhancements III
