@@ -27,9 +27,9 @@ addappid(533504, 1, "5cfb7c534d8154a04622b21e0fd86b6f43338f9bbf96e42ff7e32d23a21
 setManifestid(533504, "4730013291139588863", 5920)
 addappid(533513, 1, "25c9aa2d1ad239ea2f131216fb0917f5ab8005af6ea35a468a4dfabee16fc1ee") --Dlc Macos Depot Sid Meier's Civilization® VI: Aztec Civilization Pack
 setManifestid(533513, "4883015003824094634", 5920)
---Dlcname Sid Meier's Civilization® VI: 25th Anniversary Soundtrack
+--Dlcname AppID 512031
 addtoken(512031, "7126022563837032702")
-addappid(512031, 1, "bf4e034745cadce7e2deadbe49f0295fabda3bb4d53cb81245dedd8b4f864932") --Dlcname Sid Meier's Civilization® VI: 25th Anniversary Soundtrack
+addappid(512031, 1, "bf4e034745cadce7e2deadbe49f0295fabda3bb4d53cb81245dedd8b4f864932") --Dlcname AppID 512031
 setManifestid(512031, "935919882264911440", 1091683616)
 --Dlcname Sid Meier's Civilization® VI: Vikings Scenario Pack
 addappid(512032, 1, "96db6adf9acfd23efac126a1b390566ce3d60c9383c8a12277a3364a0c9825b3") --Dlcname Sid Meier's Civilization® VI: Vikings Scenario Pack
