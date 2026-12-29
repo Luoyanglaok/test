@@ -1,6 +1,6 @@
 -- 271590's Lua and Manifest Created by Hubcap Manifest
 -- Grand Theft Auto V Legacy
--- Created: November 05, 2026 at 10:10:46 EST
+-- Created: December 10, 2026 at 05:02:13 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 24129523 (public branch)
 -- Build Date: July 09, 2026 at 10:30:49 EDT (1783607449)
@@ -27,7 +27,7 @@ setManifestid(228984, "2547553897526095397", 13742505)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 addappid(1899671, 1, "b7921da5e50d00b2238d0fe870a354cb572bc5d397955fef02a439103f62827b") -- RGL/SC Content (Shared from App 1899670)
-setManifestid(1899671, "4635231945872575760", 285697072)
+setManifestid(1899671, "1485889209049850950", 283148848)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(362000) --Dlcname Grand Theft Auto V  Bonus 1,500,000  GTA San Andreas --NoDepot
 addappid(362001) --Dlcname Grand Theft Auto V  Bonus 1,500,000 --NoDepot
