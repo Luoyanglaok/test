@@ -1,6 +1,6 @@
 -- 1517290's Lua and Manifest Created by Hubcap Manifest
 -- Battlefield™ 2042
--- Created: December 03, 2026 at 08:23:22 EST
+-- Created: December 09, 2026 at 22:35:20 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 26933356 (public branch)
 -- Build Date: November 25, 2026 at 17:45:00 EST (1795646700)
@@ -47,7 +47,7 @@ setManifestid(228988, "6645201662696499616", 29212173)
 addappid(3340991, 1, "023daedb070e5af8704dc88ee0af829f5c11923d2e6a42cca11ba5713b9f4491") -- Depot 3340991 (Shared from App 3340990)
 setManifestid(3340991, "477702137572216299", 270091527)
 addappid(3893181, 1, "7f675c2fe8e758d16f3cf8d3b493956afaee78e96d78cdb668a5edb8ac1580f6") -- Depot 3893181 (Shared from App 3893180)
-setManifestid(3893181, "3281640151989659931", 406854881)
+setManifestid(3893181, "2367377157207309058", 404507873)
 -- DLCS WITHOUT DEDICATED DEPOTS
 addappid(1635820) --Dlcname Battlefield 2042 Key --NoDepot
 addappid(1635821) --Dlcname Battlefield 2042 Preorder Edition Key --NoDepot
