@@ -1,11 +1,11 @@
 -- 2246340's Lua and Manifest Created by Hubcap Manifest
 -- Monster Hunter Wilds
--- Created: December 02, 2026 at 23:05:34 EST
+-- Created: December 19, 2026 at 08:57:46 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 26623353 (public branch)
 -- Build Date: November 12, 2026 at 12:10:26 EST (1794503426)
 -- Total Depots: 4
--- Total DLCs: 194 (1 excluded)
+-- Total DLCs: 202 (1 excluded)
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -17,14 +17,19 @@ setManifestid(2246341, "2091113707794177758", 131795225134)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 -- DLCS WITH DEDICATED DEPOTS
 -- Monster Hunter Wilds - High Resolution Texture Pack (AppID: 3308900)
 addappid(3308900) --Dlcname Monster Hunter Wilds - High Resolution Texture Pack
 addappid(3308900, 1, "86e9ff2249c193631e8e04855d9c6154071b06491dced87279c1c72b1662556d") -- Monster Hunter Wilds - High Resolution Texture Pack - Depot 3308900
 setManifestid(3308900, "7424398032863560203", 31285905604)
 -- DLCS WITHOUT DEDICATED DEPOTS
+addappid(3116950) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Set Guild Knight --NoDepot
+addappid(3116960) --Dlcname Monster Hunter Wilds - Talisman Hope Charm --NoDepot
 addappid(3116990) --Dlcname Monster Hunter Wilds - Gesture Set Vol. 1 --NoDepot
+addappid(3117030) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Wyverian Ears --NoDepot
+addappid(3117050) --Dlcname Monster Hunter Wilds - Premium Bonus Hunter Profile Set --NoDepot
+addappid(3117070) --Dlcname Monster Hunter Wilds - BGM Proof of a Hero (2025 Recording) --NoDepot
 addappid(3117090) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Set Feudal Soldier --NoDepot
 addappid(3117100) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Fencers Eyepatch --NoDepot
 addappid(3117110) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Oni Horns Wig --NoDepot
@@ -38,6 +43,7 @@ addappid(3117200) --Dlcname Monster Hunter Wilds - MakeupFace Paint Hunters Kuma
 addappid(3117210) --Dlcname Monster Hunter Wilds - MakeupFace Paint Special Bloom --NoDepot
 addappid(3117220) --Dlcname Monster Hunter Wilds - Sticker Set Avis Unit --NoDepot
 addappid(3117230) --Dlcname Monster Hunter Wilds - Sticker Set Monsters of the Windward Plains --NoDepot
+addappid(3117240) --Dlcname Monster Hunter Wilds - Nameplate Extra Frame  Russet Dawn --NoDepot
 addappid(3117250) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Set Noblesse --NoDepot
 addappid(3117260) --Dlcname Monster Hunter Wilds - Hunter Layered Armor Florescent Circlet --NoDepot
 addappid(3117280) --Dlcname Monster Hunter Wilds - Seikret Decoration Purehorn Caparison --NoDepot
@@ -64,6 +70,8 @@ addappid(3117550) --Dlcname Monster Hunter Wilds - Gesture Rearing To Go --NoDep
 addappid(3117560) --Dlcname Monster Hunter Wilds - Gesture Set Vol. 2 --NoDepot
 addappid(3157720) --Dlcname Monster Hunter Wilds - Gesture Battle Cry --NoDepot
 addappid(3157730) --Dlcname Monster Hunter Wilds - Gesture Uchiko --NoDepot
+addappid(3289620) --Dlcname Monster Hunter Wilds - Character Edit Voucher Three-Voucher Pack --NoDepot
+addappid(3289630) --Dlcname Monster Hunter Wilds - Character Edit Voucher Single Voucher (Free Trial Version) --NoDepot
 addappid(3289640) --Dlcname Monster Hunter Wilds - Alma Outfit Spring Blossom Kimono --NoDepot
 addappid(3289650) --Dlcname Monster Hunter Wilds - Seikret Decoration Majestic Dragons Caparison --NoDepot
 addappid(3289660) --Dlcname Monster Hunter Wilds - Pendant Sakura Posy White --NoDepot
