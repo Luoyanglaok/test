@@ -1,11 +1,11 @@
 -- 1446780's Lua and Manifest Created by Hubcap Manifest
 -- MONSTER HUNTER RISE
--- Created: September 18, 2026 at 18:38:14 EDT
+-- Created: December 19, 2026 at 08:44:32 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 17920865 (public branch)
 -- Build Date: March 31, 2025 at 02:11:25 EDT (1743401485)
 -- Total Depots: 3
--- Total DLCs: 248
+-- Total DLCs: 250
 -- Shared Depots: 2
 
 -- MAIN APPLICATION
@@ -19,7 +19,9 @@ setManifestid(228988, "6645201662696499616", 29212173)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITHOUT DEDICATED DEPOTS
+addappid(1748410) --Dlcname MONSTER HUNTER RISE - Pre-order bonus Add-on Content --NoDepot
 addappid(1748411) --Dlcname MONSTER HUNTER RISE Deluxe Kit --NoDepot
+addappid(1753180) --Dlcname MONSTER HUNTER RISE - Bonus Pack PC Assistance Pack --NoDepot
 addappid(1753181) --Dlcname MONSTER HUNTER RISE - Fox Mask Hunter layered armor piece --NoDepot
 addappid(1753182) --Dlcname MONSTER HUNTER RISE - Theater Wig Hunter layered armor piece --NoDepot
 addappid(1797960) --Dlcname MONSTER HUNTER RISE - Wyverian Earrings Hunter layered armor piece --NoDepot
