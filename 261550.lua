@@ -1,9 +1,9 @@
 -- 261550's Lua and Manifest Created by Hubcap Manifest
 -- Mount & Blade II: Bannerlord
--- Created: November 11, 2026 at 10:48:56 EST
+-- Created: December 30, 2026 at 07:38:51 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26566465 (public branch)
--- Build Date: November 10, 2026 at 08:27:14 EST (1794317234)
+-- Build: 27601196 (public branch)
+-- Build Date: December 22, 2026 at 10:34:17 EST (1797953657)
 -- Total Depots: 7
 -- Total DLCs: 3
 -- Shared Depots: 2
@@ -12,9 +12,9 @@
 addappid(261550, 1, "979c4a097d819ee61862a7ad898e1a20dea3708a8dcbeaaa00a54c4975c1b107") -- Mount & Blade II: Bannerlord
 -- MAIN APP DEPOTS
 addappid(261552, 1, "b6cfe4c61b9f19a7399a290c50b3dc18052f63b095401ffb3aa8286277597365") -- Mount & Blade II: Bannerlord Disc Depot
-setManifestid(261552, "9221865806457642695", 5029888102)
+setManifestid(261552, "3862012783948192230", 5030405310)
 addappid(261551, 1, "16a71c423df683e98af58e40c60a6fc8087dc360f977a73c7d138e8d26b99062") -- Mount & Blade II Content
-setManifestid(261551, "2753104758070879179", 63051429789)
+setManifestid(261551, "7893715529467179131", 63059386918)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
@@ -28,8 +28,8 @@ setManifestid(2240111, "6194812840481947105", 1210058736)
 -- Mount  Blade II Bannerlord - War Sails (AppID: 2927200)
 addappid(2927200) --Dlcname Mount  Blade II Bannerlord - War Sails
 addappid(2927200, 1, "27f86f83a59f156011599d935b8f3f25a5472b9030cd56a2a91aa0597f939512") -- Mount  Blade II Bannerlord - War Sails - Depot 2927200
-setManifestid(2927200, "7731701441787412531", 31390138051)
+setManifestid(2927200, "4045917070777684731", 31390147047)
 -- Mount  Blade II Bannerlord - War Sails Modding Kit (AppID: 4456490)
 addappid(4456490) --Dlcname Mount  Blade II Bannerlord - War Sails Modding Kit
 addappid(4456490, 1, "77bd4b511a0c5823331372155f4cc406df167f9a3181fe3cbfec32d41b5183ed") -- Mount  Blade II Bannerlord - War Sails Modding Kit - Depot 4456490
-setManifestid(4456490, "8200323955756767127", 16733784177)
+setManifestid(4456490, "7201506315978567077", 16733784177)
