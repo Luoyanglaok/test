@@ -1,6 +1,6 @@
 -- 204100's Lua and Manifest Created by Hubcap Manifest
 -- Max Payne 3
--- Created: November 05, 2026 at 12:11:49 EST
+-- Created: December 10, 2026 at 06:30:50 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 17939828 (public branch)
 -- Build Date: April 01, 2025 at 09:00:55 EDT (1743512455)
@@ -35,7 +35,7 @@ addappid(204115, 1, "793f0c2aa16ed5fd0e1c3c2721fafe0eca5d683fadb9961eec550c9729f
 setManifestid(204115, "6904567155150232022", 23832472)
 -- SHARED DEPOTS (from other apps)
 addappid(1899671, 1, "b7921da5e50d00b2238d0fe870a354cb572bc5d397955fef02a439103f62827b") -- RGL/SC Content (Shared from App 1899670)
-setManifestid(1899671, "4635231945872575760", 285697072)
+setManifestid(1899671, "1485889209049850950", 283148848)
 -- DLCS WITH DEDICATED DEPOTS
 -- Max Payne 3 Disorganized Crime Pack (AppID: 204112)
 addappid(204112) --Dlcname Max Payne 3 Disorganized Crime Pack
