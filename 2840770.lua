@@ -1,9 +1,9 @@
 -- 2840770's Lua and Manifest Created by Hubcap Manifest
 -- Avatar: Frontiers of Pandora
--- Created: November 18, 2026 at 07:22:45 EST
+-- Created: December 09, 2026 at 05:30:03 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 22429549 (public branch)
--- Build Date: March 20, 2026 at 04:40:14 EDT (1773996014)
+-- Build: 26753494 (public branch)
+-- Build Date: November 18, 2026 at 04:21:47 EST (1794993707)
 -- Total Depots: 11
 -- Total DLCs: 24
 -- Shared Depots: 3
@@ -12,7 +12,7 @@
 addappid(2840770, 1, "80d5aea0635722558bcc838ada07e6e938c2801221cf525f8bf21b9311f47381") -- Avatar: Frontiers of Pandora
 -- MAIN APP DEPOTS
 addappid(2840771, 1, "64292a119e4b390ef4488dd942329a7794234989b74c79e3228adb22bfd9d4e9") -- Depot 2840771
-setManifestid(2840771, "1313257464760795001", 91734199121)
+setManifestid(2840771, "1509698283303618760", 91729672684)
 addappid(2840772, 1, "00c6fe38e74b05f6dc70d62fd74a6e8f4eeb91d9e7b9db53368a991173c9e10a") -- Depot 2840772
 setManifestid(2840772, "591329598511062425", 2595118438)
 addappid(2840773, 1, "318c6390e6722d953e5d87462e9ef7b523aaae813fc3e4fdb0b8c409217ba832") -- Depot 2840773
@@ -27,7 +27,7 @@ setManifestid(228989, "5753583882400741046", 25674515)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 addappid(1716751, 1, "84780b728a23b1dabbe8b064807ccd3dbd40c67139ed569101104a418c581675") -- Ubisoft Connect PC Client Content (Shared from App 1716750)
-setManifestid(1716751, "2472729118411997173", 263174264)
+setManifestid(1716751, "736551797744489506", 263106208)
 -- DLCS WITH DEDICATED DEPOTS
 -- Avatar Frontiers of Pandora  The Sky Breaker (AppID: 3005000)
 addappid(3005000) --Dlcname Avatar Frontiers of Pandora  The Sky Breaker
