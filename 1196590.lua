@@ -1,6 +1,6 @@
 -- 1196590's Lua and Manifest Created by Hubcap Manifest
 -- Resident Evil Village
--- Created: November 12, 2026 at 00:16:36 EST
+-- Created: December 31, 2026 at 06:09:17 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 22373341 (public branch)
 -- Build Date: March 16, 2026 at 22:33:52 EDT (1773714832)
