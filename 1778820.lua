@@ -1,9 +1,9 @@
 -- 1778820's Lua and Manifest Created by Hubcap Manifest
 -- TEKKEN 8
--- Created: November 19, 2026 at 21:11:43 EST
+-- Created: December 16, 2026 at 21:38:09 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26651490 (public branch)
--- Build Date: November 13, 2026 at 12:55:33 EST (1794592533)
+-- Build: 27234463 (public branch)
+-- Build Date: December 08, 2026 at 10:01:03 EST (1796742063)
 -- Total Depots: 7
 -- Total DLCs: 34
 -- Shared Depots: 2
@@ -12,17 +12,17 @@
 addappid(1778820, 1, "d9720dee1d279ee1f25cb6bb6268d15a1c8a0295b4cab9bfd879db48ba5e48fe") -- TEKKEN 8
 -- MAIN APP DEPOTS
 addappid(1778821, 1, "c7c87be587ce9a828a290d82a8650ff9edd77f53919f2f8d2f686f1e586417b7") -- Depot 1778821
-setManifestid(1778821, "4802394568205463307", 140875408863)
+setManifestid(1778821, "620209048652993350", 141001307820)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") -- DirectX Jun 2010 Redist (Shared from App 228980)
 setManifestid(228990, "1829726630299308803", 102931551)
 -- DLCS WITH DEDICATED DEPOTS
 -- TEKKEN 8 - GENMAJI TEMPLE (AppID: 3025000)
 addappid(3025000) --Dlcname TEKKEN 8 - GENMAJI TEMPLE
 addappid(3025000, 1, "afe85b92428daa47e2254a44004a7f97b0defce56555bcca59a44a94e357f373") -- TEKKEN 8 - GENMAJI TEMPLE - Depot 3025000
-setManifestid(3025000, "7282372065457185729", 34884128)
+setManifestid(3025000, "6220439871464418842", 34884128)
 -- TEKKEN 8 - PHOENIX GATE (FINAL FANTASY series) (AppID: 3145890)
 addappid(3145890) --Dlcname TEKKEN 8 - PHOENIX GATE (FINAL FANTASY series)
 addappid(3145890, 1, "8587b0c4c63e914df99aedf5179181d680a74c88324d4e86a80cb08baff28efb") -- TEKKEN 8 - PHOENIX GATE (FINAL FANTASY series) - Depot 3145890
