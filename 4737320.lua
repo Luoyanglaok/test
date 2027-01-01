@@ -1,9 +1,9 @@
 -- 4737320's Lua and Manifest Created by Hubcap Manifest
 -- GANA FORCE
--- Created: December 06, 2026 at 05:51:57 EST
+-- Created: January 01, 2027 at 08:17:11 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27177519 (public branch)
--- Build Date: December 05, 2026 at 22:36:17 EST (1796528177)
+-- Build: 27352860 (public branch)
+-- Build Date: December 12, 2026 at 23:38:57 EST (1797136737)
 -- Total Depots: 3
 -- Total DLCs: 0
 -- Shared Depots: 2
@@ -12,7 +12,7 @@
 addappid(4737320) -- GANA FORCE
 -- MAIN APP DEPOTS
 addappid(4737321, 1, "21858b162b866a4689e4afebf3e07a66cdf079eb526d411a5d3fb97e373489c6") -- Depot 4737321
-setManifestid(4737321, "4358019839764475678", 916818876)
+setManifestid(4737321, "7982469494193679312", 932615627)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
