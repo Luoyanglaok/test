@@ -1,6 +1,6 @@
 -- 750920's Lua and Manifest Created by Hubcap Manifest
 -- Shadow of the Tomb Raider
--- Created: November 13, 2026 at 00:33:08 EST
+-- Created: December 31, 2026 at 06:23:14 EST
 -- Website: https://hubcapmanifest.com/
 -- Build: 11668867 (public branch)
 -- Build Date: July 10, 2023 at 16:43:42 EDT (1689021822)
