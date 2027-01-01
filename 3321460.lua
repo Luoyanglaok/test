@@ -26,7 +26,7 @@ setManifestid(5001841, "2267214087229508435", 23341981504)
 addappid(5555930) --Dlcname Crimson Desert Original Soundtrack Volume 2
 --Share Depots
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
-setManifestid(228989, "5753583882400741046", 25108528)
+setManifestid(228989, "2779919052309208394", 25230608)
 addappid(4024620) --Dlcname Crimson Desert - Deluxe Pack
 addappid(4024630) --Dlcname Crimson Desert - Pre Order Pack
 addtoken(4024630, "17135069641874014023")
