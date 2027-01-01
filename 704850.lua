@@ -1,9 +1,9 @@
 -- 704850's Lua and Manifest Created by Hubcap Manifest
 -- Thief Simulator
--- Created: December 17, 2026 at 10:20:55 EST
+-- Created: December 30, 2026 at 09:26:28 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27476191 (public branch)
--- Build Date: December 17, 2026 at 09:49:00 EST (1797518940)
+-- Build: 27784547 (public branch)
+-- Build Date: December 30, 2026 at 07:15:44 EST (1798632944)
 -- Total Depots: 5
 -- Total DLCs: 3 (1 excluded)
 
@@ -11,7 +11,7 @@
 addappid(704850, 1, "feb0a17499266c95256522deb820d82bc0b2d7e028b864be8388eedea5df545b") -- Thief Simulator
 -- MAIN APP DEPOTS
 addappid(704851, 1, "c6eb71b65618938bcf35d976cdd952c08d6fc53d1617ec8a408d9e8aedf5fb6f") -- Thief Simulator Content
-setManifestid(704851, "42124578017727814", 15900903185)
+setManifestid(704851, "3924782152136665298", 15900258013)
 addappid(704852, 1, "7fdb57788d74395af527b98fb77483e1f82f93204f6dcd1d4ae5a424c4aa006b") -- Thief Simulator - MAC Content
 setManifestid(704852, "6408742455698385061", 9475040620)
 -- DLCS WITH DEDICATED DEPOTS
@@ -29,4 +29,4 @@ addappid(4874500, 1, "72b99ec2d7d2a41c2f21c340d3ce82e6630a7128bfbabd4ef084e5cf4b
 setManifestid(4874500, "3725148168369262106", 369642)
 -- EXCLUDED DLCS:
 -- UNRELEASED DLCS (COMMENTED OUT)
--- addappid(4835600) -- DLC 4835600 (unreleased)
+-- addappid(4835600) -- Thief Simulator - Business District DLC (unreleased)
