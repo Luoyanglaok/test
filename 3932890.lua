@@ -1,9 +1,9 @@
 -- 3932890's Lua and Manifest Created by Hubcap Manifest
 -- Escape from Tarkov
--- Created: December 26, 2026 at 09:42:14 EST
+-- Created: December 30, 2026 at 06:12:12 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27690800 (public branch)
--- Build Date: December 26, 2026 at 09:40:55 EST (1798296055)
+-- Build: 27783306 (public branch)
+-- Build Date: December 30, 2026 at 06:07:46 EST (1798628866)
 -- Total Depots: 4
 -- Total DLCs: 32
 -- Shared Depots: 2
@@ -12,9 +12,9 @@
 addappid(3932890, 1, "a43bd6d20ab68d15d5edc9aec0debd22d72fdec082c14b60593dc6e16cf79aac") -- Escape from Tarkov
 -- MAIN APP DEPOTS
 addappid(3932891, 1, "8cf57d9d3c35a5371e82341a2a0aa834b0f4edc929ae700566d6b2ebe66e7210") -- Depot 3932891
-setManifestid(3932891, "8288050657369813532", 91315432982)
+setManifestid(3932891, "2523433050964820036", 91665484679)
 addappid(3932892, 1, "6a03571f28db62fb25aa43c1c39bf870b8848c97b3624dd0e846023438411904") -- Depot 3932892
-setManifestid(3932892, "8338503861525576238", 417776851)
+setManifestid(3932892, "2038093225424595035", 417777848)
 -- SHARED DEPOTS (from other apps)
 addappid(228988, 1, "1845444d5e2cfd0ae65ae4a8fedb6e2fbf776fcc5b913ab4ac461bc9a74f8358") -- VC 2019 Redist (Shared from App 228980)
 setManifestid(228988, "6645201662696499616", 29212173)
