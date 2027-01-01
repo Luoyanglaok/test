@@ -34,6 +34,6 @@ addappid(2666316, 1, "49480a4027a30684386dc0f2b32494b7424bbbe67234983c07644a0211
 setManifestid(2666316, "4084921386261911799", 2938969712)
 --Share Depots
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
-setManifestid(228989, "5753583882400741046", 25108528)
+setManifestid(228989, "2779919052309208394", 25230608)
 addappid(3172650) --Dlcname Marvel's Spider-Man 2 - PC Purchase Perks
 addappid(3172660) --Dlcname Marvel's Spider-Man 2 - Digital Deluxe Upgrade
