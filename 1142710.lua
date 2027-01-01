@@ -131,8 +131,6 @@ addappid(1074320) --Dlcname Total War: WARHAMMER II - The Hunter and the Beast
 addappid(1158180) --Dlcname Total War: WARHAMMER II - The Shadow & The Blade
 addappid(1209120) --Dlcname Total War: WARHAMMER II - The Warden & The Paunch
 addappid(1315750) --Dlcname Total War: WARHAMMER II – The Twisted & The Twilight
-addappid(1556110) --Dlcname Total War: WARHAMMER II – The Silence & The Fury
-addtoken(1556110, "254225489639312539")
 addappid(1670540) --Dlcname Total War: WARHAMMER III - Ogre Kingdoms
 addappid(1824060) --Dlcname Total War: WARHAMMER III - Champions of Chaos
 addappid(1834020) --Dlcname Total War: WARHAMMER III - Chaos Warriors
