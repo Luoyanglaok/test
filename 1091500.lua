@@ -48,9 +48,9 @@ addappid(2060313, 1, "e4840e97b028bf1877c6173d714b377621610d8caba91bf5077da9ce67
 setManifestid(2060313, "2512392039257226244", 5053110176)
 addappid(2060314, 1, "ff813dcc60265582f65f61e4ab399689124c32d7147dc5add8ccc9cb3077310e") --Main Macos Depot Cyberpunk 2077
 setManifestid(2060314, "8032825071137838012", 55708064)
---Dlcname Cyberpunk 2077 Bonus Content
+--Dlcname AppID 1495710
 addtoken(1495710, "13440227389371067611")
-addappid(1495710, 1, "d1eee983c6b6dc175c3ec89ae337fe4e4435d19bf689ed1607e19f0887ca1e3c") --Dlcname Cyberpunk 2077 Bonus Content
+addappid(1495710, 1, "d1eee983c6b6dc175c3ec89ae337fe4e4435d19bf689ed1607e19f0887ca1e3c") --Dlcname AppID 1495710
 --Dlcname Cyberpunk 2077 REDmod
 addappid(2060310, 1, "45cf0829a4dae87f0f1b263c92df30079111d1dd697bb87d6830f21e04fdf8a0") --Dlcname Cyberpunk 2077 REDmod
 setManifestid(2060310, "111286275566990213", 261088128)
