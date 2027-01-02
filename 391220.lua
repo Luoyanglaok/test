@@ -114,30 +114,33 @@ setManifestid(406207, "207342535593864879", 240)
 setManifestid(418680, "378942671148969575", 240)
 addappid(418717, 1, "a3b4c26bec81c06ff9f7fe150854b577cde304ad6f74c5e6f8f033c5cf8339cd") --Dlc Linux Depot Sparrowhawk Pack
 setManifestid(418717, "196087258367907", 240)
---Dlcname Hope's Bastion Pack
 addtoken(418690, "14257662420320135979")
-addappid(418690, 1, "cee2a48588ab6a3a3149a6590b713a78a68ee52e6287f579623fd4191ee56944") --Dlcname Hope's Bastion Pack
-addappid(406205, 1, "4928e7bc8c8cb1829af32c993a40e0e1e83ef9b40171c4c465ed840e72912cf6") --Dlc Macos Depot Hope's Bastion Pack
+addappid(418690, 1, "cee2a48588ab6a3a3149a6590b713a78a68ee52e6287f579623fd4191ee56944") --Dlcname AppID 418690
+addappid(406205, 1, "4928e7bc8c8cb1829af32c993a40e0e1e83ef9b40171c4c465ed840e72912cf6") --Dlc Macos Depot AppID 418690
 setManifestid(406205, "92092700736411187", 240)
 setManifestid(418690, "65115631254540684", 240)
-addappid(418715, 1, "380b5162513d58b9e500821357fd16baef22e0a09da054e7a5d6e7e408f122e6") --Dlc Linux Depot Hope's Bastion Pack
+addappid(418715, 1, "380b5162513d58b9e500821357fd16baef22e0a09da054e7a5d6e7e408f122e6") --Dlc Linux Depot AppID 418690
 setManifestid(418715, "54789389209863147", 240)
---Dlcname Tactical Survivor Pack
 addtoken(418700, "18405081464328861625")
-addappid(418700, 1, "0ddef51c1e14d68cdacddc47dd2874fb82d267220354224a5570616f5aaf9e6d") --Dlcname Tactical Survivor Pack
-addappid(406204, 1, "915d3a08f592faab9d9337d28ca3dea185cc7c0ce3bb4d2f10049d489ef896ed") --Dlc Macos Depot Tactical Survivor Pack
+addappid(418700, 1, "0ddef51c1e14d68cdacddc47dd2874fb82d267220354224a5570616f5aaf9e6d") --Dlcname AppID 418700
+addappid(406204, 1, "915d3a08f592faab9d9337d28ca3dea185cc7c0ce3bb4d2f10049d489ef896ed") --Dlc Macos Depot AppID 418700
 setManifestid(406204, "235011932828729614", 256)
 setManifestid(418700, "898782230419067554", 256)
-addappid(418714, 1, "41beeafbece0ae3c02fdd751da9be951ad1a4b78bd9f9366ae8b3f33d39b7a90") --Dlc Linux Depot Tactical Survivor Pack
+addappid(418714, 1, "41beeafbece0ae3c02fdd751da9be951ad1a4b78bd9f9366ae8b3f33d39b7a90") --Dlc Linux Depot AppID 418700
 setManifestid(418714, "65951016426039747", 256)
---Dlcname Apex Predator Pack
 addtoken(418710, "17593108361864258591")
-addappid(418710, 1, "a6fa76e87a255ea8377abb69a068ac207ad3e9c4799620795df58e8fc34eed7c") --Dlcname Apex Predator Pack
-addappid(406206, 1, "6bbe32863c03f88b9ba74fb1c8dbb0d95d8e72dd936c13ef1f512b11302eb5bd") --Dlc Macos Depot Apex Predator Pack
+addappid(418710, 1, "a6fa76e87a255ea8377abb69a068ac207ad3e9c4799620795df58e8fc34eed7c") --Dlcname AppID 418710
+addappid(406206, 1, "6bbe32863c03f88b9ba74fb1c8dbb0d95d8e72dd936c13ef1f512b11302eb5bd") --Dlc Macos Depot AppID 418710
 setManifestid(406206, "86883524746510348", 256)
 setManifestid(418710, "51443339483951151", 256)
-addappid(418716, 1, "4ba71f22c4c14e549bf8156fac1e74ebb0aba53743969ce7a7b72e6cd52c89b4") --Dlc Linux Depot Apex Predator Pack
+addappid(418716, 1, "4ba71f22c4c14e549bf8156fac1e74ebb0aba53743969ce7a7b72e6cd52c89b4") --Dlc Linux Depot AppID 418710
 setManifestid(418716, "255044434464154730", 256)
+addappid(418730) --Dlcname AppID 418730
+addappid(418718, 1, "1b271aebb2d440063ea3f6670ffe1a1b4bdac8d3d0edadb4b6d6f2b54dad3990") --Dlc Linux Depot AppID 418730
+setManifestid(418718, "12374941091954185", 256)
+addappid(418740) --Dlcname AppID 418740
+addappid(418681, 1, "e960dc7686411545b722858ee2cc4f19ee94f52afaeddd5db89436a016249f03") --Dlc Macos Depot AppID 418740
+setManifestid(418681, "256325867979355363", 256)
 --Dlcname Wilderness Survivor
 addappid(418750, 1, "38b7e58955acd182e5cb9876b6c3b062227feb7005f5b19445c079eb996d67fc") --Dlcname Wilderness Survivor
 addappid(406209, 1, "418d1a3cd9097968c6950e02af9250f2c2142479d2c1865504f52b1bb62d2f53") --Dlc Macos Depot Wilderness Survivor
@@ -222,4 +225,3 @@ setManifestid(228984, "2547553897526095397", 13436144)
 addappid(228990, 1, "44d8c45ce229a11c4f231a3d2a350eaf80b0d69a8af938ec7ccca720f694b0e8") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228990, "1829726630299308803", 100658080)
 addappid(418720) --Dlcname Remnant Resistance Pack (Retired)
-addappid(526660) --Dlcname Rise of the Tomb Raider - Season Pass
