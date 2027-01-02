@@ -230,13 +230,12 @@ addappid(930446, 1, "d79da3a09064a213a7d5dc4f688cec906b72734df0f876aebb3aac18b2a
 setManifestid(930446, "546303464668597906", 352)
 addappid(991393, 1, "727613992b86a541251de8b14e9bb37cdd4d16e17e804e028beebba0e76b776c") --Dlc Linux Depot Shadow of the Tomb Raider - The Forge Content
 setManifestid(991393, "357085541957590652", 352)
---Dlcname Shadow of the Tomb Raider - The Pillar Content
 addtoken(849188, "11815758407858361964")
-addappid(849188, 1, "26bf3af5423bb8b28b7402c2cdbb714e3aa5281b14f3f1a0dd802658f62e6855") --Dlcname Shadow of the Tomb Raider - The Pillar Content
+addappid(849188, 1, "26bf3af5423bb8b28b7402c2cdbb714e3aa5281b14f3f1a0dd802658f62e6855") --Dlcname AppID 849188
 setManifestid(849188, "3500297419338276260", 352)
-addappid(930447, 1, "79144f09826edc70feabf2cacaa56e1f75eb750ef1f67c4166763fbf4eed929c") --Dlc Macos Depot Shadow of the Tomb Raider - The Pillar Content
+addappid(930447, 1, "79144f09826edc70feabf2cacaa56e1f75eb750ef1f67c4166763fbf4eed929c") --Dlc Macos Depot AppID 849188
 setManifestid(930447, "75276259215262893", 352)
-addappid(991394, 1, "952db96b00d62f9aab0958f8c360d836c608b12efd3af275341aa680e9a5fa67") --Dlc Linux Depot Shadow of the Tomb Raider - The Pillar Content
+addappid(991394, 1, "952db96b00d62f9aab0958f8c360d836c608b12efd3af275341aa680e9a5fa67") --Dlc Linux Depot AppID 849188
 setManifestid(991394, "738435083227194957", 352)
 --Dlcname Shadow of the Tomb Raider - Official Wallpaper
 addtoken(849200, "8564477102624847234")
@@ -323,12 +322,11 @@ setManifestid(991417, "276461819003002957", 400)
 addappid(991418, 1, "0b9ed2b321fecdfa374fadff0777d5895a635e049ed3834a57a9f36bd487317d") --Dlc Linux Depot Shadow of the Tomb Raider - Sworn Defender
 setManifestid(991418, "546593384380785965", 400)
 setManifestid(1058360, "1045501223646568661", 400)
---Dlcname Shadow of the Tomb Raider - Definitive Edition Content
 addtoken(1109290, "4219646215126977587")
-addappid(1109290, 1, "8d66aff22ade47c855790836b50f6c4f32621cf12893de876144fce2e4371d75") --Dlcname Shadow of the Tomb Raider - Definitive Edition Content
-addappid(991419, 1, "870f4bdcc784b02d285276aed0a0ee2e25f627ada25096061a34318e25ea5b44") --Dlc Macos Depot Shadow of the Tomb Raider - Definitive Edition Content
+addappid(1109290, 1, "8d66aff22ade47c855790836b50f6c4f32621cf12893de876144fce2e4371d75") --Dlcname AppID 1109290
+addappid(991419, 1, "870f4bdcc784b02d285276aed0a0ee2e25f627ada25096061a34318e25ea5b44") --Dlc Macos Depot AppID 1109290
 setManifestid(991419, "222386176849104774", 368)
-addappid(991420, 1, "6e4b79f0afe5e7f9d4b169cc918f4644ffe05f7db2b37d7dfde0e4a94df89cec") --Dlc Linux Depot Shadow of the Tomb Raider - Definitive Edition Content
+addappid(991420, 1, "6e4b79f0afe5e7f9d4b169cc918f4644ffe05f7db2b37d7dfde0e4a94df89cec") --Dlc Linux Depot AppID 1109290
 setManifestid(991420, "488699192183858403", 368)
 setManifestid(1109290, "7291257173550470072", 368)
 --Share Depots
