@@ -1,9 +1,9 @@
 -- 1203620's Lua and Manifest Created by Hubcap Manifest
 -- Enshrouded
--- Created: December 01, 2026 at 13:02:11 EST
+-- Created: December 15, 2026 at 09:56:17 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 27063612 (public branch)
--- Build Date: December 01, 2026 at 10:41:04 EST (1796139664)
+-- Build: 27410447 (public branch)
+-- Build Date: December 15, 2026 at 07:17:21 EST (1797337041)
 -- Total Depots: 3
 -- Total DLCs: 3
 -- Shared Depots: 1
@@ -12,10 +12,10 @@
 addappid(1203620, 1, "92d3ade07d8e1e5db15a9b12db745d2652db5a2887b822079a804b831db8e3d9") -- Enshrouded
 -- MAIN APP DEPOTS
 addappid(1203621, 1, "7f96699c353588876112960fa1128ff856383861b188907320369a798ecb07bb") -- Depot 1203621
-setManifestid(1203621, "7126993850486062492", 52662627168)
+setManifestid(1203621, "1917308152911575160", 52662425312)
 -- SHARED DEPOTS (from other apps)
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") -- VC 2022 Redist (Shared from App 228980)
-setManifestid(228989, "5753583882400741046", 25674515)
+setManifestid(228989, "2779919052309208394", 25781643)
 -- DLCS WITH DEDICATED DEPOTS
 -- Enshrouded - Deluxe Upgrade Pack (AppID: 4951850)
 addappid(4951850) --Dlcname Enshrouded - Deluxe Upgrade Pack
