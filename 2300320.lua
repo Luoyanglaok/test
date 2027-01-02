@@ -1,9 +1,9 @@
 -- 2300320's Lua and Manifest Created by Hubcap Manifest
 -- Farming Simulator 25
--- Created: November 03, 2026 at 08:26:27 EST
+-- Created: December 08, 2026 at 09:24:51 EST
 -- Website: https://hubcapmanifest.com/
--- Build: 26406045 (public branch)
--- Build Date: November 03, 2026 at 07:59:39 EST (1793710779)
+-- Build: 26894553 (public branch)
+-- Build Date: November 24, 2026 at 08:42:37 EST (1795527757)
 -- Total Depots: 38
 -- Total DLCs: 15
 
@@ -11,9 +11,9 @@
 addappid(2300320, 1, "7c0ac74f428b6c8d7c059b22347a2bcc3b6cc11ae5f142dba0327533ce49b52c") -- Farming Simulator 25
 -- MAIN APP DEPOTS
 addappid(2300321, 1, "e5e857b4939e3993f78ae1bfa1857aa4dca14c90680aec0e63f48565c885c2ae") -- Depot 2300321
-setManifestid(2300321, "8381850046497288158", 42378207725)
+setManifestid(2300321, "456373565828807331", 42438321736)
 addappid(2300322, 1, "e60dffe1f9b3a6f6fb4475045e0d66ec6a40410ffb036ce2dd37fd88c3acd6a5") -- Depot 2300322
-setManifestid(2300322, "3077778162014848161", 40678509074)
+setManifestid(2300322, "6445586734745570310", 40737396206)
 addappid(2300323, 1, "3de49a7eee583d841ab3194df793f8db9fe186930c8623d2a864a81ff5586afd") -- Depot 2300323
 setManifestid(2300323, "1550107122794757569", 0)
 addappid(2300324, 1, "f8938589cbd4ca4f7c8031839fe15759ac1c8c79ef2eaef69e6a00241703a2c5") -- Depot 2300324
@@ -100,11 +100,11 @@ setManifestid(4348790, "7121350103423823809", 505119872)
 -- Farming Simulator 25 SKY Agriculture Pack (AppID: 4348800)
 addappid(4348800) --Dlcname Farming Simulator 25 SKY Agriculture Pack
 addappid(4348800, 1, "df5f2f04b2da14360ec44a1038cead463089b72d6a30612b25bf3449558ceb5b") -- Farming Simulator 25 SKY Agriculture Pack - Depot 4348800
-setManifestid(4348800, "1988638044360980890", 378257984)
+setManifestid(4348800, "3874896356148325176", 378257952)
 -- Farming Simulator 25 Beans  Alpacas Expansion (AppID: 4404070)
 addappid(4404070) --Dlcname Farming Simulator 25 Beans  Alpacas Expansion
 addappid(4404070, 1, "792730b732f534dd2d47fbb306caf63d48dee106ea1e10a94581f53c52aa6f7b") -- Farming Simulator 25 Beans  Alpacas Expansion - Depot 4404070
-setManifestid(4404070, "707874695831178956", 5834992544)
+setManifestid(4404070, "4861771128516389882", 5836328544)
 -- Farming Simulator 25 Emergency Pack (AppID: 4651570)
 addappid(4651570) --Dlcname Farming Simulator 25 Emergency Pack
 addappid(4651570, 1, "01db07db648105515fd656c7dba1789dab4308b0faeeb1c1ab9b69d3376cbd6e") -- Farming Simulator 25 Emergency Pack - Depot 4651570
